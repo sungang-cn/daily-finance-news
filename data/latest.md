@@ -1,964 +1,961 @@
-# Daily Financial News | 2026-12-01
+# Daily Financial News | 2026-12-03
 
-- 生成时间: 2026-12-01T23:58:24+08:00
+- 生成时间: 2026-12-03T05:35:56+08:00
 - 文章数量: 50
 - 大模型摘要: 0
 - 回退摘要: 50
 
 ## 分类清单
 
-### 股市 / Stock Markets（14）
-- Artisan International Small-Mid Fund Q3 2026 Portfolio Update
-- Artisan International Small-Mid Fund Q3 2026 Commentary
-- Cerebras’s stock soars toward best day ever following Nvidia partnership
-- Job openings rose in October to highest level in more than two years
-- Position Your Portfolio For A Higher-Rate Market
-- Minerals Technologies: A Big Deal Raises Some Questions
-- Position For The Recovery With SPYI And TSPY
-- Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal
-- Jim Cramer's top 10 things to watch in the stock market Tuesday
-- Comeback quandary: Why this market bounce may have trouble keeping momentum
-- Bidding for commercial real estate weakens, despite ample credit. Here's why
-- Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains
-- S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions
-- 权威解读：国常会明确稳市“子弹不限量”，中国资产再迎价值重估
+### 综合资讯 / General News（17）
+- I found three magic beans to grow my finances. Warren Buffett would approve.
+- Alliance Laundry Holdings Inc. (ALH) Presents at Goldman Sachs Industrials and Materials Conference 2026 Transcript
+- Arrowhead Pharmaceuticals, Inc. (ARWR) Presents at Citi Annual Global Healthcare Conference 2026 Transcript
+- Celsius Holdings, Inc. (CELH) Presents at Morgan Stanley Global Consumer & Retail Conference Transcript
+- Sana Biotechnology, Inc. (SANA) Presents at Citi Annual Global Healthcare Conference 2026 Transcript
+- StandardAero, Inc. (SARO) Presents at UBS Global Industrials and Transportation Conference 2026 Transcript
+- Gilead Sciences, Inc. (GILD) Presents at 9th Annual Evercore ISI HealthCONx Conference Transcript
+- Revolve Group, Inc. (RVLV) Presents at Morgan Stanley Global Consumer & Retail Conference Prepared Remarks Transcript
+- Dream Industrial REIT: Monthly Mailbox Money, But Only At The Right Price
+- Ionis Pharmaceuticals, Inc. (IONS) Presents at Piper Sandler 38th Annual Healthcare Conference Transcript
+- Vivos Therapeutics, Inc. (VVOS) Shareholder/Analyst Call Prepared Remarks Transcript
+- What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday
+- Amazon's Twitch CEO plans to leave livestreaming site after nearly four years
+- argenx SE (ARGX) Discusses EMPASSION Results Showing Empasiprubart Superiority to IVIg in MMN Transcript
+- Monster Beverage Corporation (MNST) Presents at Morgan Stanley Global Consumer & Retail Conference Transcript
+- What happens to Berkshire’s ‘enormous’ cash pile after Warren Buffett’s death? Perhaps something he long avoided.
+- Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’
 
-### 综合资讯 / General News（11）
-- Job openings hit 2½-year high. Is hiring also on the upswing?
-- Nvidia is coming up on a key financial filing deadline that investors are watching closely
-- Accendra Health, Inc. (ACCH) Shareholder/Analyst Call Prepared Remarks Transcript
-- BrasilAgro: Dragged By Brazil Factors Even As Fundamentals Are Improving Marginally
-- MP Materials: Analysts Cut Targets, The Momentum Is Negative - And It's A Strong Buy
-- I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?
-- My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?
-- Veolia Environnement SA (VEOEY) Discusses Innovation and Resource Challenges Across Asia Pacific Transcript
-- Trump reportedly wants a U.S. stake in Nvidia. Here’s how past bets have paid off.
-- EU Brake On Chinese Hybrid Influx Is No Reason For Carmakers To Slow Down
-- China restricts exports of humanoid robots — and underlying tech
+### 科技与创新 / Technology & Innovation（10）
+- Match Group, Inc. (MTCH) Presents at 30th Annual UBS Global Technology and AI Conference Transcript
+- 2008 DÃ©JÃ Vu: The Alarming Gap Between AI Credit Ratings And CDS Spreads
+- NSA urges faster encryption upgrades as AI discovery raises security risks
+- PayPal Holdings, Inc. (PYPL) Presents at 30th Annual UBS Global Technology and AI Conference Transcript
+- Extreme Networks, Inc. (EXTR) Presents at 30th Annual UBS Global Technology and AI Conference Transcript
+- Fastly, Inc. (FSLY) Presents at 30th Annual UBS Global Technology and AI Conference Transcript
+- Walmart Inc. (WMT) Presents at 30th Annual UBS Global Technology and AI Conference Transcript
+- Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales
+- Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17
+- Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies
 
-### 公司财报与IPO / Earnings & IPO（10）
-- NANO Nuclear Trades Below Its Cash Balance, But KRONOS Will Consume It
-- Bloom Energy Teaming With SpaceX: Why I See Upside Into 2027
-- Coty Inc. 2027 Q1 - Results - Earnings Call Presentation
-- Encompass Health
-- Eastman Chemical Company (EMN) Presents at Citi Chemicals and Basic Materials Conference Transcript
-- FedEx Corporation (FDX) Presents at UBS Global Industrials and Transportation Conference 2026 - Slideshow
-- Victrex plc (VTXPY) Q4 2026 Earnings Call Transcript
-- Teladoc: Cheap For A Reason, Too Crowded To Short
-- Ford to end vehicle production in Germany, take up to $2.2 billion in charges
-- Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder
+### 股市 / Stock Markets（9）
+- Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth
+- PEY: Downgrading To A Hold After The GARP Argument Weakens
+- Snowflake’s stock pops as blowout sales forecast outweighs earnings miss
+- Salesforce stock sinks 10% on weak earnings and revenue forecast
+- DHS Vs. SCHD: Both Beat The S&P 500, But Only One Could Do It Again In 2027
+- SPEM: Less AI Than EEM, Shares Are Inexpensive Too
+- My 2027 AI Trade: Buy QQQ And Hold Semiconductors
+- Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died
+- The 'VIX' just did something it hasn't done in 40 years
 
-### 大宗商品 / Commodities（4）
-- Was That The Bottom?
-- Euro zone inflation eases from three-year high — but rate hike still looms
-- 黄金、原油、伦铜，11月全球大宗商品集体遭遇重挫，金价创逾13年最大跌幅
-- 布伦特原油期货涨幅扩大至4%
+### 公司财报与IPO / Earnings & IPO（8）
+- EquipmentShare.com Inc. (EQPT) Presents at Goldman Sachs Industrials and Materials Conference 2026 Transcript
+- Forrester Research: Falling Contract Values May Lead To A Further De-Rating
+- CS Disco Makes Operating Progress As It Continues Unified Platform Development (Rating Upgrade)
+- Arhaus: Backlog Building, Buy The Dip
+- It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider
+- BYD: Completely Mispriced EV Growth Opportunity
+- Columbia: Stretched Valuation For A Historic Brand
+- Ryder System, Inc. (R) Presents at Goldman Sachs Industrials and Materials Conference 2026 Transcript
 
-### 楼市与房地产 / Real Estate & Housing（2）
-- RioCan REIT: Downgrading To A
-- My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?
-
-### 科技与创新 / Technology & Innovation（2）
-- Caterpillar: An AI Slowdown Can Be Good For Backup Power Businesses
-- Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy
+### 大宗商品 / Commodities（2）
+- 美国上周EIA原油库存增加329万桶
+- 国际原油走高
 
 ### 债市 / Bond Markets（1）
-- Ecopetrol: The Profit Orientation Separates It From Many Government Run Entities
-
-### 国际财经 / International Finance（1）
-- Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties
+- 今年地方政府举债再次突破10万亿元
 
 ### 基金与理财 / Funds & Wealth Management（1）
-- Fidelity Floating Rate High Income Fund Q3 2026 Commentary
-
-### 央行与货币政策 / Central Bank & Monetary Policy（1）
-- Touchstone Large Cap Focused Fund Q3 2026 Commentary
+- SNXX: Sandisk
 
 ### 宏观经济 / Macroeconomics（1）
-- Nomura Strategic Income Fund Q3 2026 Commentary
-
-### 监管与合规 / Regulation & Compliance（1）
-- Candel Therapeutics, Inc. (CADL) Discusses FDA Feedback on Biologics License Application for Aglatimagene Besadenovec Transcript
+- Trump’s immigration crackdown is slowing the economy and shrinking the population, report says
 
 ### 能源与资源 / Energy & Resources（1）
-- Talos Energy: More Debt And Less Upside (Rating Downgrade)
+- Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform
 
 
 ## 详细内容
 
-## 1. Artisan International Small-Mid Fund Q3 2026 Portfolio Update
-- 分类: 股市 / Stock Markets
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:50:00.000Z
-- 风险等级: 低
-- 关键词: Artisan, International, Small-Mid, Fund, 2026
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4973550-artisan-international-small-mid-fund-q3-2026-portfolio-update?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：The following segment was excerpted from the Artisan International Small-Mid Fund Q3 2026 Commentary.；Discussion The portfolio outperformed the MSCI AC World ex USA SMID Index in Q3, with stock selection driving relative outperformance.；Industrials was the
-
-### 要点
-- The following segment was excerpted from the Artisan International Small-Mid Fund Q3 2026 Commentary.
-- Discussion The portfolio outperformed the MSCI AC World ex USA SMID Index in Q3, with stock selection driving relative outperformance.
-- Industrials was the
-
-## 2. NANO Nuclear Trades Below Its Cash Balance, But KRONOS Will Consume It
-- 分类: 公司财报与IPO / Earnings & IPO
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:48:40.000Z
-- 风险等级: 低
-- 关键词: NANO, Nuclear, Trades, Below, Its
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4973506-nano-nuclear-trades-below-its-cash-balance-but-kronos-will-consume-it?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Summary - NANO Nuclear Energy no longer merits a Buy despite its cash-backed valuation; uncertainty around KRONOS commercialization outweighs the apparent discount.；KRONOS's first reactor is projected to cost $300 millionâ$350 million; estimated funding needs leave a $32 millionâ$92 million shortfall through 2030.；NNE's rising operating losses and cash burn expose shareholders to potential dilution, while reactor pricing, subsequent unit costs, and revenue timing remain unclear.
-
-### 要点
-- Summary - NANO Nuclear Energy no longer merits a Buy despite its cash-backed valuation; uncertainty around KRONOS commercialization outweighs the apparent discount.
-- KRONOS's first reactor is projected to cost $300 millionâ$350 million; estimated funding needs leave a $32 millionâ$92 million shortfall through 2030.
-- NNE's rising operating losses and cash burn expose shareholders to potential dilution, while reactor pricing, subsequent unit costs, and revenue timing remain unclear.
-
-## 3. Artisan International Small-Mid Fund Q3 2026 Commentary
-- 分类: 股市 / Stock Markets
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:45:00.000Z
-- 风险等级: 低
-- 关键词: Artisan, International, Small-Mid, Fund, 2026
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4973539-artisan-international-small-mid-fund-q3-2026-commentary?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Rezo Kanovich Investing Environment Global equity returns were fairly range-bound in Q3, with the US and Japan adding marginally to year-to-date gains, while Europe and the emerging markets had flat to negative returns.；Korea and Taiwan, which are Rezo Kanovich Global equity returns were fairly range-bound in Q3, with the US and Japan adding marginally to year-to-date gains, while Europe and the emerging markets had flat to negative returns.；Korea and Taiwan, which are This article was written by
-
-### 要点
-- Rezo Kanovich Investing Environment Global equity returns were fairly range-bound in Q3, with the US and Japan adding marginally to year-to-date gains, while Europe and the emerging markets had flat to negative returns.
-- Korea and Taiwan, which are Rezo Kanovich Global equity returns were fairly range-bound in Q3, with the US and Japan adding marginally to year-to-date gains, while Europe and the emerging markets had flat to negative returns.
-- Korea and Taiwan, which are This article was written by
-
-## 4. Job openings hit 2½-year high. Is hiring also on the upswing?
+## 1. I found three magic beans to grow my finances. Warren Buffett would approve.
 - 分类: 综合资讯 / General News
 - 来源: MarketWatch
-- 发布时间: 2026-12-01T15:45:00+00:00
+- 发布时间: 2026-12-02T21:30:00+00:00
 - 风险等级: 低
-- 关键词: Job, openings, hit, year, high.
+- 关键词: found, three, magic, beans, grow
 - 命中关注词: 无
-- 原文链接: https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories
+- 原文链接: https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：The U.S.；labor market is by no means great, but companies are posting more job openings, and they are adding new employees at the fastest pace in a few years.
+未调用大模型，以下为原文关键信息摘录：The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.
 
 ### 要点
-- The U.S.
-- labor market is by no means great, but companies are posting more job openings, and they are adding new employees at the fastest pace in a few years.
+- The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.
 
-## 5. Caterpillar: An AI Slowdown Can Be Good For Backup Power Businesses
+## 2. Alliance Laundry Holdings Inc. (ALH) Presents at Goldman Sachs Industrials and Materials Conference 2026 Transcript
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T21:26:41.000Z
+- 风险等级: 低
+- 关键词: Alliance, Laundry, Holdings, Inc., ALH
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974192-alliance-laundry-holdings-inc-alh-presents-at-goldman-sachs-industrials-and-materials?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Alliance Laundry Holdings Inc.；(ALH) Goldman Sachs Industrials and Materials Conference 2026 December 2, 2026 2:10 PM EST Company Participants Michael Schoeb - CEO & Director Dean Nolden - Chief Financial Officer Conference Call Participants Susan Maklari - Goldman Sachs Group, Inc., Research Division Presentation Susan Maklari Goldman Sachs Group, Inc., Research Division All right.；Well, I think we're going to go ahead and get started.
+
+### 要点
+- Alliance Laundry Holdings Inc.
+- (ALH) Goldman Sachs Industrials and Materials Conference 2026 December 2, 2026 2:10 PM EST Company Participants Michael Schoeb - CEO & Director Dean Nolden - Chief Financial Officer Conference Call Participants Susan Maklari - Goldman Sachs Group, Inc., Research Division Presentation Susan Maklari Goldman Sachs Group, Inc., Research Division All right.
+- Well, I think we're going to go ahead and get started.
+
+## 3. Arrowhead Pharmaceuticals, Inc. (ARWR) Presents at Citi Annual Global Healthcare Conference 2026 Transcript
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T21:26:39.000Z
+- 风险等级: 低
+- 关键词: Arrowhead, Pharmaceuticals, Inc., ARWR, Presents
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974202-arrowhead-pharmaceuticals-inc-arwr-presents-at-citi-annual-global-healthcare-conference-2026?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Arrowhead Pharmaceuticals, Inc.；(ARWR) Citi Annual Global Healthcare Conference 2026 December 2, 2026 2:20 PM EST Company Participants Vincent Anzalone - Head of Investor Relations & VP Andy Davis - SVP of Cardiovascular & Head of Metabolic Franchise Conference Call Participants Eric Joseph - Citigroup Inc., Research Division Presentation Eric Joseph Citigroup Inc., Research Division I'm Eric Joseph, senior biotech analyst with the firm in our next fireside session is with Arrowhead Pharmaceuticals.；I'm joined by Head of IR, Vince Anzalone and SVP of the cardiovascular franchise, Andy Davis.
+
+### 要点
+- Arrowhead Pharmaceuticals, Inc.
+- (ARWR) Citi Annual Global Healthcare Conference 2026 December 2, 2026 2:20 PM EST Company Participants Vincent Anzalone - Head of Investor Relations & VP Andy Davis - SVP of Cardiovascular & Head of Metabolic Franchise Conference Call Participants Eric Joseph - Citigroup Inc., Research Division Presentation Eric Joseph Citigroup Inc., Research Division I'm Eric Joseph, senior biotech analyst with the firm in our next fireside session is with Arrowhead Pharmaceuticals.
+- I'm joined by Head of IR, Vince Anzalone and SVP of the cardiovascular franchise, Andy Davis.
+
+## 4. Celsius Holdings, Inc. (CELH) Presents at Morgan Stanley Global Consumer & Retail Conference Transcript
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T21:26:37.000Z
+- 风险等级: 低
+- 关键词: Celsius, Holdings, Inc., CELH, Presents
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974194-celsius-holdings-inc-celh-presents-at-morgan-stanley-global-consumer-and-retail-conference?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Celsius Holdings, Inc.；(CELH) Morgan Stanley Global Consumer & Retail Conference December 2, 2026 2:15 PM EST Company Participants Toby David - Chief of Staff Jarrod Langhans - Chief Financial Officer Conference Call Participants Eric Serotta - Morgan Stanley, Research Division Presentation Eric Serotta Morgan Stanley, Research Division Okay.；Good afternoon, everyone.
+
+### 要点
+- Celsius Holdings, Inc.
+- (CELH) Morgan Stanley Global Consumer & Retail Conference December 2, 2026 2:15 PM EST Company Participants Toby David - Chief of Staff Jarrod Langhans - Chief Financial Officer Conference Call Participants Eric Serotta - Morgan Stanley, Research Division Presentation Eric Serotta Morgan Stanley, Research Division Okay.
+- Good afternoon, everyone.
+
+## 5. Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth
+- 分类: 股市 / Stock Markets
+- 来源: MarketWatch
+- 发布时间: 2026-12-02T21:17:00+00:00
+- 风险等级: 中
+- 关键词: earnings, Salesforce, stock, sinks, stoke
+- 命中关注词: earnings
+- 原文链接: https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.
+
+### 要点
+- Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.
+
+## 6. Sana Biotechnology, Inc. (SANA) Presents at Citi Annual Global Healthcare Conference 2026 Transcript
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T21:16:47.000Z
+- 风险等级: 低
+- 关键词: Sana, Biotechnology, Inc., SANA, Presents
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974182-sana-biotechnology-inc-sana-presents-at-citi-annual-global-healthcare-conference-2026?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Sana Biotechnology, Inc.；(SANA) Citi Annual Global Healthcare Conference 2026 December 2, 2026 1:00 PM EST Company Participants Steven Harr - President, CEO & Director Brian Piper - Executive VP & CFO Conference Call Participants Samantha Semenkow - Citigroup Inc., Research Division Presentation Samantha Semenkow Citigroup Inc., Research Division Analyst here at Citi, and it is my pleasure to be hosting Sana's CEO, Steve Harr, and CFO, Brian Piper, at Citi's 2026 Global Healthcare Conference.；Steve, Brian, thank you so much for being here.
+
+### 要点
+- Sana Biotechnology, Inc.
+- (SANA) Citi Annual Global Healthcare Conference 2026 December 2, 2026 1:00 PM EST Company Participants Steven Harr - President, CEO & Director Brian Piper - Executive VP & CFO Conference Call Participants Samantha Semenkow - Citigroup Inc., Research Division Presentation Samantha Semenkow Citigroup Inc., Research Division Analyst here at Citi, and it is my pleasure to be hosting Sana's CEO, Steve Harr, and CFO, Brian Piper, at Citi's 2026 Global Healthcare Conference.
+- Steve, Brian, thank you so much for being here.
+
+## 7. StandardAero, Inc. (SARO) Presents at UBS Global Industrials and Transportation Conference 2026 Transcript
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T21:16:43.000Z
+- 风险等级: 低
+- 关键词: StandardAero, Inc., SARO, Presents, UBS
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974212-standardaero-inc-saro-presents-at-ubs-global-industrials-and-transportation-conference-2026?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：StandardAero, Inc.；(SARO) UBS Global Industrials and Transportation Conference 2026 December 2, 2026 1:50 PM EST Company Participants Paul McElhinney - CEO & Director Daniel Satterfield - CFO & Treasurer Conference Call Participants Gavin Parsons - UBS Investment Bank, Research Division Presentation Gavin Parsons UBS Investment Bank, Research Division All right.；Great.
+
+### 要点
+- StandardAero, Inc.
+- (SARO) UBS Global Industrials and Transportation Conference 2026 December 2, 2026 1:50 PM EST Company Participants Paul McElhinney - CEO & Director Daniel Satterfield - CFO & Treasurer Conference Call Participants Gavin Parsons - UBS Investment Bank, Research Division Presentation Gavin Parsons UBS Investment Bank, Research Division All right.
+- Great.
+
+## 8. EquipmentShare.com Inc. (EQPT) Presents at Goldman Sachs Industrials and Materials Conference 2026 Transcript
+- 分类: 公司财报与IPO / Earnings & IPO
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T21:16:41.000Z
+- 风险等级: 低
+- 关键词: ipo, EquipmentShare.com, Inc., EQPT, Presents
+- 命中关注词: ipo
+- 原文链接: https://seekingalpha.com/article/4974142-equipmentshare-com-inc-eqpt-presents-at-goldman-sachs-industrials-and-materials-conference?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：EquipmentShare.com Inc.；(EQPT) Goldman Sachs Industrials and Materials Conference 2026 December 2, 2026 12:10 PM EST Company Participants Jabbok Schlacks - Co-Founder, CEO & Director Presentation Unknown Analyst All right.；On to the afternoon session.
+
+### 要点
+- EquipmentShare.com Inc.
+- (EQPT) Goldman Sachs Industrials and Materials Conference 2026 December 2, 2026 12:10 PM EST Company Participants Jabbok Schlacks - Co-Founder, CEO & Director Presentation Unknown Analyst All right.
+- On to the afternoon session.
+
+## 9. Match Group, Inc. (MTCH) Presents at 30th Annual UBS Global Technology and AI Conference Transcript
 - 分类: 科技与创新 / Technology & Innovation
 - 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:43:59.000Z
+- 发布时间: 2026-12-02T21:16:39.000Z
 - 风险等级: 低
-- 关键词: Caterpillar, Slowdown, Can, Good, For
+- 关键词: Match, Group, Inc., MTCH, Presents
 - 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4973505-caterpillar-ai-slowdown-can-be-good-for-backup-power-businesses?source=feed_all_articles
+- 原文链接: https://seekingalpha.com/article/4974172-match-group-inc-mtch-presents-at-30th-annual-ubs-global-technology-and-ai-conference?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Investment Thesis Threats to the AI buildout are real, but so is the trajectory of AI adoption, token generation, and incorporation in almost every aspect of the economy.；I don't think that the world has even scratched the surface in terms of AI utilization.
+未调用大模型，以下为原文关键信息摘录：Match Group, Inc.；(MTCH) 30th Annual UBS Global Technology and AI Conference December 2, 2026 1:35 PM EST Company Participants Steven Bailey - Chief Financial Officer Presentation Unknown Analyst All right.；I guess we can get started.
 
 ### 要点
-- Investment Thesis Threats to the AI buildout are real, but so is the trajectory of AI adoption, token generation, and incorporation in almost every aspect of the economy.
-- I don't think that the world has even scratched the surface in terms of AI utilization.
+- Match Group, Inc.
+- (MTCH) 30th Annual UBS Global Technology and AI Conference December 2, 2026 1:35 PM EST Company Participants Steven Bailey - Chief Financial Officer Presentation Unknown Analyst All right.
+- I guess we can get started.
 
-## 6. Bloom Energy Teaming With SpaceX: Why I See Upside Into 2027
-- 分类: 公司财报与IPO / Earnings & IPO
+## 10. PEY: Downgrading To A Hold After The GARP Argument Weakens
+- 分类: 股市 / Stock Markets
 - 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:42:31.000Z
-- 风险等级: 中
-- 关键词: Bloom, Energy, Teaming, With, SpaceX
+- 发布时间: 2026-12-02T21:11:13.000Z
+- 风险等级: 低
+- 关键词: PEY, Downgrading, Hold, After, The
 - 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4973504-bloom-energy-teaming-with-spacex-why-i-see-upside-into-2027?source=feed_all_articles
+- 原文链接: https://seekingalpha.com/article/4974184-pey-downgrading-to-a-hold-after-the-garp-argument-weakens?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Summary - Bloom Energy Corporation remains a Buy: solid Q3 results, confirmed SpaceX business, and an evolving AI backdrop support upside despite volatility.；BE raised FY 2026 revenue guidance to $4.4 billionâ$4.6 billion after Q3 revenue rose 138% and non-GAAP gross margin reached 34.5%.；A reduced 35x multiple on $7.50 of FY 2028 non-GAAP EPS implies roughly $263 per share, reflecting a less sanguine AI outlook.
+未调用大模型，以下为原文关键信息摘录：Investment Thesis I last reviewed the Invesco High Yield Equity Dividend Achievers ETF (PEY) on August 28, 2026, when I rated it a "buy" primarily due to its strong growth-at-a-reasonable-price statistics.；Since that article was published, PEY has I last reviewed the Invesco High Yield Equity Dividend Achievers ETF (PEY) on August 28, 2026, when I rated it a "buy" primarily due to its strong growth-at-a-reasonable-price statistics.；Since that article was published, PEY has This article was written by Analystâs Disclosure: I/we have a beneficial long position in the shares of SCHD either through stock ownership, options, or other derivatives.
 
 ### 要点
-- Summary - Bloom Energy Corporation remains a Buy: solid Q3 results, confirmed SpaceX business, and an evolving AI backdrop support upside despite volatility.
-- BE raised FY 2026 revenue guidance to $4.4 billionâ$4.6 billion after Q3 revenue rose 138% and non-GAAP gross margin reached 34.5%.
-- A reduced 35x multiple on $7.50 of FY 2028 non-GAAP EPS implies roughly $263 per share, reflecting a less sanguine AI outlook.
+- Investment Thesis I last reviewed the Invesco High Yield Equity Dividend Achievers ETF (PEY) on August 28, 2026, when I rated it a "buy" primarily due to its strong growth-at-a-reasonable-price statistics.
+- Since that article was published, PEY has I last reviewed the Invesco High Yield Equity Dividend Achievers ETF (PEY) on August 28, 2026, when I rated it a "buy" primarily due to its strong growth-at-a-reasonable-price statistics.
+- Since that article was published, PEY has This article was written by Analystâs Disclosure: I/we have a beneficial long position in the shares of SCHD either through stock ownership, options, or other derivatives.
 
-## 7. Coty Inc. 2027 Q1 - Results - Earnings Call Presentation
-- 分类: 公司财报与IPO / Earnings & IPO
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:42:24.000Z
-- 风险等级: 低
-- 关键词: earnings, Coty, Inc., 2027, Results
-- 命中关注词: earnings
-- 原文链接: https://seekingalpha.com/article/4973549-coty-inc-2027-q1-results-earnings-call-presentation?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：The following slide deck was published by Coty Inc.；in conjunction with their 2027 Q1 earnings call.；This article was written by Seeking Alpha's transcripts team is responsible for the development of all of our transcript-related projects.
-
-### 要点
-- The following slide deck was published by Coty Inc.
-- in conjunction with their 2027 Q1 earnings call.
-- This article was written by Seeking Alpha's transcripts team is responsible for the development of all of our transcript-related projects.
-
-## 8. Nvidia is coming up on a key financial filing deadline that investors are watching closely
-- 分类: 综合资讯 / General News
-- 来源: MarketWatch
-- 发布时间: 2026-12-01T15:42:00+00:00
-- 风险等级: 低
-- 关键词: Nvidia, coming, key, financial, filing
-- 命中关注词: 无
-- 原文链接: https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：If Nvidia doesn’t submit its 10-Q filing by Dec.；4, it could further fuel uncertainty, experts say
-
-### 要点
-- If Nvidia doesn’t submit its 10-Q filing by Dec.
-- 4, it could further fuel uncertainty, experts say
-
-## 9. Encompass Health
-- 分类: 公司财报与IPO / Earnings & IPO
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:41:45.000Z
-- 风险等级: 低
-- 关键词: Encompass, Health, Seeking Alpha
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4973503-encompass-healths-health-keeps-getting-better?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Summary - Encompass Health Corporation remains a soft "Buy": the easy money may have been made, but its valuation is reasonable for the risk.；EHC's third-quarter revenue rose 8.9% as bed capacity, occupancy, discharges, and reimbursement improved, although adjusted operating cash flow declined.；Management raised 2026 revenue guidance to $6.45 billionâ$6.50 billion and EBITDA guidance to $1.395 billionâ$1.415 billion.
-
-### 要点
-- Summary - Encompass Health Corporation remains a soft "Buy": the easy money may have been made, but its valuation is reasonable for the risk.
-- EHC's third-quarter revenue rose 8.9% as bed capacity, occupancy, discharges, and reimbursement improved, although adjusted operating cash flow declined.
-- Management raised 2026 revenue guidance to $6.45 billionâ$6.50 billion and EBITDA guidance to $1.395 billionâ$1.415 billion.
-
-## 10. Ecopetrol: The Profit Orientation Separates It From Many Government Run Entities
-- 分类: 债市 / Bond Markets
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:40:00.000Z
-- 风险等级: 低
-- 关键词: bond, Ecopetrol, The, Profit, Orientation
-- 命中关注词: bond
-- 原文链接: https://seekingalpha.com/article/4973452-ecopetrol-the-profit-orientation-separates-it-from-many-government-run-entities?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Ecopetrol (EC) is as diversified as many known super-majors.；But the government label, in my opinion, hurts.；Yet listening to the conference call reveals a fairly disciplined approach based upon profitability.
-
-### 要点
-- Ecopetrol (EC) is as diversified as many known super-majors.
-- But the government label, in my opinion, hurts.
-- Yet listening to the conference call reveals a fairly disciplined approach based upon profitability.
-
-## 11. Accendra Health, Inc. (ACCH) Shareholder/Analyst Call Prepared Remarks Transcript
-- 分类: 综合资讯 / General News
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:31:19+00:00
-- 风险等级: 低
-- 关键词: Accendra, Health, Inc., ACCH, Shareholder
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4973507-accendra-health-inc-acch-shareholder-analyst-call-prepared-remarks-transcript?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Accendra Health, Inc.；(ACCH) Shareholder/Analyst Call Prepared Remarks Transcript
-
-### 要点
-- Accendra Health, Inc.
-- (ACCH) Shareholder/Analyst Call Prepared Remarks Transcript
-
-## 12. Candel Therapeutics, Inc. (CADL) Discusses FDA Feedback on Biologics License Application for Aglatimagene Besadenovec Transcript
-- 分类: 监管与合规 / Regulation & Compliance
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:31:18.000Z
-- 风险等级: 低
-- 关键词: Candel, Therapeutics, Inc., CADL, Discusses
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4973519-candel-therapeutics-inc-cadl-discusses-fda-feedback-on-biologics-license-application-for?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Candel Therapeutics, Inc.；(CADL) Discusses FDA Feedback on Biologics License Application for Aglatimagene Besadenovec November 30, 2026 8:30 AM EST Company Participants Theodore Jenkins - Vice President of Investor Relations & Business Development Paul-Peter Tak - President, CEO & Director Susan Stewart - Chief Regulatory Officer Garrett Nichols Francesca Barone - Chief Scientific Officer Conference Call Participants Stephen Willey - Stifel, Nicolaus & Company, Incorporated, Research Division Maurice Raycroft - Jefferies LLC, Research Division Imogen Mansfield - Cantor Fitzgerald & Co., Research Division Andres Maldonado - H.C.；Wainwright & Co, LLC, Research Division Oliver McCammon - LifeSci Capital, LLC, Research Division Brian Kemp Dolliver - Brookline Capital Markets, LLC, Research Division Presentation Operator Good morning, and welcome to the Candel Therapeutics Conference Call, where the company will be providing a regulatory update for aglatimagene besadenovec in localized prostate cancer.
-
-### 要点
-- Candel Therapeutics, Inc.
-- (CADL) Discusses FDA Feedback on Biologics License Application for Aglatimagene Besadenovec November 30, 2026 8:30 AM EST Company Participants Theodore Jenkins - Vice President of Investor Relations & Business Development Paul-Peter Tak - President, CEO & Director Susan Stewart - Chief Regulatory Officer Garrett Nichols Francesca Barone - Chief Scientific Officer Conference Call Participants Stephen Willey - Stifel, Nicolaus & Company, Incorporated, Research Division Maurice Raycroft - Jefferies LLC, Research Division Imogen Mansfield - Cantor Fitzgerald & Co., Research Division Andres Maldonado - H.C.
-- Wainwright & Co, LLC, Research Division Oliver McCammon - LifeSci Capital, LLC, Research Division Brian Kemp Dolliver - Brookline Capital Markets, LLC, Research Division Presentation Operator Good morning, and welcome to the Candel Therapeutics Conference Call, where the company will be providing a regulatory update for aglatimagene besadenovec in localized prostate cancer.
-
-## 13. Eastman Chemical Company (EMN) Presents at Citi Chemicals and Basic Materials Conference Transcript
-- 分类: 公司财报与IPO / Earnings & IPO
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:31:16.000Z
-- 风险等级: 低
-- 关键词: earnings, Eastman, Chemical, Company, EMN
-- 命中关注词: earnings
-- 原文链接: https://seekingalpha.com/article/4973490-eastman-chemical-company-emn-presents-at-citi-chemicals-and-basic-materials-conference?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Eastman Chemical Company (EMN) Citi Chemicals and Basic Materials Conference December 1, 2026 8:00 AM EST Company Participants William McLain - CFO & Executive VP Conference Call Participants Patrick Cunningham - Citigroup Inc., Research Division Presentation Patrick Cunningham Citigroup Inc., Research Division Thanks for joining us.；For our first fireside chat this morning, I'm joined by Eastman and delighted to introduce Willie McLain, EVP and CFO.；As many of you know, Willie has served as the CFO since 2020 and has served several high-level finance and accounting roles throughout the organization in the U.S., Asia and Europe and has worked with business teams on strategic planning and portfolio optimization since joining Eastman in 2000.
-
-### 要点
-- Eastman Chemical Company (EMN) Citi Chemicals and Basic Materials Conference December 1, 2026 8:00 AM EST Company Participants William McLain - CFO & Executive VP Conference Call Participants Patrick Cunningham - Citigroup Inc., Research Division Presentation Patrick Cunningham Citigroup Inc., Research Division Thanks for joining us.
-- For our first fireside chat this morning, I'm joined by Eastman and delighted to introduce Willie McLain, EVP and CFO.
-- As many of you know, Willie has served as the CFO since 2020 and has served several high-level finance and accounting roles throughout the organization in the U.S., Asia and Europe and has worked with business teams on strategic planning and portfolio optimization since joining Eastman in 2000.
-
-## 14. BrasilAgro: Dragged By Brazil Factors Even As Fundamentals Are Improving Marginally
-- 分类: 综合资讯 / General News
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:30:28.000Z
-- 风险等级: 低
-- 关键词: BrasilAgro, Dragged, Brazil, Factors, Even
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4973496-brasilagro-dragged-by-brazil-factors-even-as-fundamentals-are-improving-marginally?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：I have not covered BrasilAgro - Companhia Brasileira de Propriedades AgrÃcolas (LND) since May.；Back then, the war with Iran was at its peak, putting pressure on fertilizer prices, and management was warning about El NiÃ±o.；A lot I have not covered BrasilAgro - Companhia Brasileira de Propriedades AgrÃcolas (LND) since May.
-
-### 要点
-- I have not covered BrasilAgro - Companhia Brasileira de Propriedades AgrÃcolas (LND) since May.
-- Back then, the war with Iran was at its peak, putting pressure on fertilizer prices, and management was warning about El NiÃ±o.
-- A lot I have not covered BrasilAgro - Companhia Brasileira de Propriedades AgrÃcolas (LND) since May.
-
-## 15. RioCan REIT: Downgrading To A
-- 分类: 楼市与房地产 / Real Estate & Housing
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:30:00.000Z
-- 风险等级: 低
-- 关键词: real estate, RioCan, REIT, Downgrading, Seeking Alpha
-- 命中关注词: real estate
-- 原文链接: https://seekingalpha.com/article/4973203-riocan-reit-downgrading-to-hold-after-strong-performance?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Introduction As it has been almost two years since I last provided an update on RioCan REIT (RIOCF) (REI.UN:CA), I figured it is time they have another look at this Canadian commercial real estate investment trust.；Despite the increasing interest rates
-
-### 要点
-- Introduction As it has been almost two years since I last provided an update on RioCan REIT (RIOCF) (REI.UN:CA), I figured it is time they have another look at this Canadian commercial real estate investment trust.
-- Despite the increasing interest rates
-
-## 16. MP Materials: Analysts Cut Targets, The Momentum Is Negative - And It's A Strong Buy
-- 分类: 综合资讯 / General News
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:28:43+00:00
-- 风险等级: 低
-- 关键词: Materials, Analysts, Cut, Targets, The
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4973495-mp-materials-analysts-cut-targets-momentum-is-negative-and-its-a-strong-buy?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：MP Materials: Analysts Cut Targets, The Momentum Is Negative - And It's A Strong Buy
-
-### 要点
-- MP Materials: Analysts Cut Targets, The Momentum Is Negative - And It's A Strong Buy
-
-## 17. Was That The Bottom?
-- 分类: 大宗商品 / Commodities
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:28:00.000Z
-- 风险等级: 低
-- 关键词: fed, gold, Was, That, The
-- 命中关注词: fed, gold
-- 原文链接: https://seekingalpha.com/article/4973494-was-that-the-bottom?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：By Brien Lundin Gold â and other risk assets â made a stunning rebound last week.；Now weâll have to wait to see what the Fed says on December 9th.；The markets went into free fall last Wednesday, with commodities and equities By Brien Lundin Gold â and other risk assets â made a stunning rebound last week.
-
-### 要点
-- By Brien Lundin Gold â and other risk assets â made a stunning rebound last week.
-- Now weâll have to wait to see what the Fed says on December 9th.
-- The markets went into free fall last Wednesday, with commodities and equities By Brien Lundin Gold â and other risk assets â made a stunning rebound last week.
-
-## 18. Cerebras’s stock soars toward best day ever following Nvidia partnership
+## 11. Snowflake’s stock pops as blowout sales forecast outweighs earnings miss
 - 分类: 股市 / Stock Markets
 - 来源: MarketWatch
-- 发布时间: 2026-12-01T15:24:00+00:00
+- 发布时间: 2026-12-02T21:10:00+00:00
 - 风险等级: 低
-- 关键词: ipo, Cerebras, stock, soars, toward
-- 命中关注词: ipo
-- 原文链接: https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories
+- 关键词: earnings, Snowflake, stock, pops, blowout
+- 命中关注词: earnings
+- 原文链接: https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Shares of the chip maker remain well below their IPO price.
+未调用大模型，以下为原文关键信息摘录：Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.
 
 ### 要点
-- Shares of the chip maker remain well below their IPO price.
+- Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.
 
-## 19. Job openings rose in October to highest level in more than two years
+## 12. 2008 DÃ©JÃ Vu: The Alarming Gap Between AI Credit Ratings And CDS Spreads
+- 分类: 科技与创新 / Technology & Innovation
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T21:08:00.000Z
+- 风险等级: 高
+- 关键词: 2008, The, Alarming, Gap, Between
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974097-2008-dj-vu-alarming-gap-between-ai-credit-ratings-and-cds-spreads?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Trust credit default swaps (CDS), not credit ratings September 15, 2008, Lehman Brothers filed for Chapter 11 bankruptcy, triggering one of the most violent sell-offs since the Great Depression.；The main problem wasnât the bankruptcy itself, but the widespread sense of fear and uncertainty coming
+
+### 要点
+- Trust credit default swaps (CDS), not credit ratings September 15, 2008, Lehman Brothers filed for Chapter 11 bankruptcy, triggering one of the most violent sell-offs since the Great Depression.
+- The main problem wasnât the bankruptcy itself, but the widespread sense of fear and uncertainty coming
+
+## 13. Gilead Sciences, Inc. (GILD) Presents at 9th Annual Evercore ISI HealthCONx Conference Transcript
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T21:06:37+00:00
+- 风险等级: 低
+- 关键词: Gilead, Sciences, Inc., GILD, Presents
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974132-gilead-sciences-inc-gild-presents-at-9th-annual-evercore-isi-healthconx-conference-transcript?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Gilead Sciences, Inc.；(GILD) Presents at 9th Annual Evercore ISI HealthCONx Conference Transcript
+
+### 要点
+- Gilead Sciences, Inc.
+- (GILD) Presents at 9th Annual Evercore ISI HealthCONx Conference Transcript
+
+## 14. Salesforce stock sinks 10% on weak earnings and revenue forecast
 - 分类: 股市 / Stock Markets
 - 来源: CNBC Top News
-- 发布时间: 2026-12-01T15:21:07+0000
-- 风险等级: 中
-- 关键词: inflation, dow jones, Job, openings, rose
-- 命中关注词: inflation, dow jones
-- 原文链接: https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Job openings popped in October to their highest level in nearly two and a half years, though hiring actually decreased, the Bureau of Labor Statistics reported Tuesday.；Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024, according to the bureau's Job Openings and Labor Turnover Survey.；The jump was due in large part to a surge in openings for finance-related jobs, which rose by 161,000.
-
-### 要点
-- Job openings popped in October to their highest level in nearly two and a half years, though hiring actually decreased, the Bureau of Labor Statistics reported Tuesday.
-- Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024, according to the bureau's Job Openings and Labor Turnover Survey.
-- The jump was due in large part to a surge in openings for finance-related jobs, which rose by 161,000.
-
-## 20. Touchstone Large Cap Focused Fund Q3 2026 Commentary
-- 分类: 央行与货币政策 / Central Bank & Monetary Policy
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:20:00.000Z
+- 发布时间: 2026-12-02T21:03:40+0000
 - 风险等级: 低
-- 关键词: federal reserve, treasury, Touchstone, Large, Cap
-- 命中关注词: federal reserve, treasury
-- 原文链接: https://seekingalpha.com/article/4973525-touchstone-large-cap-focused-fund-q3-2026-commentary?source=feed_all_articles
+- 关键词: earnings, s&p 500, Salesforce, stock, sinks
+- 命中关注词: earnings, s&p 500
+- 原文链接: https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Market Recap U.S.；equities advanced during the third quarter of 2026, although strength beneath the surface remained uneven.；A September Federal Reserve rate increase and higher Treasury yields remained important macroeconomic considerations.
+未调用大模型，以下为原文关键信息摘录：Salesforce shares dropped 10% in extended trading on Wednesday after the cloud software vendor issued quarterly guidance that fell short of analysts' estimates.；Here's how the company did relative to LSEG consensus: - Earnings per share: $4.14 adjusted vs.；$3.44 expected - Revenue: $11.63 billion vs.
 
 ### 要点
-- Market Recap U.S.
-- equities advanced during the third quarter of 2026, although strength beneath the surface remained uneven.
-- A September Federal Reserve rate increase and higher Treasury yields remained important macroeconomic considerations.
+- Salesforce shares dropped 10% in extended trading on Wednesday after the cloud software vendor issued quarterly guidance that fell short of analysts' estimates.
+- Here's how the company did relative to LSEG consensus: - Earnings per share: $4.14 adjusted vs.
+- $3.44 expected - Revenue: $11.63 billion vs.
 
-## 21. Position Your Portfolio For A Higher-Rate Market
-- 分类: 股市 / Stock Markets
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:20:00.000Z
-- 风险等级: 中
-- 关键词: fed, federal reserve, interest rate, rate hike, inflation
-- 命中关注词: fed, federal reserve, interest rate, rate hike, inflation, s&p 500, nasdaq, bond, tariff, earnings
-- 原文链接: https://seekingalpha.com/article/4973526-position-your-portfolio-for-a-higher-rate-market?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：This transcript was generated by AI.；It is not curated or reviewed and is provided for convenience and information purposes only.；The accuracy and completeness of the transcript are not guaranteed.
-
-### 要点
-- This transcript was generated by AI.
-- It is not curated or reviewed and is provided for convenience and information purposes only.
-- The accuracy and completeness of the transcript are not guaranteed.
-
-## 22. I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?
-- 分类: 综合资讯 / General News
-- 来源: MarketWatch
-- 发布时间: 2026-12-01T15:20:00+00:00
-- 风险等级: 低
-- 关键词: used, air, miles, purchase, flights
-- 命中关注词: 无
-- 原文链接: https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”
-
-### 要点
-- “Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”
-
-## 23. Nomura Strategic Income Fund Q3 2026 Commentary
-- 分类: 宏观经济 / Macroeconomics
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:15:00.000Z
-- 风险等级: 低
-- 关键词: fed, federal reserve, gdp, Nomura, Strategic
-- 命中关注词: fed, federal reserve, gdp
-- 原文链接: https://seekingalpha.com/article/4973492-nomura-strategic-income-fund-q3-2026-commentary?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Market review The economy maintained strong momentum through 3Q26 despite mounting geopolitical and inflationary pressures.；At the end of the quarter, the Atlanta Federal Reserve's (Fed's) gross domestic product (GDP) forecast for 3Q was 5.1%, a sharp increase from the more
-
-### 要点
-- Market review The economy maintained strong momentum through 3Q26 despite mounting geopolitical and inflationary pressures.
-- At the end of the quarter, the Atlanta Federal Reserve's (Fed's) gross domestic product (GDP) forecast for 3Q was 5.1%, a sharp increase from the more
-
-## 24. My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?
-- 分类: 综合资讯 / General News
-- 来源: MarketWatch
-- 发布时间: 2026-12-01T15:15:00+00:00
-- 风险等级: 低
-- 关键词: wealthy, brother, and, split, 000
-- 命中关注词: 无
-- 原文链接: https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：“My costs last year came to $3,000, and they went straight onto my credit card.”
-
-### 要点
-- “My costs last year came to $3,000, and they went straight onto my credit card.”
-
-## 25. My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?
-- 分类: 楼市与房地产 / Real Estate & Housing
-- 来源: MarketWatch
-- 发布时间: 2026-12-01T15:15:00+00:00
-- 风险等级: 低
-- 关键词: housing, husband, covers, his, dad
-- 命中关注词: housing
-- 原文链接: https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”
-
-### 要点
-- “His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”
-
-## 26. Veolia Environnement SA (VEOEY) Discusses Innovation and Resource Challenges Across Asia Pacific Transcript
-- 分类: 综合资讯 / General News
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:11:21+00:00
-- 风险等级: 低
-- 关键词: Veolia, Environnement, VEOEY, Discusses, Innovation
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4973416-veolia-environnement-sa-veoey-discusses-innovation-and-resource-challenges-across-asia?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Veolia Environnement SA (VEOEY) Discusses Innovation and Resource Challenges Across Asia Pacific Transcript
-
-### 要点
-- Veolia Environnement SA (VEOEY) Discusses Innovation and Resource Challenges Across Asia Pacific Transcript
-
-## 27. Talos Energy: More Debt And Less Upside (Rating Downgrade)
-- 分类: 能源与资源 / Energy & Resources
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:10:47.000Z
-- 风险等级: 低
-- 关键词: Talos, Energy, More, Debt, And
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4973488-talos-energy-more-debt-and-less-upside-rating-downgrade?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Summary - I re-rate Talos Energy Inc.；to Hold: acquisition benefits have yet to offset higher debt, and the updated valuation offers insufficient upside.；Q3 adjusted EBITDA held near $406 million, but lower hedging losses masked an 8.5% decline excluding hedges; adjusted free cash flow fell nearly 20%.
-
-### 要点
-- Summary - I re-rate Talos Energy Inc.
-- to Hold: acquisition benefits have yet to offset higher debt, and the updated valuation offers insufficient upside.
-- Q3 adjusted EBITDA held near $406 million, but lower hedging losses masked an 8.5% decline excluding hedges; adjusted free cash flow fell nearly 20%.
-
-## 28. Minerals Technologies: A Big Deal Raises Some Questions
-- 分类: 股市 / Stock Markets
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:10:00.000Z
-- 风险等级: 低
-- 关键词: earnings, Minerals, Technologies, Big, Deal
-- 命中关注词: earnings
-- 原文链接: https://seekingalpha.com/article/4973464-minerals-technologies-a-big-deal-raises-some-questions?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Shares of Minerals Technologies (MTX) hit the news wires as the company announced a large acquisition.；The company has reached a near-billion-dollar deal to acquire Clariant's adsorbents business, a transaction set to transform the business to Summary - I remain cautious on Minerals Technologies: its $957 million Clariant adsorbents acquisition adds substantial leverage for modest near-term accretion.；Minerals Technologies trades around 10 times standalone earnings, but sales and earnings have shown little growth in recent years.
-
-### 要点
-- Shares of Minerals Technologies (MTX) hit the news wires as the company announced a large acquisition.
-- The company has reached a near-billion-dollar deal to acquire Clariant's adsorbents business, a transaction set to transform the business to Summary - I remain cautious on Minerals Technologies: its $957 million Clariant adsorbents acquisition adds substantial leverage for modest near-term accretion.
-- Minerals Technologies trades around 10 times standalone earnings, but sales and earnings have shown little growth in recent years.
-
-## 29. Trump reportedly wants a U.S. stake in Nvidia. Here’s how past bets have paid off.
-- 分类: 综合资讯 / General News
-- 来源: MarketWatch
-- 发布时间: 2026-12-01T15:10:00+00:00
-- 风险等级: 低
-- 关键词: Trump, reportedly, wants, U.S., stake
-- 命中关注词: 无
-- 原文链接: https://www.marketwatch.com/story/trump-reportedly-wants-a-u-s-stake-in-nvidia-heres-how-past-bets-have-paid-off-3e5b3677?mod=mw_rss_topstories
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：The Trump administration has taken stakes in U.S.；companies like Intel and MP Materials viewed as critical to U.S.；technological dominance.
-
-### 要点
-- The Trump administration has taken stakes in U.S.
-- companies like Intel and MP Materials viewed as critical to U.S.
-- technological dominance.
-
-## 30. EU Brake On Chinese Hybrid Influx Is No Reason For Carmakers To Slow Down
-- 分类: 综合资讯 / General News
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:09:00+00:00
-- 风险等级: 低
-- 关键词: Brake, Chinese, Hybrid, Influx, Reason
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4973487-eu-brake-chinese-hybrid-influx-no-reason-carmakers-slow-down?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：EU Brake On Chinese Hybrid Influx Is No Reason For Carmakers To Slow Down
-
-### 要点
-- EU Brake On Chinese Hybrid Influx Is No Reason For Carmakers To Slow Down
-
-## 31. Position For The Recovery With SPYI And TSPY
-- 分类: 股市 / Stock Markets
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:07:18.000Z
-- 风险等级: 中
-- 关键词: s&p 500, earnings, Position, For, The
-- 命中关注词: s&p 500, earnings
-- 原文链接: https://seekingalpha.com/article/4973484-position-for-the-recovery-with-spyi-and-tspy?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Summary - Stocks look attractive: AI slowdown fears appear overblown, the S&P 500 trades at 17.6 times forward earnings, and support has held near 7,000.；The NEOS S&P 500 High Income ETF (SPYI) offers a 12.5% trailing yield, but a sharp V-shaped recovery could lead to underperformance.；SPYIâs call-writing overlay limits upside despite flexibility to purchase calls; total returns have lagged SPY by 22% since inception.
-
-### 要点
-- Summary - Stocks look attractive: AI slowdown fears appear overblown, the S&P 500 trades at 17.6 times forward earnings, and support has held near 7,000.
-- The NEOS S&P 500 High Income ETF (SPYI) offers a 12.5% trailing yield, but a sharp V-shaped recovery could lead to underperformance.
-- SPYIâs call-writing overlay limits upside despite flexibility to purchase calls; total returns have lagged SPY by 22% since inception.
-
-## 32. Fidelity Floating Rate High Income Fund Q3 2026 Commentary
+## 15. SNXX: Sandisk
 - 分类: 基金与理财 / Funds & Wealth Management
 - 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:07:00.000Z
-- 风险等级: 低
-- 关键词: Fidelity, Floating, Rate, High, Income
+- 发布时间: 2026-12-02T21:00:01.000Z
+- 风险等级: 中
+- 关键词: SNXX, Sandisk, Seeking Alpha
 - 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4973485-fidelity-floating-rate-high-income-fund-q3-2026-commentary?source=feed_all_articles
+- 原文链接: https://seekingalpha.com/article/4974181-snxx-sandisks-reset-looks-attractive-but-the-2x-etf-needs-a-confirmed-breakout-first?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Investment Approach - FidelityÂ® Floating Rate High Income Fund is a diversified leveraged-loan strategy focused on investing primarily in loans that banks have made to non-investment-grade companies.；We apply a core investment approach, with the majority of
+未调用大模型，以下为原文关键信息摘录：The market sell-off may be nearing exhaustion, setting the stage for a new bull market.；With Sandisk Corporation (SNDK) off 69% from its peak, I believe that the reset has created a new opportunity to Summary - Tradr 2X Long SNDK Daily ETF is a Hold: Sandisk Corporation could rebound, but near-term chop makes leveraged entry timing critical.；SNDK looks fairly valued at $225, or 7.35x estimated FY29 EV/aEBITDA; a breach of $66 support would break the leveraged trade thesis.
 
 ### 要点
-- Investment Approach - FidelityÂ® Floating Rate High Income Fund is a diversified leveraged-loan strategy focused on investing primarily in loans that banks have made to non-investment-grade companies.
-- We apply a core investment approach, with the majority of
+- The market sell-off may be nearing exhaustion, setting the stage for a new bull market.
+- With Sandisk Corporation (SNDK) off 69% from its peak, I believe that the reset has created a new opportunity to Summary - Tradr 2X Long SNDK Daily ETF is a Hold: Sandisk Corporation could rebound, but near-term chop makes leveraged entry timing critical.
+- SNDK looks fairly valued at $225, or 7.35x estimated FY29 EV/aEBITDA; a breach of $66 support would break the leveraged trade thesis.
 
-## 33. Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal
-- 分类: 股市 / Stock Markets
-- 来源: MarketWatch
-- 发布时间: 2026-12-01T15:06:00+00:00
-- 风险等级: 低
-- 关键词: Bloom, Energy, stock, surging, investors
-- 命中关注词: 无
-- 原文链接: https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：A potential team-up may amount to around $15 billion in sales for Bloom, analysts say.
-
-### 要点
-- A potential team-up may amount to around $15 billion in sales for Bloom, analysts say.
-
-## 34. FedEx Corporation (FDX) Presents at UBS Global Industrials and Transportation Conference 2026 - Slideshow
+## 16. Forrester Research: Falling Contract Values May Lead To A Further De-Rating
 - 分类: 公司财报与IPO / Earnings & IPO
 - 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:02:09.000Z
+- 发布时间: 2026-12-02T20:57:08.000Z
 - 风险等级: 低
-- 关键词: earnings, FedEx, Corporation, FDX, Presents
+- 关键词: earnings, Forrester, Research, Falling, Contract
 - 命中关注词: earnings
-- 原文链接: https://seekingalpha.com/article/4973517-fedex-corporation-fdx-presents-at-ubs-global-industrials-and-transportation-conference-2026?source=feed_all_articles
+- 原文链接: https://seekingalpha.com/article/4974180-forrester-research-falling-contract-values-may-lead-to-a-further-de-rating?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：The following slide deck was published by FedEx Corporation in conjunction with this event.；This article was written by Seeking Alpha's transcripts team is responsible for the development of all of our transcript-related projects.；We currently publish thousands of quarterly earnings calls per quarter on our site and are continuing to grow and expand our coverage.
+未调用大模型，以下为原文关键信息摘录：Summary - Forrester Research remains a Strong Sell: four years of declining contract value and unproven sustainable AI monetization cloud earnings visibility.；Despite a 3Q26 consensus beat, FORR's revenue fell 9% and contract value declined 3.5%; full-year EPS is expected to fall around 30%.；FORR trades at roughly 12x forward earnings, matching Gartner despite weaker growth; competing AI research tools offered without surcharges threaten monetization.
 
 ### 要点
-- The following slide deck was published by FedEx Corporation in conjunction with this event.
-- This article was written by Seeking Alpha's transcripts team is responsible for the development of all of our transcript-related projects.
-- We currently publish thousands of quarterly earnings calls per quarter on our site and are continuing to grow and expand our coverage.
+- Summary - Forrester Research remains a Strong Sell: four years of declining contract value and unproven sustainable AI monetization cloud earnings visibility.
+- Despite a 3Q26 consensus beat, FORR's revenue fell 9% and contract value declined 3.5%; full-year EPS is expected to fall around 30%.
+- FORR trades at roughly 12x forward earnings, matching Gartner despite weaker growth; competing AI research tools offered without surcharges threaten monetization.
 
-## 35. Victrex plc (VTXPY) Q4 2026 Earnings Call Transcript
-- 分类: 公司财报与IPO / Earnings & IPO
+## 17. Revolve Group, Inc. (RVLV) Presents at Morgan Stanley Global Consumer & Retail Conference Prepared Remarks Transcript
+- 分类: 综合资讯 / General News
 - 来源: Seeking Alpha
-- 发布时间: 2026-12-01T15:01:16.000Z
+- 发布时间: 2026-12-02T20:56:38.000Z
 - 风险等级: 低
-- 关键词: earnings, Victrex, plc, VTXPY, 2026
-- 命中关注词: earnings
-- 原文链接: https://seekingalpha.com/article/4973419-victrex-plc-vtxpy-q4-2026-earnings-call-transcript?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Company Participants James Routh - CEO & Executive Director Chris Gilbert - Interim Chief Financial Officer Conference Call Participants Henry Carver - Singer Capital Markets Securities Limited, Research Division Andrew Douglas - Jefferies LLC, Research Division Samuel Cullen - Peel Hunt LLP, Research Division Samuel Dindol - Stifel, Nicolaus & Company, Incorporated, Research Division Kevin Fogarty - Deutsche Bank AG, Research Division Angelina Glazova - JPMorgan Chase & Co, Research Division Presentation James Routh CEO & Executive Director Well, good morning everyone and thank you for joining the Victrex Full Year Results Presentation.；So, today I'll start with this year's highlights before Chris Gilbert, our interim CFO, takes you through the financial results.；I'll then return to the PEEK market, our competitive advantages, and our plans to unlock Victrex's potential for long-term profit growth.
-
-### 要点
-- Company Participants James Routh - CEO & Executive Director Chris Gilbert - Interim Chief Financial Officer Conference Call Participants Henry Carver - Singer Capital Markets Securities Limited, Research Division Andrew Douglas - Jefferies LLC, Research Division Samuel Cullen - Peel Hunt LLP, Research Division Samuel Dindol - Stifel, Nicolaus & Company, Incorporated, Research Division Kevin Fogarty - Deutsche Bank AG, Research Division Angelina Glazova - JPMorgan Chase & Co, Research Division Presentation James Routh CEO & Executive Director Well, good morning everyone and thank you for joining the Victrex Full Year Results Presentation.
-- So, today I'll start with this year's highlights before Chris Gilbert, our interim CFO, takes you through the financial results.
-- I'll then return to the PEEK market, our competitive advantages, and our plans to unlock Victrex's potential for long-term profit growth.
-
-## 36. Teladoc: Cheap For A Reason, Too Crowded To Short
-- 分类: 公司财报与IPO / Earnings & IPO
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-01T14:54:14.000Z
-- 风险等级: 低
-- 关键词: Teladoc, Cheap, For, Reason, Too
+- 关键词: Revolve, Group, Inc., RVLV, Presents
 - 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4973481-teladoc-cheap-for-a-reason-too-crowded-to-short?source=feed_all_articles
+- 原文链接: https://seekingalpha.com/article/4974130-revolve-group-inc-rvlv-presents-at-morgan-stanley-global-consumer-and-retail-conference?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Investment thesis In 2027, I expect Teladoc Health, Inc.；(TDOC) to earn more at the adjusted EBITDA level than it did this year, although revenue will probably decrease again.；In Integrated Care, I am counting on growth of about In 2027, I expect Teladoc Health, Inc.
+未调用大模型，以下为原文关键信息摘录：Revolve Group, Inc.；(RVLV) Morgan Stanley Global Consumer & Retail Conference December 2, 2026 11:45 AM EST Company Participants Jesse Timmermans - Chief Financial Officer Conference Call Participants Nathaniel Feather - Morgan Stanley, Research Division Presentation Nathaniel Feather Morgan Stanley, Research Division Okay.；Awesome.
 
 ### 要点
-- Investment thesis In 2027, I expect Teladoc Health, Inc.
-- (TDOC) to earn more at the adjusted EBITDA level than it did this year, although revenue will probably decrease again.
-- In Integrated Care, I am counting on growth of about In 2027, I expect Teladoc Health, Inc.
+- Revolve Group, Inc.
+- (RVLV) Morgan Stanley Global Consumer & Retail Conference December 2, 2026 11:45 AM EST Company Participants Jesse Timmermans - Chief Financial Officer Conference Call Participants Nathaniel Feather - Morgan Stanley, Research Division Presentation Nathaniel Feather Morgan Stanley, Research Division Okay.
+- Awesome.
 
-## 37. Jim Cramer's top 10 things to watch in the stock market Tuesday
+## 18. DHS Vs. SCHD: Both Beat The S&P 500, But Only One Could Do It Again In 2027
 - 分类: 股市 / Stock Markets
-- 来源: CNBC Top News
-- 发布时间: 2026-12-01T14:04:18+0000
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:54:19.000Z
 - 风险等级: 低
-- 关键词: stock market, nasdaq, bond, ipo, earnings
-- 命中关注词: stock market, nasdaq, bond, ipo, earnings
-- 原文链接: https://www.cnbc.com/investingclub/2026/12/01/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html
+- 关键词: s&p 500, earnings, DHS, Vs., SCHD
+- 命中关注词: s&p 500, earnings
+- 原文链接: https://seekingalpha.com/article/4974177-dhs-vs-schd-both-beat-the-s-and-p-500-but-only-one-could-do-it-again-in-2027?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：My top 10 things to watch Tuesday, Dec.；1 1.；Nvidia headlines are coming fast and furious: Jensen Huang's closed-door testimony before House leaders is today.
+未调用大模型，以下为原文关键信息摘录：Those who follow me know how much I bet, in 2026, on high-dividend ETFs.；And the reason was simply that these funds had a positive shareholder yield, thanks precisely to dividends, while â¦ on the other side, the classic S&P 500, weighed down Summary - The WisdomTree US High Dividend Fund ETF and Schwab US Dividend Equity ETF both beat the S&P 500 in 2026, as investors favored companies returning cash while hyperscaler CapEx weighed on the index's free cash flow.；In my opinion, dividend-focused ETFs can continue to deliver good performance in 2027, thanks to stable expected earnings and a shareholder yield supported by dividends.
 
 ### 要点
-- My top 10 things to watch Tuesday, Dec.
-- 1 1.
-- Nvidia headlines are coming fast and furious: Jensen Huang's closed-door testimony before House leaders is today.
+- Those who follow me know how much I bet, in 2026, on high-dividend ETFs.
+- And the reason was simply that these funds had a positive shareholder yield, thanks precisely to dividends, while â¦ on the other side, the classic S&P 500, weighed down Summary - The WisdomTree US High Dividend Fund ETF and Schwab US Dividend Equity ETF both beat the S&P 500 in 2026, as investors favored companies returning cash while hyperscaler CapEx weighed on the index's free cash flow.
+- In my opinion, dividend-focused ETFs can continue to deliver good performance in 2027, thanks to stable expected earnings and a shareholder yield supported by dividends.
 
-## 38. Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy
+## 19. Dream Industrial REIT: Monthly Mailbox Money, But Only At The Right Price
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:51:33.000Z
+- 风险等级: 低
+- 关键词: Dream, Industrial, REIT, Monthly, Mailbox
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974176-dream-industrial-reit-monthly-mailbox-money-but-only-at-the-right-price?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Notice: All amounts in Canadian dollars unless otherwise noted.；In this article, I'll continue my foray into income stocks and REITs overall.；I intend to start with the somewhat more "undercovered" companies because, in my experience, this is Notice: All amounts in Canadian dollars unless otherwise noted.
+
+### 要点
+- Notice: All amounts in Canadian dollars unless otherwise noted.
+- In this article, I'll continue my foray into income stocks and REITs overall.
+- I intend to start with the somewhat more "undercovered" companies because, in my experience, this is Notice: All amounts in Canadian dollars unless otherwise noted.
+
+## 20. SPEM: Less AI Than EEM, Shares Are Inexpensive Too
+- 分类: 股市 / Stock Markets
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:49:53.000Z
+- 风险等级: 低
+- 关键词: earnings, SPEM, Less, Than, EEM
+- 命中关注词: earnings
+- 原文链接: https://seekingalpha.com/article/4974175-spem-less-ai-than-eem-shares-are-inexpensive-too?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Are you worried that there's too much AI in your EM?；I have a solution.；The State Street SPDR Portfolio Emerging Markets ETF (SPEM) has captured roughly 2/3rds of the downside as the more commonly cited iShares MSCI Emerging Summary - I reiterate a 'Buy' on the State Street SPDR Portfolio Emerging Markets ETF, seeing long-term upside in inexpensive emerging-market valuations.
+
+### 要点
+- Are you worried that there's too much AI in your EM?
+- I have a solution.
+- The State Street SPDR Portfolio Emerging Markets ETF (SPEM) has captured roughly 2/3rds of the downside as the more commonly cited iShares MSCI Emerging Summary - I reiterate a 'Buy' on the State Street SPDR Portfolio Emerging Markets ETF, seeing long-term upside in inexpensive emerging-market valuations.
+
+## 21. My 2027 AI Trade: Buy QQQ And Hold Semiconductors
+- 分类: 股市 / Stock Markets
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:49:10.000Z
+- 风险等级: 低
+- 关键词: s&p 500, earnings, 2027, Trade, Buy
+- 命中关注词: s&p 500, earnings
+- 原文链接: https://seekingalpha.com/article/4974174-my-2027-ai-trade-buy-qqq-and-hold-semiconductors?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：QQQ is better positioned than both SPY and SOXX My goals in this article are twofold.；Firstly, I will review the recent jitters in the overall equity market (as approximated by the S&P 500 index or the SPY ETF), tech-oriented stocks (as approximated by the
+
+### 要点
+- QQQ is better positioned than both SPY and SOXX My goals in this article are twofold.
+- Firstly, I will review the recent jitters in the overall equity market (as approximated by the S&P 500 index or the SPY ETF), tech-oriented stocks (as approximated by the
+
+## 22. Ionis Pharmaceuticals, Inc. (IONS) Presents at Piper Sandler 38th Annual Healthcare Conference Transcript
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:46:40.000Z
+- 风险等级: 低
+- 关键词: Ionis, Pharmaceuticals, Inc., IONS, Presents
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974170-ionis-pharmaceuticals-inc-ions-presents-at-piper-sandler-38th-annual-healthcare-conference?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Ionis Pharmaceuticals, Inc.；(IONS) Piper Sandler 38th Annual Healthcare Conference December 2, 2026 1:30 PM EST Company Participants Brett Monia - Founder, CEO & Director Conference Call Participants Allison Bratzel - Piper Sandler & Co., Research Division Presentation Allison Bratzel Piper Sandler & Co., Research Division Let's go ahead and get started.；I am Ally Bratzel, one of the biotech research analysts here at Piper.
+
+### 要点
+- Ionis Pharmaceuticals, Inc.
+- (IONS) Piper Sandler 38th Annual Healthcare Conference December 2, 2026 1:30 PM EST Company Participants Brett Monia - Founder, CEO & Director Conference Call Participants Allison Bratzel - Piper Sandler & Co., Research Division Presentation Allison Bratzel Piper Sandler & Co., Research Division Let's go ahead and get started.
+- I am Ally Bratzel, one of the biotech research analysts here at Piper.
+
+## 23. Vivos Therapeutics, Inc. (VVOS) Shareholder/Analyst Call Prepared Remarks Transcript
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:46:39.000Z
+- 风险等级: 低
+- 关键词: Vivos, Therapeutics, Inc., VVOS, Shareholder
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974153-vivos-therapeutics-inc-vvos-shareholder-analyst-call-prepared-remarks-transcript?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Company Participants R.；Huntsman - Co-Founder, Chairman of the Board & CEO Roman Franklin - Chief Financial Officer Jennifer Hauser - Executive Assistant to CEO and Chairman & CFO Conference Call Participants Donna Ackerly - Lioness Consulting LLC Presentation R.；Huntsman Co-Founder, Chairman of the Board & CEO Good morning.
+
+### 要点
+- Company Participants R.
+- Huntsman - Co-Founder, Chairman of the Board & CEO Roman Franklin - Chief Financial Officer Jennifer Hauser - Executive Assistant to CEO and Chairman & CFO Conference Call Participants Donna Ackerly - Lioness Consulting LLC Presentation R.
+- Huntsman Co-Founder, Chairman of the Board & CEO Good morning.
+
+## 24. CS Disco Makes Operating Progress As It Continues Unified Platform Development (Rating Upgrade)
+- 分类: 公司财报与IPO / Earnings & IPO
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:46:11.000Z
+- 风险等级: 低
+- 关键词: earnings, Disco, Makes, Operating, Progress
+- 命中关注词: earnings
+- 原文链接: https://seekingalpha.com/article/4974169-cs-disco-makes-operating-progress-as-it-continues-unified-platform-development-upgrade?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Investment Outlook CS Disco, Inc.；(LAW) has recently reported its Q3 2026 financial results, beating both revenue and earnings estimates.；I previously analyzed LAW in February 2026 with a Sell outlook due to continued heavy CS Disco, Inc.
+
+### 要点
+- Investment Outlook CS Disco, Inc.
+- (LAW) has recently reported its Q3 2026 financial results, beating both revenue and earnings estimates.
+- I previously analyzed LAW in February 2026 with a Sell outlook due to continued heavy CS Disco, Inc.
+
+## 25. Arhaus: Backlog Building, Buy The Dip
+- 分类: 公司财报与IPO / Earnings & IPO
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:46:08.000Z
+- 风险等级: 低
+- 关键词: Arhaus, Backlog, Building, Buy, The
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974168-arhaus-backlog-building-buy-the-dip?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Investment Thesis I rate Arhaus (ARHS) a buy on a pullback.；It is seeing a surge in customer orders.；While orders are running well ahead of revenue, the company has the customer deposits to back up the I rate Arhaus (ARHS) a buy on a pullback.
+
+### 要点
+- Investment Thesis I rate Arhaus (ARHS) a buy on a pullback.
+- It is seeing a surge in customer orders.
+- While orders are running well ahead of revenue, the company has the customer deposits to back up the I rate Arhaus (ARHS) a buy on a pullback.
+
+## 26. NSA urges faster encryption upgrades as AI discovery raises security risks
 - 分类: 科技与创新 / Technology & Innovation
 - 来源: CNBC Top News
-- 发布时间: 2026-12-01T13:53:03+0000
+- 发布时间: 2026-12-02T20:37:27+0000
 - 风险等级: 低
-- 关键词: Nvidia, Jensen, Huang, says, didn
+- 关键词: NSA, urges, faster, encryption, upgrades
 - 命中关注词: 无
-- 原文链接: https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html
+- 原文链接: https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Nvidia CEO Jensen Huang did not believe Megaspeed executive Alice Huang was a Chinese intelligence asset or spy during his "interactions" with her, according to prepared remarks shared before his high-stakes congressional testimony Tuesday morning.；In a five-page statement, the embattled CEO addressed several key questions about his relationship with Alice Huang and the concerns that Nvidia's most powerful AI chips have been diverted to China in violation of export controls.；"It is my belief that: NVIDIA has complied with all applicable export control and national security laws; NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China; Megaspeed did not divert chips to China, to the best of my knowledge; and I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang," Jensen Huang's opening statement said.
+未调用大模型，以下为原文关键信息摘录：The National Security Agency on Wednesday urged businesses to immediately upgrade digital systems to combat emerging artificial intelligence risks following a significant encryption breakthrough.；"This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information," the agency said.；AI labs have also disclosed and discussed the impact of these discoveries with the U.S.
 
 ### 要点
-- Nvidia CEO Jensen Huang did not believe Megaspeed executive Alice Huang was a Chinese intelligence asset or spy during his "interactions" with her, according to prepared remarks shared before his high-stakes congressional testimony Tuesday morning.
-- In a five-page statement, the embattled CEO addressed several key questions about his relationship with Alice Huang and the concerns that Nvidia's most powerful AI chips have been diverted to China in violation of export controls.
-- "It is my belief that: NVIDIA has complied with all applicable export control and national security laws; NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China; Megaspeed did not divert chips to China, to the best of my knowledge; and I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang," Jensen Huang's opening statement said.
+- The National Security Agency on Wednesday urged businesses to immediately upgrade digital systems to combat emerging artificial intelligence risks following a significant encryption breakthrough.
+- "This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information," the agency said.
+- AI labs have also disclosed and discussed the impact of these discoveries with the U.S.
 
-## 39. Comeback quandary: Why this market bounce may have trouble keeping momentum
-- 分类: 股市 / Stock Markets
-- 来源: CNBC Top News
-- 发布时间: 2026-12-01T13:19:09+0000
-- 风险等级: 高
-- 关键词: fed, nasdaq, treasury, federal reserve, rate hike
-- 命中关注词: fed, nasdaq, treasury, federal reserve, rate hike, s&p 500, bond, earnings
-- 原文链接: https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Get Mike Santoli's Market Memo in your inbox first.；SUBSCRIBE HERE It can be hard to tell a sigh of relief from an exasperated exhale.；The market enters the final month of a nominally positive but quietly treacherous year, riding the line between a welcome reprieve and ongoing frustration.
-
-### 要点
-- Get Mike Santoli's Market Memo in your inbox first.
-- SUBSCRIBE HERE It can be hard to tell a sigh of relief from an exasperated exhale.
-- The market enters the final month of a nominally positive but quietly treacherous year, riding the line between a welcome reprieve and ongoing frustration.
-
-## 40. Ford to end vehicle production in Germany, take up to $2.2 billion in charges
+## 27. It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider
 - 分类: 公司财报与IPO / Earnings & IPO
 - 来源: CNBC Top News
-- 发布时间: 2026-12-01T13:11:51+0000
-- 风险等级: 中
-- 关键词: earnings, Ford, end, vehicle, production
+- 发布时间: 2026-12-02T20:37:09+0000
+- 风险等级: 低
+- 关键词: earnings, not, too, late, buy
 - 命中关注词: earnings
-- 原文链接: https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html
+- 原文链接: https://www.cnbc.com/investingclub/2026/12/02/its-not-too-late-to-buy-crowdstrike-and-palo-alto-here-are-3-levels-to-consider.html
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Ford Motor plans to end vehicle production at a plant in Germany in June 2028 after the company determined there was "no viable path" to making the operations profitable, the Detroit automaker said Tuesday.；Ford expects to record pretax special charges of up to $2.2 billion due to the winddown.；That total includes about $500 million in charges in 2026.
+未调用大模型，以下为原文关键信息摘录：Cybersecurity is needed now more than ever, and Wall Street is taking notice.；Jim Cramer has been screaming this from the rooftops for over a year.；On Wednesday, he said the recent run of tech outages around the nation is just the latest example.
 
 ### 要点
-- Ford Motor plans to end vehicle production at a plant in Germany in June 2028 after the company determined there was "no viable path" to making the operations profitable, the Detroit automaker said Tuesday.
-- Ford expects to record pretax special charges of up to $2.2 billion due to the winddown.
-- That total includes about $500 million in charges in 2026.
+- Cybersecurity is needed now more than ever, and Wall Street is taking notice.
+- Jim Cramer has been screaming this from the rooftops for over a year.
+- On Wednesday, he said the recent run of tech outages around the nation is just the latest example.
 
-## 41. Bidding for commercial real estate weakens, despite ample credit. Here's why
-- 分类: 股市 / Stock Markets
-- 来源: CNBC Top News
-- 发布时间: 2026-12-01T13:00:01+0000
-- 风险等级: 中
-- 关键词: real estate, interest rate, bond, housing, Bidding
-- 命中关注词: real estate, interest rate, bond, housing
-- 原文链接: https://www.cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：A version of this article first appeared in the CNBC Property Play newsletter with Diana Olick.；Property Play covers new and evolving opportunities for the real estate investor, from individuals to venture capitalists, private equity funds, family offices, institutional investors and large public companies.；Sign up to receive future editions, straight to your inbox.
-
-### 要点
-- A version of this article first appeared in the CNBC Property Play newsletter with Diana Olick.
-- Property Play covers new and evolving opportunities for the real estate investor, from individuals to venture capitalists, private equity funds, family offices, institutional investors and large public companies.
-- Sign up to receive future editions, straight to your inbox.
-
-## 42. Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains
-- 分类: 股市 / Stock Markets
-- 来源: CNBC Top News
-- 发布时间: 2026-12-01T12:45:01+0000
+## 28. What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday
+- 分类: 综合资讯 / General News
+- 来源: MarketWatch
+- 发布时间: 2026-12-02T20:33:00+00:00
 - 风险等级: 低
-- 关键词: ipo, Anthropic, shares, are, returning
-- 命中关注词: ipo
-- 原文链接: https://www.cnbc.com/2026/12/01/anthropic-stock-options-traders.html
+- 关键词: What, stake, Nvidia, CEO, Jensen
+- 命中关注词: 无
+- 原文链接: https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：As shares of Anthropic return to their post-IPO high of $115, early investors are breathing a sigh of relief.；Options traders, meanwhile, are betting on even bigger gains.；As the artificial intelligence giant rallied 10% on Monday, almost one million options traded on the stock, cementing the AI giant's role as one of the most heavily traded single stocks in the derivatives market.
+未调用大模型，以下为原文关键信息摘录：Rules around access to advanced U.S.；chips have been debated for years, and Huang’s testimony could drive momentum to implement more, experts say.
 
 ### 要点
-- As shares of Anthropic return to their post-IPO high of $115, early investors are breathing a sigh of relief.
-- Options traders, meanwhile, are betting on even bigger gains.
-- As the artificial intelligence giant rallied 10% on Monday, almost one million options traded on the stock, cementing the AI giant's role as one of the most heavily traded single stocks in the derivatives market.
+- Rules around access to advanced U.S.
+- chips have been debated for years, and Huang’s testimony could drive momentum to implement more, experts say.
 
-## 43. S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions
-- 分类: 股市 / Stock Markets
-- 来源: CNBC Top News
-- 发布时间: 2026-12-01T10:15:18+0000
-- 风险等级: 高
-- 关键词: inflation, s&p 500, ipo, 500, bear
-- 命中关注词: inflation, s&p 500, ipo
-- 原文链接: https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Saxo Bank has laid out its most outrageous predictions for 2027, from U.S.；President Donald Trump stepping down to the end of humans being allowed to drive on the road.；Unveiling its annual list on Tuesday, the Danish investment bank said they were not traditional forecasts or its house view but "low-probability, high-impact thought experiments" designed to stretch the imagination about familiar news, developments and innovations.
-
-### 要点
-- Saxo Bank has laid out its most outrageous predictions for 2027, from U.S.
-- President Donald Trump stepping down to the end of humans being allowed to drive on the road.
-- Unveiling its annual list on Tuesday, the Danish investment bank said they were not traditional forecasts or its house view but "low-probability, high-impact thought experiments" designed to stretch the imagination about familiar news, developments and innovations.
-
-## 44. Euro zone inflation eases from three-year high — but rate hike still looms
-- 分类: 大宗商品 / Commodities
-- 来源: CNBC Top News
-- 发布时间: 2026-12-01T10:08:09+0000
-- 风险等级: 中
-- 关键词: rate hike, inflation, interest rate, crude oil, central bank
-- 命中关注词: rate hike, inflation, interest rate, crude oil, central bank
-- 原文链接: https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Inflation in the euro area eased to 3.7% in November from 4% in October, statistics agency Eurostat said Tuesday.；Economists polled by Reuters expected a print of 3.9%, after headline price rises in the 21-nation bloc hit the highest level in three years last month.；Europe has been hit hard by an energy price shock tied to the Iran war and the Russia-Ukraine war, which have exacerbated a global squeeze on refining capacity.
-
-### 要点
-- Inflation in the euro area eased to 3.7% in November from 4% in October, statistics agency Eurostat said Tuesday.
-- Economists polled by Reuters expected a print of 3.9%, after headline price rises in the 21-nation bloc hit the highest level in three years last month.
-- Europe has been hit hard by an energy price shock tied to the Iran war and the Russia-Ukraine war, which have exacerbated a global squeeze on refining capacity.
-
-## 45. Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder
+## 29. BYD: Completely Mispriced EV Growth Opportunity
 - 分类: 公司财报与IPO / Earnings & IPO
-- 来源: CNBC Top News
-- 发布时间: 2026-12-01T08:27:16+0000
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:28:49.000Z
 - 风险等级: 低
-- 关键词: ipo, Jaguar, owner, Tata, Sons
-- 命中关注词: ipo
-- 原文链接: https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html
+- 关键词: BYD, Completely, Mispriced, Growth, Opportunity
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974167-byd-completely-mispriced-ev-growth-opportunity?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：The plan to list Tata Sons, the holding company of the Indian conglomerate that owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics, was approved by the board on Monday, but legal and regulatory challenges could upend its listing.；The Tata Sons' board has approved "submission of the listing implementation plan" to the Reserve Bank of India, and the listing process is "all set to commence," a person aware of the proceedings told CNBC.；N.
+未调用大模型，以下为原文关键信息摘录：BYD Company Limited (BYDDF) submitted a strong monthly delivery sheet for the month of November this week, with the EV company reaching a 2026 monthly delivery record of more than 500,000 units.；The EV giant saw specific Summary - BYD Company Limited remains a 'Strong Buy,' supported by global delivery leadership, profitability, and a valuation below 1.0x revenue.；November deliveries reached a record 500,170, up 4% year-over-year; Dynasty and Ocean models represented approximately 85% of volume.
 
 ### 要点
-- The plan to list Tata Sons, the holding company of the Indian conglomerate that owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics, was approved by the board on Monday, but legal and regulatory challenges could upend its listing.
-- The Tata Sons' board has approved "submission of the listing implementation plan" to the Reserve Bank of India, and the listing process is "all set to commence," a person aware of the proceedings told CNBC.
-- N.
+- BYD Company Limited (BYDDF) submitted a strong monthly delivery sheet for the month of November this week, with the EV company reaching a 2026 monthly delivery record of more than 500,000 units.
+- The EV giant saw specific Summary - BYD Company Limited remains a 'Strong Buy,' supported by global delivery leadership, profitability, and a valuation below 1.0x revenue.
+- November deliveries reached a record 500,170, up 4% year-over-year; Dynasty and Ocean models represented approximately 85% of volume.
 
-## 46. China restricts exports of humanoid robots — and underlying tech
+## 30. Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died
+- 分类: 股市 / Stock Markets
+- 来源: MarketWatch
+- 发布时间: 2026-12-02T20:27:00+00:00
+- 风险等级: 低
+- 关键词: Why, Warren, Buffett, thought, Berkshire
+- 命中关注词: 无
+- 原文链接: https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.
+
+### 要点
+- Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.
+
+## 31. PayPal Holdings, Inc. (PYPL) Presents at 30th Annual UBS Global Technology and AI Conference Transcript
+- 分类: 科技与创新 / Technology & Innovation
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:26:53.000Z
+- 风险等级: 低
+- 关键词: PayPal, Holdings, Inc., PYPL, Presents
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974183-paypal-holdings-inc-pypl-presents-at-30th-annual-ubs-global-technology-and-ai-conference?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：PayPal Holdings, Inc.；(PYPL) 30th Annual UBS Global Technology and AI Conference December 2, 2026 1:35 PM EST Company Participants Jamie Miller - Chief Financial & Operating Officer and Executive VP Conference Call Participants Timothy Chiodo - UBS Investment Bank, Research Division Presentation Timothy Chiodo UBS Investment Bank, Research Division Okay.；Welcome, everyone.
+
+### 要点
+- PayPal Holdings, Inc.
+- (PYPL) 30th Annual UBS Global Technology and AI Conference December 2, 2026 1:35 PM EST Company Participants Jamie Miller - Chief Financial & Operating Officer and Executive VP Conference Call Participants Timothy Chiodo - UBS Investment Bank, Research Division Presentation Timothy Chiodo UBS Investment Bank, Research Division Okay.
+- Welcome, everyone.
+
+## 32. Amazon's Twitch CEO plans to leave livestreaming site after nearly four years
 - 分类: 综合资讯 / General News
 - 来源: CNBC Top News
-- 发布时间: 2026-12-01T02:56:04+0000
-- 风险等级: 低
-- 关键词: China, restricts, exports, humanoid, robots
+- 发布时间: 2026-12-02T20:26:52+0000
+- 风险等级: 中
+- 关键词: Amazon, Twitch, CEO, plans, leave
 - 命中关注词: 无
-- 原文链接: https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html
+- 原文链接: https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：BEIJING — Starting Dec.；29, China plans to restrict exports of very large and powerful humanoid robots, along with specialized tech knowledge, the Commerce Ministry and Customs Agency said in a joint announcement late Monday.；The notice cited national security concerns for items that could be used by both civilians and the military in other countries.
+未调用大模型，以下为原文关键信息摘录：Dan Clancy, the CEO of Amazon-owned livestreaming service Twitch, said Wednesday he plans to step down from his role after nearly four years at the helm.；In a blog post, Clancy said he "won't be disappearing" and will remain as CEO until his successor "comes on board." The company didn't say who will be taking the top post once Clancy steps aside.；"When I took on the role of CEO, there was a lot of work we needed to do to put Twitch on a healthy path, so that it could be a sustainable business for many years to come," Clancy wrote.
 
 ### 要点
-- BEIJING — Starting Dec.
-- 29, China plans to restrict exports of very large and powerful humanoid robots, along with specialized tech knowledge, the Commerce Ministry and Customs Agency said in a joint announcement late Monday.
-- The notice cited national security concerns for items that could be used by both civilians and the military in other countries.
+- Dan Clancy, the CEO of Amazon-owned livestreaming service Twitch, said Wednesday he plans to step down from his role after nearly four years at the helm.
+- In a blog post, Clancy said he "won't be disappearing" and will remain as CEO until his successor "comes on board." The company didn't say who will be taking the top post once Clancy steps aside.
+- "When I took on the role of CEO, there was a lot of work we needed to do to put Twitch on a healthy path, so that it could be a sustainable business for many years to come," Clancy wrote.
 
-## 47. 黄金、原油、伦铜，11月全球大宗商品集体遭遇重挫，金价创逾13年最大跌幅
-- 分类: 大宗商品 / Commodities
-- 来源: 第一财经
-- 发布时间: 2026-12-01
+## 33. argenx SE (ARGX) Discusses EMPASSION Results Showing Empasiprubart Superiority to IVIg in MMN Transcript
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:26:49.000Z
+- 风险等级: 低
+- 关键词: argenx, ARGX, Discusses, EMPASSION, Results
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974193-argenx-se-argx-discusses-empassion-results-showing-empasiprubart-superiority-to-ivig-in-mmn?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：argenx SE (ARGX) Discusses EMPASSION Results Showing Empasiprubart Superiority to IVIg in MMN December 2, 2026 8:30 AM EST Company Participants Beth DelGiacco - Vice President of Corporate Affairs Karen Massey - CEO & Executive Director Luc Truyen - Chief Medical Officer Conference Call Participants Alexander Thompson - Stifel, Nicolaus & Company, Incorporated, Research Division Tazeen Ahmad - BofA Securities, Research Division Derek Archila - Wells Fargo Securities, LLC, Research Division Yatin Suneja - Guggenheim Securities, LLC, Research Division Yaron Werber - TD Cowen, Research Division Rajan Sharma - Goldman Sachs Group, Inc., Research Division Thomas Smith - Leerink Partners LLC, Research Division Victor Floch - BNP Paribas, Research Division Myles Minter - William Blair & Company L.L.C., Research Division Danielle Brill Bongero - Truist Securities, Inc., Research Division Sean Laaman - Morgan Stanley, Research Division Sophia Graeff Buhl Nielsen - JPMorgan Chase & Co, Research Division Leland Gershell - Oppenheimer & Co.；Inc., Research Division Presentation Operator Good morning.；My name is Sophie, and I will be your conference operator today.
+
+### 要点
+- argenx SE (ARGX) Discusses EMPASSION Results Showing Empasiprubart Superiority to IVIg in MMN December 2, 2026 8:30 AM EST Company Participants Beth DelGiacco - Vice President of Corporate Affairs Karen Massey - CEO & Executive Director Luc Truyen - Chief Medical Officer Conference Call Participants Alexander Thompson - Stifel, Nicolaus & Company, Incorporated, Research Division Tazeen Ahmad - BofA Securities, Research Division Derek Archila - Wells Fargo Securities, LLC, Research Division Yatin Suneja - Guggenheim Securities, LLC, Research Division Yaron Werber - TD Cowen, Research Division Rajan Sharma - Goldman Sachs Group, Inc., Research Division Thomas Smith - Leerink Partners LLC, Research Division Victor Floch - BNP Paribas, Research Division Myles Minter - William Blair & Company L.L.C., Research Division Danielle Brill Bongero - Truist Securities, Inc., Research Division Sean Laaman - Morgan Stanley, Research Division Sophia Graeff Buhl Nielsen - JPMorgan Chase & Co, Research Division Leland Gershell - Oppenheimer & Co.
+- Inc., Research Division Presentation Operator Good morning.
+- My name is Sophie, and I will be your conference operator today.
+
+## 34. Extreme Networks, Inc. (EXTR) Presents at 30th Annual UBS Global Technology and AI Conference Transcript
+- 分类: 科技与创新 / Technology & Innovation
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:26:48.000Z
+- 风险等级: 低
+- 关键词: Extreme, Networks, Inc., EXTR, Presents
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974143-extreme-networks-inc-extr-presents-at-30th-annual-ubs-global-technology-and-ai-conference?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Extreme Networks, Inc.；(EXTR) 30th Annual UBS Global Technology and AI Conference December 2, 2026 12:15 PM EST Company Participants Kevin Rhodes - Executive VP of Finance & CFO Stan Kovler - Senior Vice President of Finance & Corporate Development Conference Call Participants David Vogt - UBS Investment Bank, Research Division Presentation David Vogt UBS Investment Bank, Research Division Great.；Good morning, everyone.
+
+### 要点
+- Extreme Networks, Inc.
+- (EXTR) 30th Annual UBS Global Technology and AI Conference December 2, 2026 12:15 PM EST Company Participants Kevin Rhodes - Executive VP of Finance & CFO Stan Kovler - Senior Vice President of Finance & Corporate Development Conference Call Participants David Vogt - UBS Investment Bank, Research Division Presentation David Vogt UBS Investment Bank, Research Division Great.
+- Good morning, everyone.
+
+## 35. Monster Beverage Corporation (MNST) Presents at Morgan Stanley Global Consumer & Retail Conference Transcript
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:26:42.000Z
+- 风险等级: 低
+- 关键词: Monster, Beverage, Corporation, MNST, Presents
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974126-monster-beverage-corporation-mnst-presents-at-morgan-stanley-global-consumer-and-retail?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Monster Beverage Corporation (MNST) Morgan Stanley Global Consumer & Retail Conference December 2, 2026 11:45 AM EST Company Participants Hilton Schlosberg - CEO & Vice Chairman Guy Carling - Chief Executive Officer for EMEA & OSP Philippe Wothke Conference Call Participants Dara Mohsenian - Morgan Stanley, Research Division Presentation Dara Mohsenian Morgan Stanley, Research Division All right.；Great.；Good morning.
+
+### 要点
+- Monster Beverage Corporation (MNST) Morgan Stanley Global Consumer & Retail Conference December 2, 2026 11:45 AM EST Company Participants Hilton Schlosberg - CEO & Vice Chairman Guy Carling - Chief Executive Officer for EMEA & OSP Philippe Wothke Conference Call Participants Dara Mohsenian - Morgan Stanley, Research Division Presentation Dara Mohsenian Morgan Stanley, Research Division All right.
+- Great.
+- Good morning.
+
+## 36. Columbia: Stretched Valuation For A Historic Brand
+- 分类: 公司财报与IPO / Earnings & IPO
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:26:34.000Z
 - 风险等级: 中
-- 关键词: 原油, 黄金, 美联储, 加息, cpi
-- 命中关注词: 原油, 黄金, 美联储, 加息, cpi, 央行
-- 原文链接: https://www.yicai.com/news/103462484.html
+- 关键词: Columbia, Stretched, Valuation, For, Historic
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974163-columbia-stretched-valuation-for-a-historic-brand?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：{{aisd}} AI生成 免责声明 11月全球大宗商品集体遭遇重挫：WTI原油期货11月录得六年来最大月度跌幅，黄金三个月累跌17.9%，创超过13年最大跌幅，伦铜价格也创2011年以来最差月度跌幅。地缘政治、人工智能（AI）交易、全球央行政策各种不确定性交织，令大宗商品的短期和长期逻辑越发分化和扑朔迷离。；黄金三个月累跌17.9%创逾13年最大跌幅 黄金期货周一回吐早盘涨幅后小幅收低，连续第三个月下跌，11月累计下跌6.4%。上周，金价一度滑落至3426.35美元/盎司，为2025年8月以来最低水平。自9月1日以来，金价累计下跌17.9%，创下2013年6月以来最大的三个月百分比跌幅。白银11月更下跌12.6%。；瑞银贵金属策略师特维斯（Joni Teves）对第一财经记者表示，许多投资者都好奇，为何此前的看涨逻辑未能转化为金价上涨。三大阻力有助于解释黄金的看涨逻辑与金价走势之间的落差。最主要的阻力是美联储政策预期的急剧转变、随之而来的收益率上升，以及持续的加息周期。实际利率之高，令投资者无法忽视。第二个阻力是美元走强，这也加重了金价的压力。尽管个别货币的特有因素令美元指数走势反复，但美元整体仍偏强。第三大阻力是其他投资主题对投资者注意力的争夺。人工智能（AI）和能源吸引了市场关注，分流了原本投向黄金及整个贵金属板块的注意力。投资者或许认可分散投资以及防范投资组合极端损失的价值，但对错失AI、科技和能源交易机会的担忧，使这一取舍更加困难。
+未调用大模型，以下为原文关键信息摘录：Summary - Columbia Sportswear has surged over 46% year to date, but I canât justify buying at current levels after the marketâs overcorrection.；Columbiaâs ACCELERATE strategy is showing tangible progress, with stronger new-customer growth, popular products, and an improved Spring 2027 wholesale order book.；Q3 revenue rose 2% to $962 million, while better cost management improved profitability; COLM slightly raised its 2026 revenue guidance.
 
 ### 要点
-- {{aisd}} AI生成 免责声明 11月全球大宗商品集体遭遇重挫：WTI原油期货11月录得六年来最大月度跌幅，黄金三个月累跌17.9%，创超过13年最大跌幅，伦铜价格也创2011年以来最差月度跌幅。地缘政治、人工智能（AI）交易、全球央行政策各种不确定性交织，令大宗商品的短期和长期逻辑越发分化和扑朔迷离。
-- 黄金三个月累跌17.9%创逾13年最大跌幅 黄金期货周一回吐早盘涨幅后小幅收低，连续第三个月下跌，11月累计下跌6.4%。上周，金价一度滑落至3426.35美元/盎司，为2025年8月以来最低水平。自9月1日以来，金价累计下跌17.9%，创下2013年6月以来最大的三个月百分比跌幅。白银11月更下跌12.6%。
-- 瑞银贵金属策略师特维斯（Joni Teves）对第一财经记者表示，许多投资者都好奇，为何此前的看涨逻辑未能转化为金价上涨。三大阻力有助于解释黄金的看涨逻辑与金价走势之间的落差。最主要的阻力是美联储政策预期的急剧转变、随之而来的收益率上升，以及持续的加息周期。实际利率之高，令投资者无法忽视。第二个阻力是美元走强，这也加重了金价的压力。尽管个别货币的特有因素令美元指数走势反复，但美元整体仍偏强。第三大阻力是其他投资主题对投资者注意力的争夺。人工智能（AI）和能源吸引了市场关注，分流了原本投向黄金及整个贵金属板块的注意力。投资者或许认可分散投资以及防范投资组合极端损失的价值，但对错失AI、科技和能源交易机会的担忧，使这一取舍更加困难。
+- Summary - Columbia Sportswear has surged over 46% year to date, but I canât justify buying at current levels after the marketâs overcorrection.
+- Columbiaâs ACCELERATE strategy is showing tangible progress, with stronger new-customer growth, popular products, and an improved Spring 2027 wholesale order book.
+- Q3 revenue rose 2% to $962 million, while better cost management improved profitability; COLM slightly raised its 2026 revenue guidance.
 
-## 48. 布伦特原油期货涨幅扩大至4%
-- 分类: 大宗商品 / Commodities
-- 来源: 第一财经
-- 发布时间: 2026-12-01
-- 风险等级: 中
-- 关键词: 原油, 美联储, 黄金, 第一财经
-- 命中关注词: 原油, 美联储, 黄金
-- 原文链接: https://www.yicai.com/news/103463251.html
+## 37. Fastly, Inc. (FSLY) Presents at 30th Annual UBS Global Technology and AI Conference Transcript
+- 分类: 科技与创新 / Technology & Innovation
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:16:45.000Z
+- 风险等级: 低
+- 关键词: Fastly, Inc., FSLY, Presents, 30th
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974159-fastly-inc-fsly-presents-at-30th-annual-ubs-global-technology-and-ai-conference-transcript?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：{{aisd}} AI生成 免责声明 这些叙事彼此紧密交织，使投资者难以对任何单一宏观情景抱有坚定信心。；随着市场历史动荡期的临近，投资者已开始进行对冲，以应对美股、美债更加波动的风险。；“一场由黄金、能源和农业等硬资产主导的超级周期才刚刚打至‘第二或第三局’。” 中东冲突重新生变，油价今日大跌，令美联储决议面临更多不确定性。
+未调用大模型，以下为原文关键信息摘录：Fastly, Inc.；(FSLY) 30th Annual UBS Global Technology and AI Conference December 2, 2026 12:55 PM EST Company Participants Kip Compton - CEO & Director Richard Wong - Chief Financial Officer Conference Call Participants Roger Boyd - UBS Investment Bank, Research Division Presentation Roger Boyd UBS Investment Bank, Research Division Okay.；We'll get going.
 
 ### 要点
-- {{aisd}} AI生成 免责声明 这些叙事彼此紧密交织，使投资者难以对任何单一宏观情景抱有坚定信心。
-- 随着市场历史动荡期的临近，投资者已开始进行对冲，以应对美股、美债更加波动的风险。
-- “一场由黄金、能源和农业等硬资产主导的超级周期才刚刚打至‘第二或第三局’。” 中东冲突重新生变，油价今日大跌，令美联储决议面临更多不确定性。
+- Fastly, Inc.
+- (FSLY) 30th Annual UBS Global Technology and AI Conference December 2, 2026 12:55 PM EST Company Participants Kip Compton - CEO & Director Richard Wong - Chief Financial Officer Conference Call Participants Roger Boyd - UBS Investment Bank, Research Division Presentation Roger Boyd UBS Investment Bank, Research Division Okay.
+- We'll get going.
 
-## 49. Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties
-- 分类: 国际财经 / International Finance
+## 38. Ryder System, Inc. (R) Presents at Goldman Sachs Industrials and Materials Conference 2026 Transcript
+- 分类: 公司财报与IPO / Earnings & IPO
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:16:43.000Z
+- 风险等级: 低
+- 关键词: earnings, Ryder, System, Inc., Presents
+- 命中关注词: earnings
+- 原文链接: https://seekingalpha.com/article/4974144-ryder-system-inc-r-presents-at-goldman-sachs-industrials-and-materials-conference-2026?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Ryder System, Inc.；(R) Goldman Sachs Industrials and Materials Conference 2026 December 2, 2026 12:10 PM EST Company Participants John Diez - CEO & Director Conference Call Participants Jordan Alliger - Goldman Sachs Group, Inc., Research Division Presentation Jordan Alliger Goldman Sachs Group, Inc., Research Division Good afternoon.；Now, my pleasure to introduce Ryder's CEO, John Diez.
+
+### 要点
+- Ryder System, Inc.
+- (R) Goldman Sachs Industrials and Materials Conference 2026 December 2, 2026 12:10 PM EST Company Participants John Diez - CEO & Director Conference Call Participants Jordan Alliger - Goldman Sachs Group, Inc., Research Division Presentation Jordan Alliger Goldman Sachs Group, Inc., Research Division Good afternoon.
+- Now, my pleasure to introduce Ryder's CEO, John Diez.
+
+## 39. Walmart Inc. (WMT) Presents at 30th Annual UBS Global Technology and AI Conference Transcript
+- 分类: 科技与创新 / Technology & Innovation
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-02T20:16:38.000Z
+- 风险等级: 低
+- 关键词: Walmart, Inc., WMT, Presents, 30th
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4974158-walmart-inc-wmt-presents-at-30th-annual-ubs-global-technology-and-ai-conference-transcript?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Walmart Inc.；(WMT) 30th Annual UBS Global Technology and AI Conference December 2, 2026 12:55 PM EST Company Participants Seth Dallaire - Executive VP & Chief Growth Officer Conference Call Participants Michael Lasser - UBS Investment Bank, Research Division Presentation Michael Lasser UBS Investment Bank, Research Division I am Michael Lasser, the hardline, broadline and food retail analyst from UBS.；We could not be more excited to have Seth Dallaire and the team from Walmart with us today.
+
+### 要点
+- Walmart Inc.
+- (WMT) 30th Annual UBS Global Technology and AI Conference December 2, 2026 12:55 PM EST Company Participants Seth Dallaire - Executive VP & Chief Growth Officer Conference Call Participants Michael Lasser - UBS Investment Bank, Research Division Presentation Michael Lasser UBS Investment Bank, Research Division I am Michael Lasser, the hardline, broadline and food retail analyst from UBS.
+- We could not be more excited to have Seth Dallaire and the team from Walmart with us today.
+
+## 40. What happens to Berkshire’s ‘enormous’ cash pile after Warren Buffett’s death? Perhaps something he long avoided.
+- 分类: 综合资讯 / General News
+- 来源: MarketWatch
+- 发布时间: 2026-12-02T20:09:00+00:00
+- 风险等级: 低
+- 关键词: What, happens, Berkshire, enormous, cash
+- 命中关注词: 无
+- 原文链接: https://www.marketwatch.com/story/what-happens-to-berkshires-enormous-cash-pile-after-warren-buffetts-death-perhaps-something-he-long-avoided-eba7bb51?mod=mw_rss_topstories
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Berkshire’s biggest post-Buffett shift could be paying a dividend.
+
+### 要点
+- Berkshire’s biggest post-Buffett shift could be paying a dividend.
+
+## 41. Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales
+- 分类: 科技与创新 / Technology & Innovation
 - 来源: CNBC Top News
-- 发布时间: 2026-11-30T19:51:29+0000
-- 风险等级: 中
-- 关键词: tariff, treasury, Law, firm, that
-- 命中关注词: tariff, treasury
-- 原文链接: https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html
+- 发布时间: 2026-12-02T18:57:56+0000
+- 风险等级: 低
+- 关键词: Warren, Wyden, question, whether, Nvidia
+- 命中关注词: 无
+- 原文链接: https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：The law firm that successfully challenged President Donald Trump's "liberation day" tariffs is actively considering a new lawsuit against the administration's latest proposed duties.；"We're looking seriously at a challenge" of the new tariff plans, Sara Albrecht, chairman and CEO of the Liberty Justice Center, told CNBC by email.；The Trump administration on Wednesday unveiled a proposal to raise tariffs on goods from 14 economies, including China and the European Union, in response to what it says are "structural excess capacity and production" practices that disadvantage the U.S.
+未调用大模型，以下为原文关键信息摘录：Sens.；Elizabeth Warren, D-Mass., and Ron Wyden, D-Ore., are opening a new front in the congressional scrutiny of Nvidia, questioning whether the chipmaker changed its accounting practices to conceal sales tied to suspected chip smuggling, according to a letter obtained by CNBC.；In the Wednesday letter to Nvidia CEO Jensen Huang, the senators asked why the company stopped separately reporting billions of dollars in sales billed to customers in Singapore after federal investigators in May 2025 began probing its dealings with Megaspeed, a Singapore-based company suspected of illegally diverting advanced artificial intelligence chips to China.
 
 ### 要点
-- The law firm that successfully challenged President Donald Trump's "liberation day" tariffs is actively considering a new lawsuit against the administration's latest proposed duties.
-- "We're looking seriously at a challenge" of the new tariff plans, Sara Albrecht, chairman and CEO of the Liberty Justice Center, told CNBC by email.
-- The Trump administration on Wednesday unveiled a proposal to raise tariffs on goods from 14 economies, including China and the European Union, in response to what it says are "structural excess capacity and production" practices that disadvantage the U.S.
+- Sens.
+- Elizabeth Warren, D-Mass., and Ron Wyden, D-Ore., are opening a new front in the congressional scrutiny of Nvidia, questioning whether the chipmaker changed its accounting practices to conceal sales tied to suspected chip smuggling, according to a letter obtained by CNBC.
+- In the Wednesday letter to Nvidia CEO Jensen Huang, the senators asked why the company stopped separately reporting billions of dollars in sales billed to customers in Singapore after federal investigators in May 2025 began probing its dealings with Megaspeed, a Singapore-based company suspected of illegally diverting advanced artificial intelligence chips to China.
 
-## 50. 权威解读：国常会明确稳市“子弹不限量”，中国资产再迎价值重估
+## 42. Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform
+- 分类: 能源与资源 / Energy & Resources
+- 来源: CNBC Top News
+- 发布时间: 2026-12-02T18:46:30+0000
+- 风险等级: 低
+- 关键词: Trump, administration, signals, will, stop
+- 命中关注词: 无
+- 原文链接: https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：The Trump administration on Wednesday signaled it will allow renewable energy projects to proceed after Congress passed sweeping, bipartisan legislation to streamline the permitting process for major infrastructure.；"We're going to follow the language that's in the law — that's why the law was passed," Jarrod Agen, executive director of President Donald Trump's National Energy Dominance Council, told reporters when asked how the White House will treat renewable energy under the permitting reform law.；Trump has sought to block renewable energy, particularly wind power, while expanding oil and gas production since taking office.
+
+### 要点
+- The Trump administration on Wednesday signaled it will allow renewable energy projects to proceed after Congress passed sweeping, bipartisan legislation to streamline the permitting process for major infrastructure.
+- "We're going to follow the language that's in the law — that's why the law was passed," Jarrod Agen, executive director of President Donald Trump's National Energy Dominance Council, told reporters when asked how the White House will treat renewable energy under the permitting reform law.
+- Trump has sought to block renewable energy, particularly wind power, while expanding oil and gas production since taking office.
+
+## 43. The 'VIX' just did something it hasn't done in 40 years
 - 分类: 股市 / Stock Markets
-- 来源: 第一财经
-- 发布时间: 2026-11-29
-- 风险等级: 高
-- 关键词: 中国经济, 美联储, 上证, 港股, 央行
-- 命中关注词: 中国经济, 美联储, 上证, 港股, 央行
-- 原文链接: https://www.yicai.com/news/103458832.html
+- 来源: CNBC Top News
+- 发布时间: 2026-12-02T18:09:20+0000
+- 风险等级: 中
+- 关键词: stock market, The, VIX, just, did
+- 命中关注词: stock market
+- 原文链接: https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：{{aisd}} AI生成 免责声明 “国常会之后，发挥‘国家队’稳市作用、进一步优化中央汇金公司的‘类平准基金’功能成为讨论焦点，而‘提供充足流动性保障’更引发市场无限遐想。”国联民生首席经济学家陶川对第一财经记者说。；11月27日，国常会“朝会午发”，午间发布的会议新闻稿对资本市场释放多项重大利好消息，政策信号被直接送入下午交易时段，午后A股港股全线“暴力反弹”，创业板指、北证50等均涨超10%，科创50更是大涨15.07%，全天沪深京交易放量总成交突破2万亿。；国常会首次明确“资本市场事关经济发展大局”，这是较以往高层会议更进一步的角色定调。有关人士告诉第一财经，这说明稳市场就是稳预期，资本市场稳定健康发展，对我国经济高质量发展意义重大。同时，国常会强调，要加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。有关人士表示，这体现出国家层面守住风险底线的坚定信心和决心，意味着“国家队”守住风险底线有资金、有手段。
+未调用大模型，以下为原文关键信息摘录：Traders feeling whiplash from the stock market right now might find some comfort in knowing the math behind it is sound.；After touching a high of 40 on Nov 20, the Cboe Volatility Index (VIX) traded under 19 Wednesday morning, following a six-session decline that cut the so-called "fear gauge" in half, only the second time in history it's fallen that far that fast, according to Macrotrends, in a post on X from Creative Planning's Charlie Bilello.；Another stat describing the reversal comes from OddStats on X: VIX fell into the teens after averaging a daily low of over 25, the first time it's happened in history.
 
 ### 要点
-- {{aisd}} AI生成 免责声明 “国常会之后，发挥‘国家队’稳市作用、进一步优化中央汇金公司的‘类平准基金’功能成为讨论焦点，而‘提供充足流动性保障’更引发市场无限遐想。”国联民生首席经济学家陶川对第一财经记者说。
-- 11月27日，国常会“朝会午发”，午间发布的会议新闻稿对资本市场释放多项重大利好消息，政策信号被直接送入下午交易时段，午后A股港股全线“暴力反弹”，创业板指、北证50等均涨超10%，科创50更是大涨15.07%，全天沪深京交易放量总成交突破2万亿。
-- 国常会首次明确“资本市场事关经济发展大局”，这是较以往高层会议更进一步的角色定调。有关人士告诉第一财经，这说明稳市场就是稳预期，资本市场稳定健康发展，对我国经济高质量发展意义重大。同时，国常会强调，要加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。有关人士表示，这体现出国家层面守住风险底线的坚定信心和决心，意味着“国家队”守住风险底线有资金、有手段。
+- Traders feeling whiplash from the stock market right now might find some comfort in knowing the math behind it is sound.
+- After touching a high of 40 on Nov 20, the Cboe Volatility Index (VIX) traded under 19 Wednesday morning, following a six-session decline that cut the so-called "fear gauge" in half, only the second time in history it's fallen that far that fast, according to Macrotrends, in a post on X from Creative Planning's Charlie Bilello.
+- Another stat describing the reversal comes from OddStats on X: VIX fell into the teens after averaging a daily low of over 25, the first time it's happened in history.
+
+## 44. Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17
+- 分类: 科技与创新 / Technology & Innovation
+- 来源: CNBC Top News
+- 发布时间: 2026-12-02T16:33:54+0000
+- 风险等级: 低
+- 关键词: treasury, Lutnick, will, sit, for
+- 命中关注词: treasury
+- 原文链接: https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Commerce Secretary Howard Lutnick has agreed to appear under oath before the Senate Banking Committee on Dec.；17, the committee said Wednesday.；He will face questions about his and his department's role in overseeing Nvidia chip exports and potential diversion to China.
+
+### 要点
+- Commerce Secretary Howard Lutnick has agreed to appear under oath before the Senate Banking Committee on Dec.
+- 17, the committee said Wednesday.
+- He will face questions about his and his department's role in overseeing Nvidia chip exports and potential diversion to China.
+
+## 45. Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’
+- 分类: 综合资讯 / General News
+- 来源: CNBC Top News
+- 发布时间: 2026-12-02T15:26:26+0000
+- 风险等级: 低
+- 关键词: Huang, jokes, about, his, ouster
+- 命中关注词: 无
+- 原文链接: https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Nvidia CEO Jensen Huang made a surprise appearance at the company's GTC conference in Washington, D.C., on Wednesday.；When Huang entered the conference auditorium, coming in from stage right and wearing a blue cloth jacket and black pants, an attendee yelled "whoa," and the crowd of about 600 cheered loudly.；"It's so nice to be with you guys," Huang said.
+
+### 要点
+- Nvidia CEO Jensen Huang made a surprise appearance at the company's GTC conference in Washington, D.C., on Wednesday.
+- When Huang entered the conference auditorium, coming in from stage right and wearing a blue cloth jacket and black pants, an attendee yelled "whoa," and the crowd of about 600 cheered loudly.
+- "It's so nice to be with you guys," Huang said.
+
+## 46. Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies
+- 分类: 科技与创新 / Technology & Innovation
+- 来源: CNBC Top News
+- 发布时间: 2026-12-02T14:27:38+0000
+- 风险等级: 低
+- 关键词: Nvidia, not, under, investigation, for
+- 命中关注词: 无
+- 原文链接: https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Nvidia is not the target of any criminal investigation the Department of Justice is conducting over sales of the company's chips in violation of U.S.；export laws, Attorney General Todd Blanche said Wednesday as the company's general counsel Tim Teter testified behind closed doors to leaders of two House committees.；Teter was expected to be questioned about potential diversion of Nvidia chips to China, as company CEO Jensen Huang was Tuesday during his own non-public appearance before leaders of the House Foreign Affairs and China Select committees.
+
+### 要点
+- Nvidia is not the target of any criminal investigation the Department of Justice is conducting over sales of the company's chips in violation of U.S.
+- export laws, Attorney General Todd Blanche said Wednesday as the company's general counsel Tim Teter testified behind closed doors to leaders of two House committees.
+- Teter was expected to be questioned about potential diversion of Nvidia chips to China, as company CEO Jensen Huang was Tuesday during his own non-public appearance before leaders of the House Foreign Affairs and China Select committees.
+
+## 47. 美国上周EIA原油库存增加329万桶
+- 分类: 大宗商品 / Commodities
+- 来源: 第一财经
+- 发布时间: 2026-12-02
+- 风险等级: 低
+- 关键词: 原油, EIA, 329, 第一财经
+- 命中关注词: 原油
+- 原文链接: https://www.yicai.com/news/103465238.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：{{aisd}} AI生成 免责声明
+
+### 要点
+- {{aisd}} AI生成 免责声明
+
+## 48. 国际原油走高
+- 分类: 大宗商品 / Commodities
+- 来源: 第一财经
+- 发布时间: 2026-12-02
+- 风险等级: 低
+- 关键词: 原油, 第一财经
+- 命中关注词: 原油
+- 原文链接: https://www.yicai.com/news/103465226.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：WTI原油日内涨幅扩大至2%，现报88.05美元/桶。布伦特原油日内上涨1.8%，报96.31美元/桶。
+
+### 要点
+- WTI原油日内涨幅扩大至2%，现报88.05美元/桶。布伦特原油日内上涨1.8%，报96.31美元/桶。
+
+## 49. Trump’s immigration crackdown is slowing the economy and shrinking the population, report says
+- 分类: 宏观经济 / Macroeconomics
+- 来源: CNBC Top News
+- 发布时间: 2026-12-01T19:24:13+0000
+- 风险等级: 中
+- 关键词: gdp, Trump, immigration, crackdown, slowing
+- 命中关注词: gdp
+- 原文链接: https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：The decline in immigration under President Donald Trump is hurting the U.S.；economy, according to a report released Tuesday.；Growth in the U.S.
+
+### 要点
+- The decline in immigration under President Donald Trump is hurting the U.S.
+- economy, according to a report released Tuesday.
+- Growth in the U.S.
+
+## 50. 今年地方政府举债再次突破10万亿元
+- 分类: 债市 / Bond Markets
+- 来源: 第一财经
+- 发布时间: 2026-11-30
+- 风险等级: 低
+- 关键词: 财政政策, 国债, 第一财经
+- 命中关注词: 财政政策, 国债
+- 原文链接: https://www.yicai.com/news/103459467.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：{{aisd}} AI生成 免责声明 中国更加积极的财政政策持续发力，今年地方政府融资规模将创新高。；财政部最新数据显示，今年前10月全国发行地方政府债券约9.47万亿元。企业预警通数据显示，仅11月份以来全国发行地方政府债券已达约0.91万亿元。；这意味着截至今年11月30日，全国发行地方政府债券接近10.4万亿元。这也是地方政府连续第二年发债规模突破10万亿元，且今年前11个月发债规模已经略超去年全年（约10.3万亿元）。
+
+### 要点
+- {{aisd}} AI生成 免责声明 中国更加积极的财政政策持续发力，今年地方政府融资规模将创新高。
+- 财政部最新数据显示，今年前10月全国发行地方政府债券约9.47万亿元。企业预警通数据显示，仅11月份以来全国发行地方政府债券已达约0.91万亿元。
+- 这意味着截至今年11月30日，全国发行地方政府债券接近10.4万亿元。这也是地方政府连续第二年发债规模突破10万亿元，且今年前11个月发债规模已经略超去年全年（约10.3万亿元）。
