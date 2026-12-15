@@ -1,957 +1,953 @@
-# Daily Financial News | 2026-12-14
+# Daily Financial News | 2026-12-16
 
-- 生成时间: 2026-12-14T21:56:49+08:00
+- 生成时间: 2026-12-16T03:29:16+08:00
 - 文章数量: 50
 - 大模型摘要: 0
 - 回退摘要: 50
 
 ## 分类清单
 
-### 股市 / Stock Markets（20）
-- Bank Of America: Series N Now Becomes Attractive
-- Aspen Aerogels: The Bizarro Code Is Bearish On The Stock, I Disagree And Remain At Buy
-- The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks
-- We're selling more shares of a big 2026 winner to protect profits
-- The S&P 500 Outlook 2027: Recessionary Bear Market With The AI Bubble Burst
-- The Trade Desk: A Changing Industry Is A Threat To The Competitive Moat (Downgrade)
-- Bally
-- Lazard Real Assets Portfolio Q3 2026 Commentary
-- The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks.
-- Ahead Of ECB, BOE And BOJ Hike This Week, The Greenback Rides High
-- Voya Global Equity Dividend And Premium Opportunity Fund Q3 2026 Commentary
-- S&P 500 Falls As Fed Hikes Interest Rates And Signals More Are Coming
-- In An Uncertain World, Own Something Real
-- Lexicon Pharmaceuticals: Bull/Bear Case On Knife-Edge With Major Catalyst Arriving Q1
-- The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.
-- 大港股份：子公司拟投资6.7亿元实施集成电路先进测试产能建设项目
-- South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks
-- 4 big things we're watching in the stock market this week
-- Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market
-- Indian investors pull out from domestic stock market as foreign capital makes record comeback
+### 综合资讯 / General News（17）
+- Accenture: Don't Get Too Excited (Rating Downgrade)
+- Nvidia: Sell Rating Is Gone, And So Is The Aura Of Invincibility
+- A blood test that screens for several cancers could soon be covered by Medicare
+- Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers—here's what you can do
+- Absci Corporation (ABSI) Discusses Interim HEADLINE Trial Data for ABS-201 in Pattern Hair Loss Transcript
+- Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.
+- PetroTal Corp. (TAL:CA) Discusses Budget, Production Growth and Capital Investment Guidance Transcript
+- Banco Santander, S.A. (SAN) Shareholder/Analyst Call Transcript
+- Vecima Networks Inc. (VCM:CA) Shareholder/Analyst Call Prepared Remarks Transcript
+- Market Chartbooks, November 2026 - It Pays To Play Outside Tech, For Now
+- MKS Inc. (MKSI) Electronics and Packaging Master Class: Meeting Rising Compute Demand - Slideshow
+- Filling Up My 2027 Retirement Income Gas Tank With XLEI And MLPI
+- MKS Inc. (MKSI) Electronics and Packaging Master Class: Meeting Rising Compute Demand Transcript
+- AstraZeneca PLC (AZN) Rhythm Pharmaceuticals, Inc. - M&A Call - Slideshow
+- Altria: Big Yield, Fair Value, And Intense 2026 Alpha (Downgrade)
+- MillerKnoll: A 50% Sector Discount And 3.9% Yield Backed By Iconic Design IP
+- UNIQA Insurance Group AG (UNIXY) M&A Call Transcript
 
-### 综合资讯 / General News（10）
-- e.l.f. Beauty: Too Expensive To Be Attractive
-- Watches of Switzerland Group PLC (WOSGF) Shareholder/Analyst Call Transcript
-- Immersion: Still Trades At A Substantial Discount, And I Fear That Will Not Change
-- Nebius Beats CoreWeave, Yet Both Are Sells
-- Nothing But Net: 5
-- Strong Demand, Flat Supply: 2 Buys In Single-Family Rental
-- Lucky Strike: Privatization Proposal Not Enough For Re-Rating
-- Global-E: The Market Overreacted To Slower Growth, I See 40% Upside
-- Viking Therapeutics Looks Pricey Without An AbbVie Buyout
-- Meta outage disrupts Instagram, Facebook and WhatsApp
+### 股市 / Stock Markets（12）
+- Tesla’s stock gains as investors cheer a big milestone in Europe
+- Artesian Resources: Raise A Glass To This Little Water Utility
+- Stock Market Sleigh Ride: Inflation, Fed Uncertainty, And AI Volatility Close Out 2026
+- Oracle pops 10% as analysts applaud earnings momentum
+- Ichor: The Stock Collapsed 75%, The Business Improved
+- How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes
+- Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%
+- Santoli: How the stock market lost its mojo instead of getting a normal year-end bid
+- Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system
+- Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant
+- 10-year Treasury yield slides as traders once again seek safety from equity sell-off
+- 美股跳水芯片股遭抛售！英伟达跌超3%，金融板块深陷熊市，金银再现惨烈杀跌
 
-### 公司财报与IPO / Earnings & IPO（7）
-- Dividend Harvesting Portfolio Week 302: $30,200 Allocated, $3,545 In Projected Dividends
-- Ceconomy AG (MTAGF) Q4 2026 Press Conference Call Transcript
-- Energy Transfer: Why I Remain Bullish For 2027
-- Elevated Valuation, Multifamily Loans Dim The Outlook For Bank First Corporation
-- Kenon: Power Growth Is Real, And The Price Asks For More
-- Medtronic: Buy This Dividend Aristocrat While It
-- Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates
-
-### 债市 / Bond Markets（3）
-- The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.
-- 2027年财政政策在保持强度中提升效能
-- 财政部确定明年财政十大工作要点，将适当提高养老金
+### 公司财报与IPO / Earnings & IPO（6）
+- Electrovaya: Down 75%, But Not Out Of Business (Earnings Review)
+- Ark Restaurants Corp. (ARKR) Q4 2026 Earnings Call Transcript
+- Spectrum Brands Holdings, Inc. 2026 Q4 - Results - Earnings Call Presentation
+- LSI Industries Inc. (LYTS) Discusses Category of One Strategic Value Creation Roadmap - Slideshow
+- Expro
+- Apple starts shipping first U.S.-made Mac minis from Houston
 
 ### 大宗商品 / Commodities（3）
-- Nominate a company for CNBC's 15th annual Disruptor 50 list
-- Silver: Far From Bottom, Don't Be Bull Trapped
-- Rio Tinto Group (RIO) Discusses 12 Billion Capital Release and Accelerated Copper Growth - Slideshow
+- Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs
+- Coalition of 24 states seek to halt federal regulator’s prediction market rule
+- 全球央行黄金操作分化，谁还买，谁在卖？
 
-### 外汇市场 / Forex（2）
-- 国家外汇管理局：创新型中小企业等科技企业 原则上可在不超过等值1000万美元额度内借用外债
-- 国家外汇管理局：进一步优化跨境投融资便利化政策
+### 宏观经济 / Macroeconomics（2）
+- Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now
+- St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation
 
-### 基金与理财 / Funds & Wealth Management（1）
-- Freehold Royalties: A Dividend Worth Considering
+### 楼市与房地产 / Real Estate & Housing（2）
+- New York Fed President Williams points to more rate hikes, cites AI's impact
+- 房地产“旧账”密集清算，资金违规问题接连浮出水面
+
+### 监管与合规 / Regulation & Compliance（2）
+- AstraZeneca PLC (AZN) M&A Call Transcript
+- OpenAI's Altman, Brockman try to shape DC's AI regulation push
+
+### 科技与创新 / Technology & Innovation（2）
+- People from all walks of life are using AI more than ever before, CNBC survey finds
+- X-FAB Silicon Foundries SE (XFABF) Shareholder/Analyst Call Transcript
+
+### 能源与资源 / Energy & Resources（2）
+- Franklin Corporate Ladder 1-3 Year SMA Q3 2026 Commentary
+- ValuEngine Weekly Market Commentary
+
+### 债市 / Bond Markets（1）
+- Allspring Municipal Bond Fund Q3 2026 Commentary
 
 ### 央行与货币政策 / Central Bank & Monetary Policy（1）
-- Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks
-
-### 楼市与房地产 / Real Estate & Housing（1）
-- Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her
-
-### 科技与创新 / Technology & Innovation（1）
-- AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds
-
-### 能源与资源 / Energy & Resources（1）
-- Kosmos Energy: Better Cash Flow, But I Am Not Convinced
+- 14天逆回购时隔3个月重启，央行跨年流动性“一放一收”如何理解？
 
 
 ## 详细内容
 
-## 1. Bank Of America: Series N Now Becomes Attractive
-- 分类: 股市 / Stock Markets
+## 1. Allspring Municipal Bond Fund Q3 2026 Commentary
+- 分类: 债市 / Bond Markets
 - 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:49:14.000Z
+- 发布时间: 2026-12-15T19:27:00+00:00
 - 风险等级: 低
-- 关键词: Bank, America, Series, Now, Becomes
+- 关键词: bond, Allspring, Municipal, Bond, Fund
+- 命中关注词: bond
+- 原文链接: https://seekingalpha.com/article/4978051-allspring-municipal-bond-fund-q3-2026-commentary?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Allspring Municipal Bond Fund Q3 2026 Commentary
+
+### 要点
+- Allspring Municipal Bond Fund Q3 2026 Commentary
+
+## 2. Accenture: Don't Get Too Excited (Rating Downgrade)
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T19:26:56+00:00
+- 风险等级: 低
+- 关键词: Accenture, Don, Get, Too, Excited
 - 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977619-bank-of-america-series-n-now-becomes-attractive?source=feed_all_articles
+- 原文链接: https://seekingalpha.com/article/4978050-accenture-dont-get-too-excited-rating-downgrade?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Summary - Bank of America Series LL preferred shares offer a 5% fixed coupon and trade at roughly $17.37, yielding approximately 7.2%.；Rising rates drove BAC.PR.N below par; the discount materially limits callability and negative-convexity concerns despite shares becoming callable in September 2024.；The investment case is straightforward: BAC.PR.N should decline as rates rise and appreciate as rates fall.
+未调用大模型，以下为原文关键信息摘录：Accenture: Don't Get Too Excited (Rating Downgrade)
 
 ### 要点
-- Summary - Bank of America Series LL preferred shares offer a 5% fixed coupon and trade at roughly $17.37, yielding approximately 7.2%.
-- Rising rates drove BAC.PR.N below par; the discount materially limits callability and negative-convexity concerns despite shares becoming callable in September 2024.
-- The investment case is straightforward: BAC.PR.N should decline as rates rise and appreciate as rates fall.
+- Accenture: Don't Get Too Excited (Rating Downgrade)
 
-## 2. Aspen Aerogels: The Bizarro Code Is Bearish On The Stock, I Disagree And Remain At Buy
-- 分类: 股市 / Stock Markets
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:45:50.000Z
-- 风险等级: 低
-- 关键词: Aspen, Aerogels, The, Bizarro, Code
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977599-aspen-aerogels-bizarro-code-is-bearish-stock-i-disagree-remain-at-buy?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Summary - âUs do opposite of all Earthly thingsâ¦.â says the Bizarro Code, as I learned years ago through âSupermanâ comic books.；Superman versus Bizarro was a cool rivalry.；Bizarro blew away nearly 10% of Aspen Aerogelsâ stock price on 12/8/26 to punish it for looking to strengthen itâs OK-but-could-be-better balance sheet by saying itâll sell new equity.
-
-### 要点
-- Summary - âUs do opposite of all Earthly thingsâ¦.â says the Bizarro Code, as I learned years ago through âSupermanâ comic books.
-- Superman versus Bizarro was a cool rivalry.
-- Bizarro blew away nearly 10% of Aspen Aerogelsâ stock price on 12/8/26 to punish it for looking to strengthen itâs OK-but-could-be-better balance sheet by saying itâll sell new equity.
-
-## 3. Dividend Harvesting Portfolio Week 302: $30,200 Allocated, $3,545 In Projected Dividends
-- 分类: 公司财报与IPO / Earnings & IPO
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:45:00.000Z
-- 风险等级: 低
-- 关键词: earnings, Dividend, Harvesting, Portfolio, Week
-- 命中关注词: earnings
-- 原文链接: https://seekingalpha.com/article/4977484-dividend-harvesting-portfolio-week-302-30200-allocated-3545-projected-dividends?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Summary - I remain a net buyer despite rate hikes and market weakness, with January potentially difficult unless earnings and 2027 projections restore confidence.；The Dividend Harvesting Portfolio ended week 302 at $39,959.80, with $3,544.52 in forward annual income and an 8.87% yield.；I added Bank of America, citing its 2.82% yield, 13 years of dividend growth, and 8.76 times next year's earnings.
-
-### 要点
-- Summary - I remain a net buyer despite rate hikes and market weakness, with January potentially difficult unless earnings and 2027 projections restore confidence.
-- The Dividend Harvesting Portfolio ended week 302 at $39,959.80, with $3,544.52 in forward annual income and an 8.87% yield.
-- I added Bank of America, citing its 2.82% yield, 13 years of dividend growth, and 8.76 times next year's earnings.
-
-## 4. Ceconomy AG (MTAGF) Q4 2026 Press Conference Call Transcript
-- 分类: 公司财报与IPO / Earnings & IPO
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:44:16.000Z
-- 风险等级: 低
-- 关键词: earnings, Ceconomy, MTAGF, 2026, Press
-- 命中关注词: earnings
-- 原文链接: https://seekingalpha.com/article/4977585-ceconomy-ag-mtagf-q4-2026-press-conference-call-transcript?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Company Participants Fabienne Caron - Vice President of Investor Relations, Corporate Communications & Public Policy Remko Rijnders - CEO, CFO, Chairman of the Management Board & Labour Director Presentation Fabienne Caron Vice President of Investor Relations, Corporate Communications & Public Policy Good morning, everyone, and welcome to our annual press conference for the financial year '25/'26.；Before we begin, let me briefly refer to the disclaimer included in today's presentation.；We meet today in a virtual setting, and the event is being recorded.
-
-### 要点
-- Company Participants Fabienne Caron - Vice President of Investor Relations, Corporate Communications & Public Policy Remko Rijnders - CEO, CFO, Chairman of the Management Board & Labour Director Presentation Fabienne Caron Vice President of Investor Relations, Corporate Communications & Public Policy Good morning, everyone, and welcome to our annual press conference for the financial year '25/'26.
-- Before we begin, let me briefly refer to the disclaimer included in today's presentation.
-- We meet today in a virtual setting, and the event is being recorded.
-
-## 5. The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks
+## 3. Tesla’s stock gains as investors cheer a big milestone in Europe
 - 分类: 股市 / Stock Markets
 - 来源: MarketWatch
-- 发布时间: 2026-12-14T13:42:00+00:00
+- 发布时间: 2026-12-15T19:24:00+00:00
 - 风险等级: 低
-- 关键词: The, stunning, failure, stroke-prevention, drug
+- 关键词: Tesla, stock, gains, investors, cheer
 - 命中关注词: 无
-- 原文链接: https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories
+- 原文链接: https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Shares of Bristol-Myers Squibb and Johnson & Johnson tumbled in premarket trade.
+未调用大模型，以下为原文关键信息摘录：The approval of assisted-driving software in Europe could improve Tesla’s financials.
 
 ### 要点
-- Shares of Bristol-Myers Squibb and Johnson & Johnson tumbled in premarket trade.
+- The approval of assisted-driving software in Europe could improve Tesla’s financials.
 
-## 6. We're selling more shares of a big 2026 winner to protect profits
-- 分类: 股市 / Stock Markets
-- 来源: CNBC Top News
-- 发布时间: 2026-12-14T13:41:04+0000
-- 风险等级: 低
-- 关键词: selling, more, shares, big, 2026
-- 命中关注词: 无
-- 原文链接: https://www.cnbc.com/investingclub/2026/12/14/were-selling-more-shares-of-a-big-2026-winner-to-protect-profits-.html
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Shortly after the opening bell, we are selling 125 shares of CrowdStrike at roughly $227.22 apiece.；Following the trade, Jim Cramer's Charitable Trust will own 385 shares of CRWD, decreasing its weight in the portfolio to 2.46% from about 3.23%.；Consistent with our recent commentary, we are booking additional gains on our CrowdStrike position.
-
-### 要点
-- Shortly after the opening bell, we are selling 125 shares of CrowdStrike at roughly $227.22 apiece.
-- Following the trade, Jim Cramer's Charitable Trust will own 385 shares of CRWD, decreasing its weight in the portfolio to 2.46% from about 3.23%.
-- Consistent with our recent commentary, we are booking additional gains on our CrowdStrike position.
-
-## 7. Energy Transfer: Why I Remain Bullish For 2027
-- 分类: 公司财报与IPO / Earnings & IPO
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:39:16.000Z
-- 风险等级: 中
-- 关键词: earnings, Energy, Transfer, Why, Remain
-- 命中关注词: earnings
-- 原文链接: https://seekingalpha.com/article/4977616-energy-transfer-why-i-remain-bullish-for-2027?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Summary - I maintain a Buy on Energy Transfer LP, as the recent correction offers attractive total-return upside heading into 2027.；ETâs record physical throughput and data-center electricity demand support a durable growth thesis, with earnings tailwinds expected next year.；I view the accounting noise as immaterial to future distributable cash flow and future distributions; structurally higher interest rates should play a smaller role next year.
-
-### 要点
-- Summary - I maintain a Buy on Energy Transfer LP, as the recent correction offers attractive total-return upside heading into 2027.
-- ETâs record physical throughput and data-center electricity demand support a durable growth thesis, with earnings tailwinds expected next year.
-- I view the accounting noise as immaterial to future distributable cash flow and future distributions; structurally higher interest rates should play a smaller role next year.
-
-## 8. e.l.f. Beauty: Too Expensive To Be Attractive
+## 4. Nvidia: Sell Rating Is Gone, And So Is The Aura Of Invincibility
 - 分类: 综合资讯 / General News
 - 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:34:43.000Z
+- 发布时间: 2026-12-15T19:23:58+00:00
 - 风险等级: 低
-- 关键词: e.l.f., Beauty, Too, Expensive, Attractive
+- 关键词: Nvidia, Sell, Rating, Gone, And
 - 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977615-elf-beauty-too-expensive-to-be-attractive?source=feed_all_articles
+- 原文链接: https://seekingalpha.com/article/4978049-nvidia-sell-rating-is-gone-and-so-is-the-aura-of-invincibility?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Summary - I maintain a 'Hold' rating on e.l.f.；Beauty, but the investment thesis has changed - while growth impresses, valuation seems unjustified.；Looking forward, growth is expected to slow in the second half of the year, with Q4 expected to be the weakest.
+未调用大模型，以下为原文关键信息摘录：Nvidia: Sell Rating Is Gone, And So Is The Aura Of Invincibility
 
 ### 要点
-- Summary - I maintain a 'Hold' rating on e.l.f.
-- Beauty, but the investment thesis has changed - while growth impresses, valuation seems unjustified.
-- Looking forward, growth is expected to slow in the second half of the year, with Q4 expected to be the weakest.
+- Nvidia: Sell Rating Is Gone, And So Is The Aura Of Invincibility
 
-## 9. The S&P 500 Outlook 2027: Recessionary Bear Market With The AI Bubble Burst
-- 分类: 股市 / Stock Markets
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:30:00.000Z
-- 风险等级: 中
-- 关键词: s&p 500, fed, The, 500, Outlook
-- 命中关注词: s&p 500, fed
-- 原文链接: https://seekingalpha.com/article/4977594-sp500-outlook-2027-recessionary-bear-market-with-ai-bubble-burst?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：The 2027 Outlook The S&P 500 (SPY) is already in a 10% correction, and many AI stocks are down by 40-60% already.；The Fed has been increasing interest rates since September, with more hikes expected in 2027.；Historically, the Fed's hiking The S&P 500 (SPY) is already in a 10% correction, and many AI stocks are down by 40-60% already.
-
-### 要点
-- The 2027 Outlook The S&P 500 (SPY) is already in a 10% correction, and many AI stocks are down by 40-60% already.
-- The Fed has been increasing interest rates since September, with more hikes expected in 2027.
-- Historically, the Fed's hiking The S&P 500 (SPY) is already in a 10% correction, and many AI stocks are down by 40-60% already.
-
-## 10. The Trade Desk: A Changing Industry Is A Threat To The Competitive Moat (Downgrade)
-- 分类: 股市 / Stock Markets
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:28:33.000Z
-- 风险等级: 低
-- 关键词: The, Trade, Desk, Changing, Industry
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977613-the-trade-desk-a-changing-industry-is-a-threat-to-the-competitive-moat?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：The Trade Desk's (TTD) problems have gathered pace in recent quarters and now appear to have gone well beyond temporary execution issues or competitive headwinds.；Despite this, the stock now seems to have found a Summary - The Trade Desk's revenue contraction, despite political advertising tailwinds and strong peer performance, suggests its problems extend beyond macroeconomic headwinds.；Generative AI is a threat to both the open internet and DSP switching costs, and the demand side appears to less attractively positioned in CTV.
-
-### 要点
-- The Trade Desk's (TTD) problems have gathered pace in recent quarters and now appear to have gone well beyond temporary execution issues or competitive headwinds.
-- Despite this, the stock now seems to have found a Summary - The Trade Desk's revenue contraction, despite political advertising tailwinds and strong peer performance, suggests its problems extend beyond macroeconomic headwinds.
-- Generative AI is a threat to both the open internet and DSP switching costs, and the demand side appears to less attractively positioned in CTV.
-
-## 11. Bally
-- 分类: 股市 / Stock Markets
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:25:31.000Z
-- 风险等级: 低
-- 关键词: Bally, Seeking Alpha
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977612-ballys-the-250-million-plaza-is-turning-into-another-headache?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：This year has definitely not been easy for Bally's Corporation (BALY).；And it's not that I'm being picky, but this multi-operator brick-and-mortar casino and online iGaming company is facing headwinds in two of its three This year has definitely not been easy for Bally's Corporation (BALY).；And it's not that I'm being picky, but this multi-operator brick-and-mortar casino and online iGaming company is facing headwinds in two of its three This article was written by Analystâs Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no plans to initiate any such positions within the next 72 hours.
-
-### 要点
-- This year has definitely not been easy for Bally's Corporation (BALY).
-- And it's not that I'm being picky, but this multi-operator brick-and-mortar casino and online iGaming company is facing headwinds in two of its three This year has definitely not been easy for Bally's Corporation (BALY).
-- And it's not that I'm being picky, but this multi-operator brick-and-mortar casino and online iGaming company is facing headwinds in two of its three This article was written by Analystâs Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no plans to initiate any such positions within the next 72 hours.
-
-## 12. Watches of Switzerland Group PLC (WOSGF) Shareholder/Analyst Call Transcript
+## 5. A blood test that screens for several cancers could soon be covered by Medicare
 - 分类: 综合资讯 / General News
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:24:16.000Z
+- 来源: MarketWatch
+- 发布时间: 2026-12-15T19:23:00+00:00
 - 风险等级: 低
-- 关键词: Watches, Switzerland, Group, PLC, WOSGF
+- 关键词: blood, test, that, screens, for
 - 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977583-watches-of-switzerland-group-plc-wosgf-shareholder-analyst-call-transcript?source=feed_all_articles
+- 原文链接: https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Company Participants Hugh Duffy - CEO & Director Lars Anders Romberg - CFO & Director Alison Lygo Presentation Hugh Duffy CEO & Director Good morning, everyone.；Thank you for joining us for our first half results presentation.；You'll be hearing firstly from me, Brian Duffy, CEO, on how we performed in the first half and highlights from the progress we've made against our growth pillars.
+未调用大模型，以下为原文关键信息摘录：The Galleri test just received approval from the Food and Drug Administration.
 
 ### 要点
-- Company Participants Hugh Duffy - CEO & Director Lars Anders Romberg - CFO & Director Alison Lygo Presentation Hugh Duffy CEO & Director Good morning, everyone.
-- Thank you for joining us for our first half results presentation.
-- You'll be hearing firstly from me, Brian Duffy, CEO, on how we performed in the first half and highlights from the progress we've made against our growth pillars.
+- The Galleri test just received approval from the Food and Drug Administration.
 
-## 13. Elevated Valuation, Multifamily Loans Dim The Outlook For Bank First Corporation
-- 分类: 公司财报与IPO / Earnings & IPO
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:22:20.000Z
-- 风险等级: 中
-- 关键词: earnings, Elevated, Valuation, Multifamily, Loans
-- 命中关注词: earnings
-- 原文链接: https://seekingalpha.com/article/4977611-elevated-valuation-multifamily-loans-dim-outlook-for-bank-first-corporation?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：I continue to search through recent results from a number of small-cap regional banks whose stocks are well within correction territory.；One such example is Bank First Corporation (BFC), which operates through its Summary - Bank First Corporation has fallen nearly 20% from its 52-week high, leaving its FY 2026 P/E of 13.23 near three-year lows.；BFC's adjusted earnings are expected to grow nearly 30% in 2026 and 25% in 2027, despite a second quarterly earnings miss this year.
-
-### 要点
-- I continue to search through recent results from a number of small-cap regional banks whose stocks are well within correction territory.
-- One such example is Bank First Corporation (BFC), which operates through its Summary - Bank First Corporation has fallen nearly 20% from its 52-week high, leaving its FY 2026 P/E of 13.23 near three-year lows.
-- BFC's adjusted earnings are expected to grow nearly 30% in 2026 and 25% in 2027, despite a second quarterly earnings miss this year.
-
-## 14. Immersion: Still Trades At A Substantial Discount, And I Fear That Will Not Change
-- 分类: 综合资讯 / General News
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:21:58.000Z
-- 风险等级: 低
-- 关键词: Immersion, Still, Trades, Substantial, Discount
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977610-immersion-still-trades-at-a-substantial-discount-and-i-fear-that-will-not-change?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Summary - Immersion Corporation remains a Hold: its substantial sum-of-the-parts discount could close eventually, but the holding-company drag may persist.；IMMRâs legacy haptics business offers little growth, with reduced R&D suggesting portfolio maintenance rather than innovation.；IMMRâs 32.3% BNED stake and cash total approximately $11.40 per share, versus a roughly $7 share price; further BNED dilution is a risk.
-
-### 要点
-- Summary - Immersion Corporation remains a Hold: its substantial sum-of-the-parts discount could close eventually, but the holding-company drag may persist.
-- IMMRâs legacy haptics business offers little growth, with reduced R&D suggesting portfolio maintenance rather than innovation.
-- IMMRâs 32.3% BNED stake and cash total approximately $11.40 per share, versus a roughly $7 share price; further BNED dilution is a risk.
-
-## 15. Freehold Royalties: A Dividend Worth Considering
-- 分类: 基金与理财 / Funds & Wealth Management
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:21:51.000Z
-- 风险等级: 低
-- 关键词: Freehold, Royalties, Dividend, Worth, Considering
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977609-freehold-royalties-stock-dividend-worth-considering?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Freehold Royalties (FRHLF) is interesting to me because it can pay dividends without having to finance new wells on its own.；Recently I have started to search for some dividend stocks for my portfolio, and I found Summary - Freehold Royalties earns a Buy for its roughly 6.5% dividend yield and ability to fund acquisitions without borrowing.；Lower oil prices could squeeze dividend coverage: modeled annual FFO after dividends falls to C$50 million at US$65 WTI and C$15 million at US$55.
-
-### 要点
-- Freehold Royalties (FRHLF) is interesting to me because it can pay dividends without having to finance new wells on its own.
-- Recently I have started to search for some dividend stocks for my portfolio, and I found Summary - Freehold Royalties earns a Buy for its roughly 6.5% dividend yield and ability to fund acquisitions without borrowing.
-- Lower oil prices could squeeze dividend coverage: modeled annual FFO after dividends falls to C$50 million at US$65 WTI and C$15 million at US$55.
-
-## 16. Lazard Real Assets Portfolio Q3 2026 Commentary
-- 分类: 股市 / Stock Markets
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:17:00.000Z
-- 风险等级: 低
-- 关键词: inflation, Lazard, Real, Assets, Portfolio
-- 命中关注词: inflation
-- 原文链接: https://seekingalpha.com/article/4977608-lazard-real-assets-portfolio-q3-2026-commentary?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Market Review Global equity markets rose in the third quarter amid solid corporate results and economic resilience, though questions about the outlook for global inflation and artificial intelligence (AI) persisted.；While the AI trade remained Global equity markets rose in the third quarter amid solid corporate results and economic resilience, though questions about the outlook for global inflation and artificial intelligence (AI) persisted.；While the AI trade remained This article was written by
-
-### 要点
-- Market Review Global equity markets rose in the third quarter amid solid corporate results and economic resilience, though questions about the outlook for global inflation and artificial intelligence (AI) persisted.
-- While the AI trade remained Global equity markets rose in the third quarter amid solid corporate results and economic resilience, though questions about the outlook for global inflation and artificial intelligence (AI) persisted.
-- While the AI trade remained This article was written by
-
-## 17. Nebius Beats CoreWeave, Yet Both Are Sells
-- 分类: 综合资讯 / General News
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:15:55+00:00
-- 风险等级: 低
-- 关键词: Nebius, Beats, CoreWeave, Yet, Both
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977562-coreweave-vs-nebius-nebius-wins-both-remain-sells?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Nebius Beats CoreWeave, Yet Both Are Sells
-
-### 要点
-- Nebius Beats CoreWeave, Yet Both Are Sells
-
-## 18. AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds
+## 6. People from all walks of life are using AI more than ever before, CNBC survey finds
 - 分类: 科技与创新 / Technology & Innovation
 - 来源: CNBC Top News
-- 发布时间: 2026-12-14T13:14:07+0000
+- 发布时间: 2026-12-15T19:19:55+0000
 - 风险等级: 低
-- 关键词: not, making, hedge, funds, better
+- 关键词: People, from, all, walks, life
 - 命中关注词: 无
-- 原文链接: https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html
+- 原文链接: https://www.cnbc.com/2026/12/15/ai-usage-survey.html
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Hedge funds have gone from experimenting with artificial intelligence to embracing it in just two years, and the biggest payoff so far has been in reductions to back-office staffing, according to data from Goldman Sachs.；The bank's Prime Services Consulting team surveyed 273 firms managing $1.2 trillion in assets under management in June and November.；Of those, 99% used generative AI by June 2026, up from just 26% in 2024.
+未调用大模型，以下为原文关键信息摘录：Rich or poor, Black or white, young or old — every single demographic increased its use of artificial intelligence in the past year.；The latest CNBC All-America Economic Survey found that 58% of registered voters reported using an AI platform in the past few months, a 10 percentage point increase since December 2025.；That's a rapid adoption for a technology that only became widely available in the past few years.
 
 ### 要点
-- Hedge funds have gone from experimenting with artificial intelligence to embracing it in just two years, and the biggest payoff so far has been in reductions to back-office staffing, according to data from Goldman Sachs.
-- The bank's Prime Services Consulting team surveyed 273 firms managing $1.2 trillion in assets under management in June and November.
-- Of those, 99% used generative AI by June 2026, up from just 26% in 2024.
+- Rich or poor, Black or white, young or old — every single demographic increased its use of artificial intelligence in the past year.
+- The latest CNBC All-America Economic Survey found that 58% of registered voters reported using an AI platform in the past few months, a 10 percentage point increase since December 2025.
+- That's a rapid adoption for a technology that only became widely available in the past few years.
 
-## 19. The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks.
-- 分类: 股市 / Stock Markets
-- 来源: MarketWatch
-- 发布时间: 2026-12-14T13:11:00+00:00
-- 风险等级: 低
-- 关键词: s&p 500, The, 500, will, rise
-- 命中关注词: s&p 500
-- 原文链接: https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：A team at Oppenheimer see the benchmark index reaching 8,550 points by the end of next year on strong fundamentals.
-
-### 要点
-- A team at Oppenheimer see the benchmark index reaching 8,550 points by the end of next year on strong fundamentals.
-
-## 20. Kosmos Energy: Better Cash Flow, But I Am Not Convinced
+## 7. Franklin Corporate Ladder 1-3 Year SMA Q3 2026 Commentary
 - 分类: 能源与资源 / Energy & Resources
 - 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:04:29.000Z
+- 发布时间: 2026-12-15T19:17:00.000Z
 - 风险等级: 低
-- 关键词: Kosmos, Energy, Better, Cash, Flow
+- 关键词: Franklin, Corporate, Ladder, 1-3, Year
 - 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977606-kosmos-energy-better-cash-flow-but-i-am-not-convinced?source=feed_all_articles
+- 原文链接: https://seekingalpha.com/article/4978047-franklin-corporate-ladder-1-3-year-sma-q3-2026-commentary?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Kosmos Energy Ltd.；(KOS) situation has changed since my last article, and now there is more cash left after investments, while the debt has started to decrease.；Exactly this was missing when I last gave Summary - Kosmos Energy Ltd.
+未调用大模型，以下为原文关键信息摘录：Key Takeaways - Markets: Geopolitical developments remained a focus during the quarter, with receding expectations of a settlement nearer to quarter-end resulting in oil prices surging to over US$100/barrel, compared to around US$72/barrel in early July.；This energy price
 
 ### 要点
-- Kosmos Energy Ltd.
-- (KOS) situation has changed since my last article, and now there is more cash left after investments, while the debt has started to decrease.
-- Exactly this was missing when I last gave Summary - Kosmos Energy Ltd.
+- Key Takeaways - Markets: Geopolitical developments remained a focus during the quarter, with receding expectations of a settlement nearer to quarter-end resulting in oil prices surging to over US$100/barrel, compared to around US$72/barrel in early July.
+- This energy price
 
-## 21. Nominate a company for CNBC's 15th annual Disruptor 50 list
-- 分类: 大宗商品 / Commodities
+## 8. X-FAB Silicon Foundries SE (XFABF) Shareholder/Analyst Call Transcript
+- 分类: 科技与创新 / Technology & Innovation
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T19:14:16.000Z
+- 风险等级: 低
+- 关键词: X-FAB, Silicon, Foundries, XFABF, Shareholder
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4978044-x-fab-silicon-foundries-se-xfabf-shareholder-analyst-call-transcript?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Company Participants Chris Allexandre - CEO, President & Director Damien Macq - CEO & Director Conference Call Participants Shadi Mitwalli - Needham & Company, LLC, Research Division Robert Sanders - Deutsche Bank AG, Research Division Jonathan Tanwanteng - CJS Securities, Inc.；Emmanuel Matot - ODDO BHF Corporate & Markets, Research Division Quinn Bolton - Needham & Company, LLC, Research Division Presentation Operator Good day, ladies and gentlemen, and welcome to today's Navitas Semiconductor and X-FAB Silicon Foundries Strategic Partnership Conference Call.；[Operator Instructions] Please note that there is accompanying slide deck, which can be found in the Investor Relations section on both companies' website.
+
+### 要点
+- Company Participants Chris Allexandre - CEO, President & Director Damien Macq - CEO & Director Conference Call Participants Shadi Mitwalli - Needham & Company, LLC, Research Division Robert Sanders - Deutsche Bank AG, Research Division Jonathan Tanwanteng - CJS Securities, Inc.
+- Emmanuel Matot - ODDO BHF Corporate & Markets, Research Division Quinn Bolton - Needham & Company, LLC, Research Division Presentation Operator Good day, ladies and gentlemen, and welcome to today's Navitas Semiconductor and X-FAB Silicon Foundries Strategic Partnership Conference Call.
+- [Operator Instructions] Please note that there is accompanying slide deck, which can be found in the Investor Relations section on both companies' website.
+
+## 9. Artesian Resources: Raise A Glass To This Little Water Utility
+- 分类: 股市 / Stock Markets
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T19:11:52.000Z
+- 风险等级: 低
+- 关键词: Artesian, Resources, Raise, Glass, This
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4978045-artesian-resources-raise-a-glass-to-this-little-water-utility?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Co-authored by Kody's Dividends Over three decades of consecutive dividend growth is a rare feat in the world of dividend growth investing.；This is especially the case when paired with a 4%+ forward yield that sits comfortably Co-authored by Kody's Dividends Over three decades of consecutive dividend growth is a rare feat in the world of dividend growth investing.；This is especially the case when paired with a 4%+ forward yield that sits comfortably This article was written by Analystâs Disclosure: I/we have a beneficial long position in the shares of ARTNA either through stock ownership, options, or other derivatives.
+
+### 要点
+- Co-authored by Kody's Dividends Over three decades of consecutive dividend growth is a rare feat in the world of dividend growth investing.
+- This is especially the case when paired with a 4%+ forward yield that sits comfortably Co-authored by Kody's Dividends Over three decades of consecutive dividend growth is a rare feat in the world of dividend growth investing.
+- This is especially the case when paired with a 4%+ forward yield that sits comfortably This article was written by Analystâs Disclosure: I/we have a beneficial long position in the shares of ARTNA either through stock ownership, options, or other derivatives.
+
+## 10. Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers—here's what you can do
+- 分类: 综合资讯 / General News
 - 来源: CNBC Top News
-- 发布时间: 2026-12-14T13:01:05+0000
+- 发布时间: 2026-12-15T19:10:30+0000
 - 风险等级: 低
-- 关键词: inflation, gold, ipo, Nominate, company
-- 命中关注词: inflation, gold, ipo
-- 原文链接: https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html
+- 关键词: Principal, 401, outage, shows, how
+- 命中关注词: 无
+- 原文链接: https://www.cnbc.com/make-it/2026/12/15/principal-401k-outage-what-to-do.html
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：CNBC is now accepting nominations for its 15th annual Disruptor 50 list.；The search for the 2027 list comes as artificial intelligence is reshaping the economy, leading venture capital funds to increasingly flow into AI megadeals and early-stage startups vying for attention.；When CNBC published the 2026 Disruptor 50 list in May, 43 of the 50 companies said AI was essential to their business models.
+未调用大模型，以下为原文关键信息摘录：When Vanessa Montgomery requested a withdrawal from her 401(k) on Dec.；2, she was counting on the money to help cover her rent and medical bills.；Instead, the 42-year-old from Howard City, Michigan, found herself among retirement savers across the country locked out of their accounts following an outage at Principal Financial Group, which administers workplace retirement plans covering more than 11 million eligible participants.
 
 ### 要点
-- CNBC is now accepting nominations for its 15th annual Disruptor 50 list.
-- The search for the 2027 list comes as artificial intelligence is reshaping the economy, leading venture capital funds to increasingly flow into AI megadeals and early-stage startups vying for attention.
-- When CNBC published the 2026 Disruptor 50 list in May, 43 of the 50 companies said AI was essential to their business models.
+- When Vanessa Montgomery requested a withdrawal from her 401(k) on Dec.
+- 2, she was counting on the money to help cover her rent and medical bills.
+- Instead, the 42-year-old from Howard City, Michigan, found herself among retirement savers across the country locked out of their accounts following an outage at Principal Financial Group, which administers workplace retirement plans covering more than 11 million eligible participants.
 
-## 22. Nothing But Net: 5
+## 11. Absci Corporation (ABSI) Discusses Interim HEADLINE Trial Data for ABS-201 in Pattern Hair Loss Transcript
 - 分类: 综合资讯 / General News
 - 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:00:00.000Z
+- 发布时间: 2026-12-15T19:04:16.000Z
 - 风险等级: 低
-- 关键词: Nothing, But, Net, Seeking Alpha
+- 关键词: Absci, Corporation, ABSI, Discusses, Interim
 - 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977607-nothing-but-net-5-slam-dunk-net-lease-reits?source=feed_all_articles
+- 原文链接: https://seekingalpha.com/article/4978002-absci-corporation-absi-discusses-interim-headline-trial-data-for-absminus-201-in-pattern-hair?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：My basketball-playing days are long behind me.；Although I still enjoy watching college basketball, lacing up my sneakers and competing at the collegiate level are distant memories.；For years, I dribbled up and down the court, spending countless hours
+未调用大模型，以下为原文关键信息摘录：Absci Corporation (ABSI) Discusses Interim HEADLINE Trial Data for ABS-201 in Pattern Hair Loss December 15, 2026 8:00 AM EST Company Participants Alexander Khan - CVP of Finance & Head of Investor Relations Sean McClain - Founder, CEO, President & Director Ransi Somaratne - Chief Medical Officer Rodney Sinclair Conference Call Participants Lilit Garibyan Maryanne Senna David Goldberg Lut Ming Cheng - JPMorgan Chase & Co, Research Division Lin Tsai - Jefferies LLC, Research Division Brendan Smith - TD Cowen, Research Division Vamil Divan - Guggenheim Securities, LLC, Research Division Alexander Xenakis - Truist Securities, Inc., Research Division Kambiz Yazdi - BTIG, LLC, Research Division Gil Blum - Needham & Company, LLC, Research Division Rami Katkhuda - LifeSci Capital, LLC, Research Division Sean Laaman - Morgan Stanley, Research Division Debanjana Chatterjee - JonesTrading Institutional Services, LLC, Research Division Charles Wallace - H.C.；Wainwright & Co, LLC, Research Division Presentation Operator Good day, and thank you for standing by.；Welcome to the Absci ABS-201 HEADLINE trial interim data conference call.
 
 ### 要点
-- My basketball-playing days are long behind me.
-- Although I still enjoy watching college basketball, lacing up my sneakers and competing at the collegiate level are distant memories.
-- For years, I dribbled up and down the court, spending countless hours
+- Absci Corporation (ABSI) Discusses Interim HEADLINE Trial Data for ABS-201 in Pattern Hair Loss December 15, 2026 8:00 AM EST Company Participants Alexander Khan - CVP of Finance & Head of Investor Relations Sean McClain - Founder, CEO, President & Director Ransi Somaratne - Chief Medical Officer Rodney Sinclair Conference Call Participants Lilit Garibyan Maryanne Senna David Goldberg Lut Ming Cheng - JPMorgan Chase & Co, Research Division Lin Tsai - Jefferies LLC, Research Division Brendan Smith - TD Cowen, Research Division Vamil Divan - Guggenheim Securities, LLC, Research Division Alexander Xenakis - Truist Securities, Inc., Research Division Kambiz Yazdi - BTIG, LLC, Research Division Gil Blum - Needham & Company, LLC, Research Division Rami Katkhuda - LifeSci Capital, LLC, Research Division Sean Laaman - Morgan Stanley, Research Division Debanjana Chatterjee - JonesTrading Institutional Services, LLC, Research Division Charles Wallace - H.C.
+- Wainwright & Co, LLC, Research Division Presentation Operator Good day, and thank you for standing by.
+- Welcome to the Absci ABS-201 HEADLINE trial interim data conference call.
 
-## 23. Strong Demand, Flat Supply: 2 Buys In Single-Family Rental
-- 分类: 综合资讯 / General News
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T13:00:00+00:00
-- 风险等级: 低
-- 关键词: Strong, Demand, Flat, Supply, Buys
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977139-strong-demand-flat-supply-2-buys-in-single-family-rental?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Strong Demand, Flat Supply: 2 Buys In Single-Family Rental
-
-### 要点
-- Strong Demand, Flat Supply: 2 Buys In Single-Family Rental
-
-## 24. Lucky Strike: Privatization Proposal Not Enough For Re-Rating
-- 分类: 综合资讯 / General News
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T12:56:07.000Z
-- 风险等级: 低
-- 关键词: Lucky, Strike, Privatization, Proposal, Not
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977604-lucky-strike-privatization-proposal-not-enough-for-re-rating?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Summary - Lucky Strike Entertainment Corporation remains a 'Sell': high leverage, marginal free cash flow, and a premium valuation leave further downside.；LUCK's first-quarter same-store sales fell 2.6%, with October also negative; weak walk-in bowling demand threatens FY27 EBITDA growth.；The $4.35 privatization proposal looks unlikely to close: a 21% arbitrage spread signals uncertainty, while the implied valuation appears low.
-
-### 要点
-- Summary - Lucky Strike Entertainment Corporation remains a 'Sell': high leverage, marginal free cash flow, and a premium valuation leave further downside.
-- LUCK's first-quarter same-store sales fell 2.6%, with October also negative; weak walk-in bowling demand threatens FY27 EBITDA growth.
-- The $4.35 privatization proposal looks unlikely to close: a 21% arbitrage spread signals uncertainty, while the implied valuation appears low.
-
-## 25. Ahead Of ECB, BOE And BOJ Hike This Week, The Greenback Rides High
+## 12. Stock Market Sleigh Ride: Inflation, Fed Uncertainty, And AI Volatility Close Out 2026
 - 分类: 股市 / Stock Markets
 - 来源: Seeking Alpha
-- 发布时间: 2026-12-14T12:52:00.000Z
-- 风险等级: 中
-- 关键词: cpi, gdp, s&p 500, nasdaq, bond
-- 命中关注词: cpi, gdp, s&p 500, nasdaq, bond, tariff, quantitative easing
-- 原文链接: https://seekingalpha.com/article/4977618-ahead-ecb-boe-boj-hike-this-week-greenback-rides-high?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：The dollarâs rally that carried it to new highs for the year against all the G10 currencies, but the yen last week, is threatening to extend.；The greenback is trading higher against nearly all the currencies today.；Rate hikes Summary - The greenback is trading higher against nearly all the currencies today.
-
-### 要点
-- The dollarâs rally that carried it to new highs for the year against all the G10 currencies, but the yen last week, is threatening to extend.
-- The greenback is trading higher against nearly all the currencies today.
-- Rate hikes Summary - The greenback is trading higher against nearly all the currencies today.
-
-## 26. Kenon: Power Growth Is Real, And The Price Asks For More
-- 分类: 公司财报与IPO / Earnings & IPO
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T12:50:00.000Z
-- 风险等级: 低
-- 关键词: earnings, Kenon, Power, Growth, Real
-- 命中关注词: earnings
-- 原文链接: https://seekingalpha.com/article/4977553-kenon-power-growth-is-real-and-the-price-asks-for-more?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Summary - Kenon Holdings Ltd.；owns scarce power assets, but at $64.28 per share, the price leaves limited room for error.；KENâs approximately 46% OPC stake benefits from rising electricity demand, though development projects face permitting, financing, and transmission hurdles.
-
-### 要点
-- Summary - Kenon Holdings Ltd.
-- owns scarce power assets, but at $64.28 per share, the price leaves limited room for error.
-- KENâs approximately 46% OPC stake benefits from rising electricity demand, though development projects face permitting, financing, and transmission hurdles.
-
-## 27. Silver: Far From Bottom, Don't Be Bull Trapped
-- 分类: 大宗商品 / Commodities
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T12:49:59+00:00
-- 风险等级: 低
-- 关键词: Silver, Far, From, Bottom, Don
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977603-silver-far-from-bottom-dont-be-bull-trapped?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Silver: Far From Bottom, Don't Be Bull Trapped
-
-### 要点
-- Silver: Far From Bottom, Don't Be Bull Trapped
-
-## 28. Voya Global Equity Dividend And Premium Opportunity Fund Q3 2026 Commentary
-- 分类: 股市 / Stock Markets
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T12:49:00.000Z
-- 风险等级: 中
-- 关键词: Voya, Global, Equity, Dividend, And
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977602-voya-global-equity-dividend-and-premium-opportunity-fund-q3-2026-commentary?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Strategy overview Quantitative, global equity strategy seeks to maximize total return while maintaining lower volatility than the reference Index; using model-driven stock selection combined with call writing and currency hedging.；Key takeaways - During the quarter, the
-
-### 要点
-- Strategy overview Quantitative, global equity strategy seeks to maximize total return while maintaining lower volatility than the reference Index; using model-driven stock selection combined with call writing and currency hedging.
-- Key takeaways - During the quarter, the
-
-## 29. S&P 500 Falls As Fed Hikes Interest Rates And Signals More Are Coming
-- 分类: 股市 / Stock Markets
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T12:41:00.000Z
+- 发布时间: 2026-12-15T19:02:00.000Z
 - 风险等级: 高
-- 关键词: fed, s&p 500, inflation, gdp, stock market
-- 命中关注词: fed, s&p 500, inflation, gdp, stock market
-- 原文链接: https://seekingalpha.com/article/4977598-sp500-falls-fed-hikes-interest-rates-signals-more-coming?source=feed_all_articles
+- 关键词: fed, inflation, stock market, cpi, s&p 500
+- 命中关注词: fed, inflation, stock market, cpi, s&p 500, treasury, earnings
+- 原文链接: https://seekingalpha.com/article/4978042-stock-market-sleigh-ride-inflation-fed-uncertainty-ai-volatility-close-out-2026?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Summary - The S&P 500 dropped almost 3.2% in the trading week ending on Friday, 11 December 2026.；The index closed out the week at 7,066.17, some 9.63% below the record high it recorded on 6 October 2026, as falling AI stocks threatened to push the index back into stock market correction territory.；The Atlanta Fed's GDPNow tool's projection of the U.S.'s annualized real GDP growth rate in 2026-Q4 plunged from +3.1% to +1.5% in the past week.
+未调用大模型，以下为原文关键信息摘录：Traders surely look forward to being home for the holidays.；The last two months have been a whirlwind for asset allocators, from an all-time high in global markets to begin the fourth quarter to a volatile election Summary - The S&P 500 is on track for modest annual gains as the AI bear market nears its 6-month mark.；Mixed jobs and inflation data leave policymakers facing difficult decisions heading into 2027.
 
 ### 要点
-- Summary - The S&P 500 dropped almost 3.2% in the trading week ending on Friday, 11 December 2026.
-- The index closed out the week at 7,066.17, some 9.63% below the record high it recorded on 6 October 2026, as falling AI stocks threatened to push the index back into stock market correction territory.
-- The Atlanta Fed's GDPNow tool's projection of the U.S.'s annualized real GDP growth rate in 2026-Q4 plunged from +3.1% to +1.5% in the past week.
+- Traders surely look forward to being home for the holidays.
+- The last two months have been a whirlwind for asset allocators, from an all-time high in global markets to begin the fourth quarter to a volatile election Summary - The S&P 500 is on track for modest annual gains as the AI bear market nears its 6-month mark.
+- Mixed jobs and inflation data leave policymakers facing difficult decisions heading into 2027.
 
-## 30. In An Uncertain World, Own Something Real
-- 分类: 股市 / Stock Markets
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T12:35:00.000Z
-- 风险等级: 低
-- 关键词: real estate, Uncertain, World, Own, Something
-- 命中关注词: real estate
-- 原文链接: https://seekingalpha.com/article/4977513-in-an-uncertain-world-own-something-real?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Co-authored with Hidden Opportunities Think about the last time someone sent you a handwritten greeting card.；Perhaps it was a birthday card from a parent, a thoughtful note from a friend, a farewell or retirement card from Co-authored with Hidden Opportunities Think about the last time someone sent you a handwritten greeting card.；Perhaps it was a birthday card from a parent, a thoughtful note from a friend, a farewell or retirement card from This article was written by Analystâs Disclosure: I/we have a beneficial long position in the shares of UTF, KRC either through stock ownership, options, or other derivatives.
-
-### 要点
-- Co-authored with Hidden Opportunities Think about the last time someone sent you a handwritten greeting card.
-- Perhaps it was a birthday card from a parent, a thoughtful note from a friend, a farewell or retirement card from Co-authored with Hidden Opportunities Think about the last time someone sent you a handwritten greeting card.
-- Perhaps it was a birthday card from a parent, a thoughtful note from a friend, a farewell or retirement card from This article was written by Analystâs Disclosure: I/we have a beneficial long position in the shares of UTF, KRC either through stock ownership, options, or other derivatives.
-
-## 31. Lexicon Pharmaceuticals: Bull/Bear Case On Knife-Edge With Major Catalyst Arriving Q1
-- 分类: 股市 / Stock Markets
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T12:34:06.000Z
-- 风险等级: 低
-- 关键词: Lexicon, Pharmaceuticals, Bull, Bear, Case
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977597-lexicon-pharmaceuticals-bull-bear-case-on-knife-edge-with-major-catalyst-arriving-q1-2027?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Investment Overview This is my first update on Lexicon Pharmaceuticals (LXRX) since May this year, when I assigned stock a Hold rating, suggesting that "uncertainty clouds the bull case." Lexicon is a biotech headquartered in This is my first update on Lexicon Pharmaceuticals (LXRX) since May this year, when I assigned stock a Hold rating, suggesting that "uncertainty clouds the bull case." Lexicon is a biotech headquartered in This article was written by Analystâs Disclosure: I/we have a beneficial long position in the shares of NVO either through stock ownership, options, or other derivatives.；I wrote this article myself, and it expresses my own opinions.；I am not receiving compensation for it (other than from Seeking Alpha).
-
-### 要点
-- Investment Overview This is my first update on Lexicon Pharmaceuticals (LXRX) since May this year, when I assigned stock a Hold rating, suggesting that "uncertainty clouds the bull case." Lexicon is a biotech headquartered in This is my first update on Lexicon Pharmaceuticals (LXRX) since May this year, when I assigned stock a Hold rating, suggesting that "uncertainty clouds the bull case." Lexicon is a biotech headquartered in This article was written by Analystâs Disclosure: I/we have a beneficial long position in the shares of NVO either through stock ownership, options, or other derivatives.
-- I wrote this article myself, and it expresses my own opinions.
-- I am not receiving compensation for it (other than from Seeking Alpha).
-
-## 32. Global-E: The Market Overreacted To Slower Growth, I See 40% Upside
-- 分类: 综合资讯 / General News
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T12:32:08+00:00
-- 风险等级: 低
-- 关键词: Global-E, The, Market, Overreacted, Slower
-- 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977596-global-e-the-market-overreacted-to-slower-growth-i-see-40-percent-upside?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Global-E: The Market Overreacted To Slower Growth, I See 40% Upside
-
-### 要点
-- Global-E: The Market Overreacted To Slower Growth, I See 40% Upside
-
-## 33. Rio Tinto Group (RIO) Discusses 12 Billion Capital Release and Accelerated Copper Growth - Slideshow
-- 分类: 大宗商品 / Commodities
-- 来源: Seeking Alpha
-- 发布时间: 2026-12-14T12:30:53.000Z
-- 风险等级: 低
-- 关键词: earnings, Rio, Tinto, Group, RIO
-- 命中关注词: earnings
-- 原文链接: https://seekingalpha.com/article/4977614-rio-tinto-group-rio-discusses-12-billion-capital-release-and-accelerated-copper-growth?source=feed_all_articles
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：The following slide deck was published by Rio Tinto Group in conjunction with this event.；This article was written by Seeking Alpha's transcripts team is responsible for the development of all of our transcript-related projects.；We currently publish thousands of quarterly earnings calls per quarter on our site and are continuing to grow and expand our coverage.
-
-### 要点
-- The following slide deck was published by Rio Tinto Group in conjunction with this event.
-- This article was written by Seeking Alpha's transcripts team is responsible for the development of all of our transcript-related projects.
-- We currently publish thousands of quarterly earnings calls per quarter on our site and are continuing to grow and expand our coverage.
-
-## 34. Medtronic: Buy This Dividend Aristocrat While It
+## 13. Electrovaya: Down 75%, But Not Out Of Business (Earnings Review)
 - 分类: 公司财报与IPO / Earnings & IPO
 - 来源: Seeking Alpha
-- 发布时间: 2026-12-14T12:30:47.000Z
-- 风险等级: 中
-- 关键词: earnings, Medtronic, Buy, This, Dividend
+- 发布时间: 2026-12-15T18:51:57+00:00
+- 风险等级: 低
+- 关键词: earnings, Electrovaya, Down, But, Not
 - 命中关注词: earnings
-- 原文链接: https://seekingalpha.com/article/4977547-medtronic-stock-buy-this-dividend-aristocrat-while-still-undervalued?source=feed_all_articles
+- 原文链接: https://seekingalpha.com/article/4978040-electrovaya-down-75-percent-but-not-out-of-business-earnings-review?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Now is the time to be defensive, particularly when it comes to the volatile AI tech sector.；Thatâs why I remain focused on value stocks that offer downside protection, income, and diversification.；Such I find the case with Medtronic ( Summary - Medtronic remains a Buy, offering defensive value, income, and growth amid heightened market volatility.
+未调用大模型，以下为原文关键信息摘录：Electrovaya: Down 75%, But Not Out Of Business (Earnings Review)
 
 ### 要点
-- Now is the time to be defensive, particularly when it comes to the volatile AI tech sector.
-- Thatâs why I remain focused on value stocks that offer downside protection, income, and diversification.
-- Such I find the case with Medtronic ( Summary - Medtronic remains a Buy, offering defensive value, income, and growth amid heightened market volatility.
+- Electrovaya: Down 75%, But Not Out Of Business (Earnings Review)
 
-## 35. Viking Therapeutics Looks Pricey Without An AbbVie Buyout
+## 14. Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.
+- 分类: 综合资讯 / General News
+- 来源: MarketWatch
+- 发布时间: 2026-12-15T18:51:00+00:00
+- 风险等级: 低
+- 关键词: Are, you, wealthy, for, your
+- 命中关注词: 无
+- 原文链接: https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.
+
+### 要点
+- The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.
+
+## 15. PetroTal Corp. (TAL:CA) Discusses Budget, Production Growth and Capital Investment Guidance Transcript
 - 分类: 综合资讯 / General News
 - 来源: Seeking Alpha
-- 发布时间: 2026-12-14T12:30:46+00:00
+- 发布时间: 2026-12-15T18:44:31.000Z
 - 风险等级: 低
-- 关键词: Viking, Therapeutics, Looks, Pricey, Without
+- 关键词: PetroTal, Corp., TAL, Discusses, Budget
 - 命中关注词: 无
-- 原文链接: https://seekingalpha.com/article/4977541-viking-therapeutics-stock-looks-pricey-without-abbvie-buyout?source=feed_all_articles
+- 原文链接: https://seekingalpha.com/article/4978012-petrotal-corp-tal-ca-discusses-budget-production-growth-and-capital-investment-guidance?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Viking Therapeutics Looks Pricey Without An AbbVie Buyout
+未调用大模型，以下为原文关键信息摘录：PetroTal Corp.；(TAL:CA) Discusses Budget, Production Growth and Capital Investment Guidance December 15, 2026 10:00 AM EST Company Participants Manuel Zuniga Pflucker - Founder, President, CEO & Director Camilo McAllister - Executive VP & CFO Presentation Operator Hello.；Thank you for joining the PetroTal guidance webcast.
 
 ### 要点
-- Viking Therapeutics Looks Pricey Without An AbbVie Buyout
+- PetroTal Corp.
+- (TAL:CA) Discusses Budget, Production Growth and Capital Investment Guidance December 15, 2026 10:00 AM EST Company Participants Manuel Zuniga Pflucker - Founder, President, CEO & Director Camilo McAllister - Executive VP & CFO Presentation Operator Hello.
+- Thank you for joining the PetroTal guidance webcast.
 
-## 36. The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.
+## 16. Ark Restaurants Corp. (ARKR) Q4 2026 Earnings Call Transcript
+- 分类: 公司财报与IPO / Earnings & IPO
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:44:29.000Z
+- 风险等级: 低
+- 关键词: earnings, Ark, Restaurants, Corp., ARKR
+- 命中关注词: earnings
+- 原文链接: https://seekingalpha.com/article/4978028-ark-restaurants-corp-arkr-q4-2026-earnings-call-transcript?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Company Participants Christopher Love - Secretary Anthony Sirica - CFO, President,Treasurer & Director Michael Weinstein - Founder, Chairman & CEO Conference Call Participants Jeffrey Kaminski Presentation Operator Greetings, and welcome to Ark Restaurants Fourth Quarter and Year-End Results Call.；[Operator Instructions] As a reminder, this conference is being recorded.；I'd now like to turn the conference over to your host, Christopher Love, Secretary.
+
+### 要点
+- Company Participants Christopher Love - Secretary Anthony Sirica - CFO, President,Treasurer & Director Michael Weinstein - Founder, Chairman & CEO Conference Call Participants Jeffrey Kaminski Presentation Operator Greetings, and welcome to Ark Restaurants Fourth Quarter and Year-End Results Call.
+- [Operator Instructions] As a reminder, this conference is being recorded.
+- I'd now like to turn the conference over to your host, Christopher Love, Secretary.
+
+## 17. Banco Santander, S.A. (SAN) Shareholder/Analyst Call Transcript
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:44:23.000Z
+- 风险等级: 低
+- 关键词: Banco, Santander, S.A., SAN, Shareholder
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4978003-banco-santander-s-a-san-shareholder-analyst-call-transcript?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Company Participants Ana BotÃn-Sanz De Sautuola y O'Shea - Executive Chair Jaime Renovales - Senior EVP, Group Head of General Secretariat, General Counsel & Secretary of the Board Presentation Ana BotÃn-Sanz De Sautuola y O'Shea Executive Chair Good morning, ladies and gentlemen, shareholders.；The extraordinary general shareholders meeting of Banco Santander is about to begin, which has been called a core -- convened according to the bylaws.；This was published in the newspaper [indiscernible] and also in the CNMV and in the corporate web page of the bank santander.com where it has been published until today.
+
+### 要点
+- Company Participants Ana BotÃn-Sanz De Sautuola y O'Shea - Executive Chair Jaime Renovales - Senior EVP, Group Head of General Secretariat, General Counsel & Secretary of the Board Presentation Ana BotÃn-Sanz De Sautuola y O'Shea Executive Chair Good morning, ladies and gentlemen, shareholders.
+- The extraordinary general shareholders meeting of Banco Santander is about to begin, which has been called a core -- convened according to the bylaws.
+- This was published in the newspaper [indiscernible] and also in the CNMV and in the corporate web page of the bank santander.com where it has been published until today.
+
+## 18. Vecima Networks Inc. (VCM:CA) Shareholder/Analyst Call Prepared Remarks Transcript
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:44:21+00:00
+- 风险等级: 低
+- 关键词: Vecima, Networks, Inc., VCM, Shareholder
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4978043-vecima-networks-inc-vcm-ca-shareholder-analyst-call-prepared-remarks-transcript?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Vecima Networks Inc.；(VCM:CA) Shareholder/Analyst Call Prepared Remarks Transcript
+
+### 要点
+- Vecima Networks Inc.
+- (VCM:CA) Shareholder/Analyst Call Prepared Remarks Transcript
+
+## 19. AstraZeneca PLC (AZN) M&A Call Transcript
+- 分类: 监管与合规 / Regulation & Compliance
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:44:19.000Z
+- 风险等级: 低
+- 关键词: AstraZeneca, PLC, AZN, Call, Transcript
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4977994-astrazeneca-plc-azn-m-and-a-call-transcript?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Company Participants Pascal Soriot - CEO & Executive Director Marc Dunoyer - CEO of Alexion & Chief Strategy Officer Aradhana Sarin - CFO & Executive Director Gianluca Pirozzi - Senior VP and Head of Development, Regulatory & Safety Conference Call Participants Michael Leuchten - Jefferies LLC, Research Division Colin White - UBS Investment Bank, Research Division Richard Vosser - JPMorgan Chase & Co, Research Division Rajan Sharma - Goldman Sachs Group, Inc., Research Division Mattias HÃ¤ggblom Rajesh Kumar Seamus Fernandez - Guggenheim Securities, LLC, Research Division Michael Woodthorpe - Rothschild & Co Redburn, Research Division Christopher Uhde - SEB, Research Division Angelin Roy - BNP Paribas, Research Division Thibault Boutherin - Morgan Stanley, Research Division Justin Steven Smith - Bernstein Institutional Services LLC, Research Division Presentation Operator Good afternoon, and welcome to AstraZeneca's Investor and Analyst Call covering the proposed acquisition of Rhythm Pharmaceuticals.；Before I hand over to AstraZeneca, I'd like to read the safe harbor statement.；The company intends to utilize the safe harbor provisions of the United States Private Securities Litigation Reform Act of 1995.
+
+### 要点
+- Company Participants Pascal Soriot - CEO & Executive Director Marc Dunoyer - CEO of Alexion & Chief Strategy Officer Aradhana Sarin - CFO & Executive Director Gianluca Pirozzi - Senior VP and Head of Development, Regulatory & Safety Conference Call Participants Michael Leuchten - Jefferies LLC, Research Division Colin White - UBS Investment Bank, Research Division Richard Vosser - JPMorgan Chase & Co, Research Division Rajan Sharma - Goldman Sachs Group, Inc., Research Division Mattias HÃ¤ggblom Rajesh Kumar Seamus Fernandez - Guggenheim Securities, LLC, Research Division Michael Woodthorpe - Rothschild & Co Redburn, Research Division Christopher Uhde - SEB, Research Division Angelin Roy - BNP Paribas, Research Division Thibault Boutherin - Morgan Stanley, Research Division Justin Steven Smith - Bernstein Institutional Services LLC, Research Division Presentation Operator Good afternoon, and welcome to AstraZeneca's Investor and Analyst Call covering the proposed acquisition of Rhythm Pharmaceuticals.
+- Before I hand over to AstraZeneca, I'd like to read the safe harbor statement.
+- The company intends to utilize the safe harbor provisions of the United States Private Securities Litigation Reform Act of 1995.
+
+## 20. Market Chartbooks, November 2026 - It Pays To Play Outside Tech, For Now
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:40:00+00:00
+- 风险等级: 低
+- 关键词: Market, Chartbooks, November, 2026, Pays
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4978046-market-chartbooks-november-2026-it-pays-to-play-outside-tech-for-now?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Market Chartbooks, November 2026 - It Pays To Play Outside Tech, For Now
+
+### 要点
+- Market Chartbooks, November 2026 - It Pays To Play Outside Tech, For Now
+
+## 21. MKS Inc. (MKSI) Electronics and Packaging Master Class: Meeting Rising Compute Demand - Slideshow
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:35:56+00:00
+- 风险等级: 低
+- 关键词: MKS, Inc., MKSI, Electronics, and
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4978060-mks-inc-mksi-electronics-and-packaging-master-class-meeting-rising-compute-demand-slideshow?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：MKS Inc.；(MKSI) Electronics and Packaging Master Class: Meeting Rising Compute Demand - Slideshow
+
+### 要点
+- MKS Inc.
+- (MKSI) Electronics and Packaging Master Class: Meeting Rising Compute Demand - Slideshow
+
+## 22. Spectrum Brands Holdings, Inc. 2026 Q4 - Results - Earnings Call Presentation
+- 分类: 公司财报与IPO / Earnings & IPO
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:34:55.000Z
+- 风险等级: 低
+- 关键词: earnings, Spectrum, Brands, Holdings, Inc.
+- 命中关注词: earnings
+- 原文链接: https://seekingalpha.com/article/4978058-spectrum-brands-holdings-inc-2026-q4-results-earnings-call-presentation?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：The following slide deck was published by Spectrum Brands Holdings, Inc.；in conjunction with their 2026 Q4 earnings call.；This article was written by Seeking Alpha's transcripts team is responsible for the development of all of our transcript-related projects.
+
+### 要点
+- The following slide deck was published by Spectrum Brands Holdings, Inc.
+- in conjunction with their 2026 Q4 earnings call.
+- This article was written by Seeking Alpha's transcripts team is responsible for the development of all of our transcript-related projects.
+
+## 23. Filling Up My 2027 Retirement Income Gas Tank With XLEI And MLPI
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:34:51+00:00
+- 风险等级: 低
+- 关键词: Filling, 2027, Retirement, Income, Gas
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4978038-filling-up-my-2027-retirement-income-gas-tank-with-xlei-and-mlpi?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Filling Up My 2027 Retirement Income Gas Tank With XLEI And MLPI
+
+### 要点
+- Filling Up My 2027 Retirement Income Gas Tank With XLEI And MLPI
+
+## 24. MKS Inc. (MKSI) Electronics and Packaging Master Class: Meeting Rising Compute Demand Transcript
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:34:22.000Z
+- 风险等级: 低
+- 关键词: MKS, Inc., MKSI, Electronics, and
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4978057-mks-inc-mksi-electronics-and-packaging-master-class-meeting-rising-compute-demand-transcript?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：MKS Inc.；(MKSI) Electronics and Packaging Master Class: Meeting Rising Compute Demand December 14, 2026 12:30 PM EST Company Participants Paretosh Misra - Vice President of Investor Relations John Lee - President, CEO & Director David Henry - EVP, Global Strategic Marketing & GM of Materials Solutions Division Harald Ahnert - President of Electronics Kuldip Johal - Managing Director John Williams - EVP & GM of Photonics Solutions Division Conference Call Participants Melissa Weathers - Deutsche Bank AG, Research Division Presentation Paretosh Misra Vice President of Investor Relations All right.；Welcome back, everyone.
+
+### 要点
+- MKS Inc.
+- (MKSI) Electronics and Packaging Master Class: Meeting Rising Compute Demand December 14, 2026 12:30 PM EST Company Participants Paretosh Misra - Vice President of Investor Relations John Lee - President, CEO & Director David Henry - EVP, Global Strategic Marketing & GM of Materials Solutions Division Harald Ahnert - President of Electronics Kuldip Johal - Managing Director John Williams - EVP & GM of Photonics Solutions Division Conference Call Participants Melissa Weathers - Deutsche Bank AG, Research Division Presentation Paretosh Misra Vice President of Investor Relations All right.
+- Welcome back, everyone.
+
+## 25. AstraZeneca PLC (AZN) Rhythm Pharmaceuticals, Inc. - M&A Call - Slideshow
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:31:55+00:00
+- 风险等级: 低
+- 关键词: AstraZeneca, PLC, AZN, Rhythm, Pharmaceuticals
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4978054-astrazeneca-plc-azn-rhythm-pharmaceuticals-inc-m-and-a-call-slideshow?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：AstraZeneca PLC (AZN) Rhythm Pharmaceuticals, Inc.；M&A Call - Slideshow
+
+### 要点
+- AstraZeneca PLC (AZN) Rhythm Pharmaceuticals, Inc.
+- M&A Call - Slideshow
+
+## 26. LSI Industries Inc. (LYTS) Discusses Category of One Strategic Value Creation Roadmap - Slideshow
+- 分类: 公司财报与IPO / Earnings & IPO
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:31:37.000Z
+- 风险等级: 低
+- 关键词: earnings, LSI, Industries, Inc., LYTS
+- 命中关注词: earnings
+- 原文链接: https://seekingalpha.com/article/4978053-lsi-industries-inc-lyts-discusses-category-of-one-strategic-value-creation-roadmap-slideshow?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：The following slide deck was published by LSI Industries Inc.；in conjunction with this event.；This article was written by Seeking Alpha's transcripts team is responsible for the development of all of our transcript-related projects.
+
+### 要点
+- The following slide deck was published by LSI Industries Inc.
+- in conjunction with this event.
+- This article was written by Seeking Alpha's transcripts team is responsible for the development of all of our transcript-related projects.
+
+## 27. Oracle pops 10% as analysts applaud earnings momentum
 - 分类: 股市 / Stock Markets
-- 来源: MarketWatch
-- 发布时间: 2026-12-14T12:07:00+00:00
+- 来源: CNBC Top News
+- 发布时间: 2026-12-15T18:29:35+0000
 - 风险等级: 低
-- 关键词: ipo, The, Anthropic, post-IPO, quiet
-- 命中关注词: ipo
-- 原文链接: https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories
+- 关键词: earnings, Oracle, pops, analysts, applaud
+- 命中关注词: earnings
+- 原文链接: https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：The Wall Street banks that underwrote Anthropic’s stock-market offering are now giving one word of advice now that the post-IPO quiet period is over: buy.
+未调用大模型，以下为原文关键信息摘录：Oracle shares rose 10% on Tuesday, a day after the software maker reported strong results, as analysts grew more confident about its ability to capitalize on artificial intelligence infrastructure demand.；Executives said on Monday that Oracle completed a data center site in Abilene, Texas, ahead of schedule, which triggered higher capital expenditures and cloud revenue during the November quarter.；The company said it will ramp up a facility in Shackelford, Texas, in the next couple of quarters after receiving its final necessary permit, and delivery from a Saline, Michigan, data center begins in summer 2027.
 
 ### 要点
-- The Wall Street banks that underwrote Anthropic’s stock-market offering are now giving one word of advice now that the post-IPO quiet period is over: buy.
+- Oracle shares rose 10% on Tuesday, a day after the software maker reported strong results, as analysts grew more confident about its ability to capitalize on artificial intelligence infrastructure demand.
+- Executives said on Monday that Oracle completed a data center site in Abilene, Texas, ahead of schedule, which triggered higher capital expenditures and cloud revenue during the November quarter.
+- The company said it will ramp up a facility in Shackelford, Texas, in the next couple of quarters after receiving its final necessary permit, and delivery from a Saline, Michigan, data center begins in summer 2027.
 
-## 37. The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.
-- 分类: 债市 / Bond Markets
-- 来源: MarketWatch
-- 发布时间: 2026-12-14T11:57:00+00:00
+## 28. Ichor: The Stock Collapsed 75%, The Business Improved
+- 分类: 股市 / Stock Markets
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:27:32+00:00
 - 风险等级: 低
-- 关键词: bond, The, Triple-A, slice, supposed
-- 命中关注词: bond
-- 原文链接: https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories
+- 关键词: Ichor, The, Stock, Collapsed, Business
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4978032-ichor-the-stock-collapsed-75-percent-the-business-improved?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its developer, Pyramid Management Group.
+未调用大模型，以下为原文关键信息摘录：Ichor: The Stock Collapsed 75%, The Business Improved
 
 ### 要点
-- All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its developer, Pyramid Management Group.
+- Ichor: The Stock Collapsed 75%, The Business Improved
 
-## 38. Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks
-- 分类: 央行与货币政策 / Central Bank & Monetary Policy
-- 来源: MarketWatch
-- 发布时间: 2026-12-14T11:04:00+00:00
+## 29. Altria: Big Yield, Fair Value, And Intense 2026 Alpha (Downgrade)
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:24:21+00:00
 - 风险等级: 低
-- 关键词: fed, Morgan, Stanley, strategist, says
-- 命中关注词: fed
-- 原文链接: https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories
+- 关键词: Altria, Big, Yield, Fair, Value
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4978031-altria-big-yield-fair-value-and-intense-2026-alpha-downgrade?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Morgan Stanley’s Mike Wilson thinks he can already see signs, from falling 2-year yields to reserve banking operations, that suggest the top is in for hawkish Fed expectations.
+未调用大模型，以下为原文关键信息摘录：Altria: Big Yield, Fair Value, And Intense 2026 Alpha (Downgrade)
 
 ### 要点
-- Morgan Stanley’s Mike Wilson thinks he can already see signs, from falling 2-year yields to reserve banking operations, that suggest the top is in for hawkish Fed expectations.
+- Altria: Big Yield, Fair Value, And Intense 2026 Alpha (Downgrade)
 
-## 39. Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her
+## 30. MillerKnoll: A 50% Sector Discount And 3.9% Yield Backed By Iconic Design IP
+- 分类: 综合资讯 / General News
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:22:21+00:00
+- 风险等级: 低
+- 关键词: MillerKnoll, Sector, Discount, And, 3.9
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4978030-millerknoll-a-50-percent-sector-discount-and-3-9-percent-yield-backed-by-iconic-design-ip?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：MillerKnoll: A 50% Sector Discount And 3.9% Yield Backed By Iconic Design IP
+
+### 要点
+- MillerKnoll: A 50% Sector Discount And 3.9% Yield Backed By Iconic Design IP
+
+## 31. ValuEngine Weekly Market Commentary
+- 分类: 能源与资源 / Energy & Resources
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:20:00.000Z
+- 风险等级: 低
+- 关键词: ValuEngine, Weekly, Market, Commentary, Seeking Alpha
+- 命中关注词: 无
+- 原文链接: https://seekingalpha.com/article/4978041-valuengine-weekly-market-commentary?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Weekly Market Recap - Week Ending December 11, 2026 From December 4 to December 11, 2026, 16 of the 17 ETFs in the table declined.；Communication Services (XLC) was the only gainer, rising 2.73%, while Energy ( From December 4 to December 11, 2026, 16 of the 17 ETFs in the table declined.；Communication Services (XLC) was the only gainer, rising 2.73%, while Energy ( This article was written by
+
+### 要点
+- Weekly Market Recap - Week Ending December 11, 2026 From December 4 to December 11, 2026, 16 of the 17 ETFs in the table declined.
+- Communication Services (XLC) was the only gainer, rising 2.73%, while Energy ( From December 4 to December 11, 2026, 16 of the 17 ETFs in the table declined.
+- Communication Services (XLC) was the only gainer, rising 2.73%, while Energy ( This article was written by
+
+## 32. Expro
+- 分类: 公司财报与IPO / Earnings & IPO
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:17:29.000Z
+- 风险等级: 低
+- 关键词: earnings, Expro, Seeking Alpha
+- 命中关注词: earnings
+- 原文链接: https://seekingalpha.com/article/4978029-expro-3-5-billion-subsea-deal-would-give-baker-hughes-a-47-percent-stake?source=feed_all_articles
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Expro Ltd (XPRO) has entered into a $3.5 billion acquisition agreement with Baker Hughes Company (BKR).；Expro is already involved in well construction, flow management, and subsea intervention.；Over at Baker Hughes, industrial equipment Summary - Hold Expro Ltd: its $3.5 billion SSPS acquisition strengthens its offshore franchise, but financing costs, dilution, and integration warrant patience.
+
+### 要点
+- Expro Ltd (XPRO) has entered into a $3.5 billion acquisition agreement with Baker Hughes Company (BKR).
+- Expro is already involved in well construction, flow management, and subsea intervention.
+- Over at Baker Hughes, industrial equipment Summary - Hold Expro Ltd: its $3.5 billion SSPS acquisition strengthens its offshore franchise, but financing costs, dilution, and integration warrant patience.
+
+## 33. New York Fed President Williams points to more rate hikes, cites AI's impact
 - 分类: 楼市与房地产 / Real Estate & Housing
 - 来源: CNBC Top News
-- 发布时间: 2026-12-14T10:00:01+0000
-- 风险等级: 低
-- 关键词: federal reserve, housing, Last-minute, revelation, Lisa
-- 命中关注词: federal reserve, housing
-- 原文链接: https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html
+- 发布时间: 2026-12-15T18:15:05+0000
+- 风险等级: 中
+- 关键词: fed, inflation, central bank, federal reserve, rate hike
+- 命中关注词: fed, inflation, central bank, federal reserve, rate hike, real estate, monetary policy
+- 原文链接: https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：In a surprising revelation in President Donald Trump's effort to oust Federal Reserve Governor Lisa Cook from her job, a top economic advisor to the president has stated there is no criminal investigation by the Department of Justice into her alleged mortgage fraud.；The disclosure came in a letter sent to Cook's attorneys by Kevin Hassett, one of three members of a panel created by the president to recommend whether Cook should be fired for cause over the mortgage allegations.；Cook has denied wrongdoing in the case.
+未调用大模型，以下为原文关键信息摘录：New York Federal Reserve President John Williams expressed confidence Tuesday that inflation will continue to drift lower, but said he also sees the central bank needing to continue to raise interest rates.；Williams said he foresees a scenario where economic growth is strong and stable, unemployment continues to fall to as low as 3.75% and inflation eventually gets back to the Fed's 2% target by 2029.；Though he did not specify how many moves he thinks the Federal Open Market Committee will need to make, he did indicate additional monetary policy tightening is on the horizon.
 
 ### 要点
-- In a surprising revelation in President Donald Trump's effort to oust Federal Reserve Governor Lisa Cook from her job, a top economic advisor to the president has stated there is no criminal investigation by the Department of Justice into her alleged mortgage fraud.
-- The disclosure came in a letter sent to Cook's attorneys by Kevin Hassett, one of three members of a panel created by the president to recommend whether Cook should be fired for cause over the mortgage allegations.
-- Cook has denied wrongdoing in the case.
+- New York Federal Reserve President John Williams expressed confidence Tuesday that inflation will continue to drift lower, but said he also sees the central bank needing to continue to raise interest rates.
+- Williams said he foresees a scenario where economic growth is strong and stable, unemployment continues to fall to as low as 3.75% and inflation eventually gets back to the Fed's 2% target by 2029.
+- Though he did not specify how many moves he thinks the Federal Open Market Committee will need to make, he did indicate additional monetary policy tightening is on the horizon.
 
-## 40. Meta outage disrupts Instagram, Facebook and WhatsApp
+## 34. UNIQA Insurance Group AG (UNIXY) M&A Call Transcript
 - 分类: 综合资讯 / General News
-- 来源: CNBC Top News
-- 发布时间: 2026-12-14T06:25:38+0000
+- 来源: Seeking Alpha
+- 发布时间: 2026-12-15T18:14:18+00:00
 - 风险等级: 低
-- 关键词: Meta, outage, disrupts, Instagram, Facebook
+- 关键词: UNIQA, Insurance, Group, UNIXY, Call
 - 命中关注词: 无
-- 原文链接: https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html
+- 原文链接: https://seekingalpha.com/article/4977876-uniqa-insurance-group-ag-unixy-m-and-a-call-transcript?source=feed_all_articles
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Meta's services suffered disruptions on Monday, with problems reported on its WhatsApp, Instagram and Facebook platforms.；CNBC found that images failed to send on WhatsApp, some Facebook feeds wouldn't load and some Instagram profiles displayed the screen shown to new users.；According to outage-tracking website Downdetector, more than 180,000 reports of problems with Instagram were seen from about 12 a.m.
+未调用大模型，以下为原文关键信息摘录：UNIQA Insurance Group AG (UNIXY) M&A Call Transcript
 
 ### 要点
-- Meta's services suffered disruptions on Monday, with problems reported on its WhatsApp, Instagram and Facebook platforms.
-- CNBC found that images failed to send on WhatsApp, some Facebook feeds wouldn't load and some Instagram profiles displayed the screen shown to new users.
-- According to outage-tracking website Downdetector, more than 180,000 reports of problems with Instagram were seen from about 12 a.m.
+- UNIQA Insurance Group AG (UNIXY) M&A Call Transcript
 
-## 41. Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates
+## 35. How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes
+- 分类: 股市 / Stock Markets
+- 来源: CNBC Top News
+- 发布时间: 2026-12-15T17:21:11+0000
+- 风险等级: 低
+- 关键词: stock market, s&p 500, treasury, How, Harvard
+- 命中关注词: stock market, s&p 500, treasury
+- 原文链接: https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Harvard economist Jason Furman has been a long-time investor in Vanguard's Total World Stock ETF (VT).；He still recommends it to most investors, but he's putting his own new investing money somewhere else in the market for tax reasons.；After followers on X, including financial advisors, pointed out a tax quirk to Furman on Dec.
+
+### 要点
+- Harvard economist Jason Furman has been a long-time investor in Vanguard's Total World Stock ETF (VT).
+- He still recommends it to most investors, but he's putting his own new investing money somewhere else in the market for tax reasons.
+- After followers on X, including financial advisors, pointed out a tax quirk to Furman on Dec.
+
+## 36. OpenAI's Altman, Brockman try to shape DC's AI regulation push
+- 分类: 监管与合规 / Regulation & Compliance
+- 来源: CNBC Top News
+- 发布时间: 2026-12-15T14:20:04+0000
+- 风险等级: 低
+- 关键词: OpenAI, Altman, Brockman, try, shape
+- 命中关注词: 无
+- 原文链接: https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：OpenAI CEO Sam Altman and President Greg Brockman will pitch their vision for artificial intelligence regulation during meetings with members of Congress and the Trump administration in Washington on Tuesday, CNBC has confirmed.；The executives will reiterate their push for mandatory safety standards and float a potential new federal agency focused on AI, according to an OpenAI spokesperson.；Altman delivered a similar message on the sidelines of the G20 meeting in Florida on Monday, urging U.S.
+
+### 要点
+- OpenAI CEO Sam Altman and President Greg Brockman will pitch their vision for artificial intelligence regulation during meetings with members of Congress and the Trump administration in Washington on Tuesday, CNBC has confirmed.
+- The executives will reiterate their push for mandatory safety standards and float a potential new federal agency focused on AI, according to an OpenAI spokesperson.
+- Altman delivered a similar message on the sidelines of the G20 meeting in Florida on Monday, urging U.S.
+
+## 37. Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now
+- 分类: 宏观经济 / Macroeconomics
+- 来源: CNBC Top News
+- 发布时间: 2026-12-15T13:43:57+0000
+- 风险等级: 中
+- 关键词: rate hike, inflation, fed, federal reserve, interest rate
+- 命中关注词: rate hike, inflation, fed, federal reserve, interest rate, cpi, central bank, monetary policy
+- 原文链接: https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Canada's annual inflation rate slowed to a weaker-than-expected 2.4% in November as gasoline prices tumbled, official data showed on Monday.；The reading marked a significant shift down from 3.1% in October and was lower than the 2.6% forecast in a Reuters poll, strengthening the case for the Bank of Canada to keep interest rates on hold in January after two consecutive hikes.；Gasoline prices fell 13.6% from October, Statistics Canada said, with the biggest monthly drop since April 2020, helped by higher North American refinery output.
+
+### 要点
+- Canada's annual inflation rate slowed to a weaker-than-expected 2.4% in November as gasoline prices tumbled, official data showed on Monday.
+- The reading marked a significant shift down from 3.1% in October and was lower than the 2.6% forecast in a Reuters poll, strengthening the case for the Bank of Canada to keep interest rates on hold in January after two consecutive hikes.
+- Gasoline prices fell 13.6% from October, Statistics Canada said, with the biggest monthly drop since April 2020, helped by higher North American refinery output.
+
+## 38. Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%
+- 分类: 股市 / Stock Markets
+- 来源: CNBC Top News
+- 发布时间: 2026-12-15T13:33:42+0000
+- 风险等级: 低
+- 关键词: inflation, fed, federal reserve, interest rate, cpi
+- 命中关注词: inflation, fed, federal reserve, interest rate, cpi, stock market, dow jones, treasury, central bank, monetary policy
+- 原文链接: https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：A sharp drop in gasoline prices pushed wholesale inflation lower in November, though underlying price pressures were stronger than expected, according to a Bureau of Labor Statistics report Tuesday.；The producer price index declined a seasonally adjusted 0.1% for the month, putting the annual rate at 5.7%.；Economists surveyed by Dow Jones had been looking for a drop of 0.1% and a year-over-year gain of 6%.
+
+### 要点
+- A sharp drop in gasoline prices pushed wholesale inflation lower in November, though underlying price pressures were stronger than expected, according to a Bureau of Labor Statistics report Tuesday.
+- The producer price index declined a seasonally adjusted 0.1% for the month, putting the annual rate at 5.7%.
+- Economists surveyed by Dow Jones had been looking for a drop of 0.1% and a year-over-year gain of 6%.
+
+## 39. Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs
+- 分类: 大宗商品 / Commodities
+- 来源: CNBC Top News
+- 发布时间: 2026-12-15T12:45:08+0000
+- 风险等级: 中
+- 关键词: gold, central bank, federal reserve, inflation, treasury
+- 命中关注词: gold, central bank, federal reserve, inflation, treasury
+- 原文链接: https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Australia's central bank said Tuesday it had sold nearly half its gold holdings, converting the proceeds into foreign currency it could deploy quickly if it needed to support the Australian dollar.；In a speech in Sydney, Christopher Kent, assistant governor of financial markets, said the Reserve Bank of Australia had sold around 36 metric tons of the yellow metal.；The central bank will keep the 7.2 billion Australian dollars ($4.65 billion) in proceeds as foreign currency.
+
+### 要点
+- Australia's central bank said Tuesday it had sold nearly half its gold holdings, converting the proceeds into foreign currency it could deploy quickly if it needed to support the Australian dollar.
+- In a speech in Sydney, Christopher Kent, assistant governor of financial markets, said the Reserve Bank of Australia had sold around 36 metric tons of the yellow metal.
+- The central bank will keep the 7.2 billion Australian dollars ($4.65 billion) in proceeds as foreign currency.
+
+## 40. Santoli: How the stock market lost its mojo instead of getting a normal year-end bid
+- 分类: 股市 / Stock Markets
+- 来源: CNBC Top News
+- 发布时间: 2026-12-15T12:24:43+0000
+- 风险等级: 中
+- 关键词: stock market, fed, federal reserve, inflation, cpi
+- 命中关注词: stock market, fed, federal reserve, inflation, cpi, s&p 500, commodity, treasury, ipo, earnings
+- 原文链接: https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Get Mike Santoli's Market Memo in your inbox first.；SUBSCRIBE HERE Any parent watching a toddler throw a tantrum will probably say "That's enough" a few times before the outburst runs its course.；Watchers of the stock market have argued repeatedly in recent weeks that professional investors have cut back their equity positions enough, semiconductor stocks got oversold enough, valuations have receded enough and longer-term uptrends were tested enough to prompt a decent recovery effort.
+
+### 要点
+- Get Mike Santoli's Market Memo in your inbox first.
+- SUBSCRIBE HERE Any parent watching a toddler throw a tantrum will probably say "That's enough" a few times before the outburst runs its course.
+- Watchers of the stock market have argued repeatedly in recent weeks that professional investors have cut back their equity positions enough, semiconductor stocks got oversold enough, valuations have receded enough and longer-term uptrends were tested enough to prompt a decent recovery effort.
+
+## 41. Apple starts shipping first U.S.-made Mac minis from Houston
 - 分类: 公司财报与IPO / Earnings & IPO
 - 来源: CNBC Top News
-- 发布时间: 2026-12-14T05:46:19+0000
-- 风险等级: 低
-- 关键词: earnings, Nvidia, should, the, chip
-- 命中关注词: earnings
-- 原文链接: https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：Nvidia could help the Philadelphia Semiconductor Index find a bottom by cutting its revenue forecast, Aadil Ebrahim, head of equities at Klay Group, told CNBC.；As the most prominent chipmaker, Nvidia could help reset expectations for the broader sector by lowering its forecast, he said.；The SOX index, a barometer for chip stocks, closed Friday about 37% below its June 22 peak.
-
-### 要点
-- Nvidia could help the Philadelphia Semiconductor Index find a bottom by cutting its revenue forecast, Aadil Ebrahim, head of equities at Klay Group, told CNBC.
-- As the most prominent chipmaker, Nvidia could help reset expectations for the broader sector by lowering its forecast, he said.
-- The SOX index, a barometer for chip stocks, closed Friday about 37% below its June 22 peak.
-
-## 42. 大港股份：子公司拟投资6.7亿元实施集成电路先进测试产能建设项目
-- 分类: 股市 / Stock Markets
-- 来源: 第一财经
-- 发布时间: 2026-12-14
-- 风险等级: 低
-- 关键词: 港股, 6.7, 第一财经
-- 命中关注词: 港股
-- 原文链接: https://www.yicai.com/news/103481858.html
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：{{aisd}} AI生成 免责声明 大港股份公告，公司全资子公司上海旻艾半导体有限公司与其控股子公司江苏艾科集成电路有限公司拟投资6.7亿元实施先进测试产能建设项目，围绕集成电路测试业务发展需求，针对性配置先进自动化测试设备及配套设施，分期购置生产及辅助设备178台，并依托上海旻艾及艾科集成现有厂房，改造升级无尘室8000平方米。本次项目投资旨在进一步完善公司高端芯片测试产能布局，进一步完善高端晶圆测试、成品测试、系统级测试、三温测试等专业化服务能力。
-
-### 要点
-- {{aisd}} AI生成 免责声明 大港股份公告，公司全资子公司上海旻艾半导体有限公司与其控股子公司江苏艾科集成电路有限公司拟投资6.7亿元实施先进测试产能建设项目，围绕集成电路测试业务发展需求，针对性配置先进自动化测试设备及配套设施，分期购置生产及辅助设备178台，并依托上海旻艾及艾科集成现有厂房，改造升级无尘室8000平方米。本次项目投资旨在进一步完善公司高端芯片测试产能布局，进一步完善高端晶圆测试、成品测试、系统级测试、三温测试等专业化服务能力。
-
-## 43. 国家外汇管理局：创新型中小企业等科技企业 原则上可在不超过等值1000万美元额度内借用外债
-- 分类: 外汇市场 / Forex
-- 来源: 第一财经
-- 发布时间: 2026-12-14
-- 风险等级: 低
-- 关键词: 外汇, 1000, 第一财经
-- 命中关注词: 外汇
-- 原文链接: https://www.yicai.com/news/103481843.html
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：{{aisd}} AI生成 免责声明 国家外汇管理局发布进一步优化跨境投融资便利化政策有关事宜的通知。通知提到，扩大跨境融资便利主体范围。创新型中小企业、制造业单项冠军企业、科改示范企业，（国家）企业技术中心、智能工厂梯度培育体系（先进级及以上）以及农业农村部重点实验室名单内企业等科技企业，原则上可在不超过等值1000万美元额度内借用外债。其中，有关部门依托“创新积分制”遴选的符合条件的企业原则上可在不超过等值2000万美元额度内申请。
-
-### 要点
-- {{aisd}} AI生成 免责声明 国家外汇管理局发布进一步优化跨境投融资便利化政策有关事宜的通知。通知提到，扩大跨境融资便利主体范围。创新型中小企业、制造业单项冠军企业、科改示范企业，（国家）企业技术中心、智能工厂梯度培育体系（先进级及以上）以及农业农村部重点实验室名单内企业等科技企业，原则上可在不超过等值1000万美元额度内借用外债。其中，有关部门依托“创新积分制”遴选的符合条件的企业原则上可在不超过等值2000万美元额度内申请。
-
-## 44. 2027年财政政策在保持强度中提升效能
-- 分类: 债市 / Bond Markets
-- 来源: 第一财经
-- 发布时间: 2026-12-14
+- 发布时间: 2026-12-15T12:00:01+0000
 - 风险等级: 中
-- 关键词: 财政政策, gdp, 国债, 房地产, 2027
-- 命中关注词: 财政政策, gdp, 国债, 房地产
-- 原文链接: https://www.yicai.com/news/103481894.html
+- 关键词: tariff, earnings, Apple, starts, shipping
+- 命中关注词: tariff, earnings
+- 原文链接: https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：{{aisd}} AI生成 免责声明 2026年12月9日至10日，中央经济工作会议在北京举行。会议明确，2027年实施“更加积极有效”的财政政策，较此前“更加积极”的表述新增“有效”二字。；围绕这一基调，会议作出一系列具体部署，主要包括保持适当的财政赤字、债务规模和财政支出强度，优化财政支出结构，加大对地方转移支付力度，兜牢基层“三保”底线，健全增收节支机制，严肃财经纪律，提高资金使用效益，坚持党政机关过紧日子。这套部署涉及赤字、债务、支出、收入与管理多个环节，各项要求相互关联，需要贯通起来把握。；总体来看，会议部署可沿总量、结构、效能三条线索加以理解。总量层面，“保持适当的财政赤字、债务规模和财政支出强度”中的“适当”二字如何把握；结构层面，优化支出结构的方向何在；效能层面，“提高资金使用效益”以何为标准。2026年财政赤字规模58900亿元，新增专项债限额4.4万亿元，超长期特别国债13000亿元、注资特别国债3000亿元，处于历史高位，这一基数正是理解“适当”二字的起点。以下循此三条线索展开分析。
+未调用大模型，以下为原文关键信息摘录：Apple has started shipping Mac mini computers from its Houston facility, just 10 months after the company said it was bringing some production of the desktop to the biggest city in Texas.；The Mac minis, which are powered by Apple's M6 and M5 Pro chips and built with components sourced globally, will reach U.S.；customers next week, the company said Tuesday.
 
 ### 要点
-- {{aisd}} AI生成 免责声明 2026年12月9日至10日，中央经济工作会议在北京举行。会议明确，2027年实施“更加积极有效”的财政政策，较此前“更加积极”的表述新增“有效”二字。
-- 围绕这一基调，会议作出一系列具体部署，主要包括保持适当的财政赤字、债务规模和财政支出强度，优化财政支出结构，加大对地方转移支付力度，兜牢基层“三保”底线，健全增收节支机制，严肃财经纪律，提高资金使用效益，坚持党政机关过紧日子。这套部署涉及赤字、债务、支出、收入与管理多个环节，各项要求相互关联，需要贯通起来把握。
-- 总体来看，会议部署可沿总量、结构、效能三条线索加以理解。总量层面，“保持适当的财政赤字、债务规模和财政支出强度”中的“适当”二字如何把握；结构层面，优化支出结构的方向何在；效能层面，“提高资金使用效益”以何为标准。2026年财政赤字规模58900亿元，新增专项债限额4.4万亿元，超长期特别国债13000亿元、注资特别国债3000亿元，处于历史高位，这一基数正是理解“适当”二字的起点。以下循此三条线索展开分析。
+- Apple has started shipping Mac mini computers from its Houston facility, just 10 months after the company said it was bringing some production of the desktop to the biggest city in Texas.
+- The Mac minis, which are powered by Apple's M6 and M5 Pro chips and built with components sourced globally, will reach U.S.
+- customers next week, the company said Tuesday.
 
-## 45. South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks
+## 42. Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system
 - 分类: 股市 / Stock Markets
 - 来源: CNBC Top News
-- 发布时间: 2026-12-13T23:00:01+0000
-- 风险等级: 中
-- 关键词: stock market, South, Korea, president, tells
-- 命中关注词: stock market
-- 原文链接: https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：South Korean stocks are too cheap, President Lee Jae Myung told CNBC in an exclusive interview, expressing confidence that ongoing market reforms could unlock further gains.；Lee made a direct appeal to investors that South Korea could overcome its longstanding valuation discount and build a capital market that surpasses those of other advanced economies.；"Believe in the Korean market, in the commitment of our policymakers, and in the capabilities of Korean companies – and I'd say now may be the cheapest time to buy," Lee told CNBC's Lisa Kim in the interview at the Presidential Office in Seoul on Dec.
-
-### 要点
-- South Korean stocks are too cheap, President Lee Jae Myung told CNBC in an exclusive interview, expressing confidence that ongoing market reforms could unlock further gains.
-- Lee made a direct appeal to investors that South Korea could overcome its longstanding valuation discount and build a capital market that surpasses those of other advanced economies.
-- "Believe in the Korean market, in the commitment of our policymakers, and in the capabilities of Korean companies – and I'd say now may be the cheapest time to buy," Lee told CNBC's Lisa Kim in the interview at the Presidential Office in Seoul on Dec.
-
-## 46. 4 big things we're watching in the stock market this week
-- 分类: 股市 / Stock Markets
-- 来源: CNBC Top News
-- 发布时间: 2026-12-13T15:40:54+0000
+- 发布时间: 2026-12-15T11:20:30+0000
 - 风险等级: 低
-- 关键词: stock market, federal reserve, interest rate, inflation, cpi
-- 命中关注词: stock market, federal reserve, interest rate, inflation, cpi, gdp, housing, earnings
-- 原文链接: https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html
+- 关键词: Tesla, shares, rise, Musk, maker
+- 命中关注词: 无
+- 原文链接: https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Wall Street's already shaken confidence in the AI trade will face two more tests next week.；Earnings from cloud provider Oracle and memory chip maker Micron will provide fresh insights into demand for artificial intelligence and the durability of massive data center investments.；Beyond that, investors will have fresh data to evaluate, providing new clues about inflation, the state of the housing market, and the strength of the American consumer.
+未调用大模型，以下为原文关键信息摘录：Tesla shares rose on Tuesday after Elon Musk's company said the European Union voted to approve assisted driving across the bloc.；The vehicle and robotics company's shares were up around 1.5% in midday trading on Tuesday, paring gains from earlier in the session.；"Rollout will begin once the European Commission publishes approval – the software is ready to go," Tesla said in a post on X on Tuesday.
 
 ### 要点
-- Wall Street's already shaken confidence in the AI trade will face two more tests next week.
-- Earnings from cloud provider Oracle and memory chip maker Micron will provide fresh insights into demand for artificial intelligence and the durability of massive data center investments.
-- Beyond that, investors will have fresh data to evaluate, providing new clues about inflation, the state of the housing market, and the strength of the American consumer.
+- Tesla shares rose on Tuesday after Elon Musk's company said the European Union voted to approve assisted driving across the bloc.
+- The vehicle and robotics company's shares were up around 1.5% in midday trading on Tuesday, paring gains from earlier in the session.
+- "Rollout will begin once the European Commission publishes approval – the software is ready to go," Tesla said in a post on X on Tuesday.
 
-## 47. Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market
+## 43. Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant
 - 分类: 股市 / Stock Markets
 - 来源: CNBC Top News
-- 发布时间: 2026-12-13T13:37:55+0000
-- 风险等级: 中
-- 关键词: stock market, federal reserve, s&p 500, nasdaq, Hedge
-- 命中关注词: stock market, federal reserve, s&p 500, nasdaq
-- 原文链接: https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html
+- 发布时间: 2026-12-15T11:00:01+0000
+- 风险等级: 低
+- 关键词: stock market, ipo, Trump, cyber, chief
+- 命中关注词: stock market, ipo
+- 原文链接: https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：The last few months of action in the stock market have been highlighted by some high-velocity, high volatility trading days as the Nasdaq 100 and S&P 500 see 2026 gains whittled away.；Rapid repricing of risk has been a recurring theme and a growing niche within the hedge fund industry provided an early hint.；Known as multi-strategy hedge funds, these managers bring together multiple investment teams under one large platform, allowing different groups to pursue different strategies while sharing capital, technology, trading infrastructure and risk management.
+未调用大模型，以下为原文关键信息摘录：President Donald Trump's pick to lead the nation's cybersecurity efforts disclosed owning stock in Anthropic months after helping blacklist the artificial intelligence company at the Pentagon, where her office holds exclusive authority to grant temporary exemptions to the ban, according to federal records reviewed by CNBC.；Kirsten Davies, the Pentagon's chief information officer, reported holding between $1,001 and $15,000 in Anthropic stock in a newly released financial disclosure signed Nov.；25, just six days after the Claude maker's blockbuster stock market debut.
 
 ### 要点
-- The last few months of action in the stock market have been highlighted by some high-velocity, high volatility trading days as the Nasdaq 100 and S&P 500 see 2026 gains whittled away.
-- Rapid repricing of risk has been a recurring theme and a growing niche within the hedge fund industry provided an early hint.
-- Known as multi-strategy hedge funds, these managers bring together multiple investment teams under one large platform, allowing different groups to pursue different strategies while sharing capital, technology, trading infrastructure and risk management.
+- President Donald Trump's pick to lead the nation's cybersecurity efforts disclosed owning stock in Anthropic months after helping blacklist the artificial intelligence company at the Pentagon, where her office holds exclusive authority to grant temporary exemptions to the ban, according to federal records reviewed by CNBC.
+- Kirsten Davies, the Pentagon's chief information officer, reported holding between $1,001 and $15,000 in Anthropic stock in a newly released financial disclosure signed Nov.
+- 25, just six days after the Claude maker's blockbuster stock market debut.
 
-## 48. 财政部确定明年财政十大工作要点，将适当提高养老金
-- 分类: 债市 / Bond Markets
+## 44. 10-year Treasury yield slides as traders once again seek safety from equity sell-off
+- 分类: 股市 / Stock Markets
+- 来源: CNBC Top News
+- 发布时间: 2026-12-15T07:26:04+0000
+- 风险等级: 低
+- 关键词: inflation, treasury, fed, federal reserve, interest rate
+- 命中关注词: inflation, treasury, fed, federal reserve, interest rate, rate hike, cpi, dow jones
+- 原文链接: https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：Treasury yields fell on Tuesday as the safe-haven trade caught a bid as U.S.；equities sold off for another day.；The yield on the 10-year Treasury note — the main benchmark for mortgages, auto loans and credit card debt — fell 3 basis points to 4.829%.
+
+### 要点
+- Treasury yields fell on Tuesday as the safe-haven trade caught a bid as U.S.
+- equities sold off for another day.
+- The yield on the 10-year Treasury note — the main benchmark for mortgages, auto loans and credit card debt — fell 3 basis points to 4.829%.
+
+## 45. Coalition of 24 states seek to halt federal regulator’s prediction market rule
+- 分类: 大宗商品 / Commodities
+- 来源: CNBC Finance
+- 发布时间: 2026-12-15T00:06:26+0000
+- 风险等级: 低
+- 关键词: commodity, Coalition, states, seek, halt
+- 命中关注词: commodity
+- 原文链接: https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：A bipartisan coalition of 24 states on Monday sued the Commodity Futures Trading Commission over its newly finalized rules for prediction markets.；The states say that the finalized rule seeks to give the CFTC the power to regulate gambling, a power that has long been held by the state, and go beyond its mandate to police the derivatives market.；"The Final Rule deviates from this long-understood position by permitting sports gambling on federal exchanges, undermining state regulatory authority, and encouraging state citizens to gamble on sports," the lawsuit says.
+
+### 要点
+- A bipartisan coalition of 24 states on Monday sued the Commodity Futures Trading Commission over its newly finalized rules for prediction markets.
+- The states say that the finalized rule seeks to give the CFTC the power to regulate gambling, a power that has long been held by the state, and go beyond its mandate to police the derivatives market.
+- "The Final Rule deviates from this long-understood position by permitting sports gambling on federal exchanges, undermining state regulatory authority, and encouraging state citizens to gamble on sports," the lawsuit says.
+
+## 46. 美股跳水芯片股遭抛售！英伟达跌超3%，金融板块深陷熊市，金银再现惨烈杀跌
+- 分类: 股市 / Stock Markets
 - 来源: 第一财经
-- 发布时间: 2026-12-13
-- 风险等级: 低
-- 关键词: 财政政策, 国债, 第一财经
-- 命中关注词: 财政政策, 国债
-- 原文链接: https://www.yicai.com/news/103479952.html
-- 摘要来源: 回退逻辑
-
-### 摘要
-未调用大模型，以下为原文关键信息摘录：{{aisd}} AI生成 免责声明 2027年中国财政工作重点逐步明晰。；随着中央经济工作会议定调2027年实施更加积极有效的财政政策后，近日财政部党组书记、部长蓝佛安主持召开党组会议（下称会议），传达学习中央经济工作会议精神，研究财政部门贯彻落实工作。；此次会议明确了2027年财政工作十大要点： ·按照中央经济工作会议精神，明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度。
-
-### 要点
-- {{aisd}} AI生成 免责声明 2027年中国财政工作重点逐步明晰。
-- 随着中央经济工作会议定调2027年实施更加积极有效的财政政策后，近日财政部党组书记、部长蓝佛安主持召开党组会议（下称会议），传达学习中央经济工作会议精神，研究财政部门贯彻落实工作。
-- 此次会议明确了2027年财政工作十大要点： ·按照中央经济工作会议精神，明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度。
-
-## 49. Indian investors pull out from domestic stock market as foreign capital makes record comeback
-- 分类: 股市 / Stock Markets
-- 来源: CNBC Top News
-- 发布时间: 2026-12-11T07:02:01+0000
+- 发布时间: 2026-12-15
 - 风险等级: 高
-- 关键词: stock market, interest rate, gold, Indian, investors
-- 命中关注词: stock market, interest rate, gold
-- 原文链接: https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html
+- 关键词: 财报, 美联储, 加息, 原油, 黄金
+- 命中关注词: 财报, 美联储, 加息, 原油, 黄金, 央行
+- 原文链接: https://www.yicai.com/news/103482169.html
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：Indian institutional and retail investors sold more than $10 billion in stocks last month, in striking contrast with record foreign capital flows that helped lift the beaten-down market.；Domestic institutional investors net sold equities worth 577 billion rupees ($6.2 billion) while individual investors cashed out 379 billion rupees ($4 billion) in November, according to data shared by Indian market intelligence provider Prime Database Group.；During the same period, foreign portfolio investors poured in more than $16.6 billion in direct Indian equities — its highest monthly investment ever, National Securities Depository data showed.
+未调用大模型，以下为原文关键信息摘录：{{aisd}} AI生成 免责声明 *三大股指跌超1%； *中长期美债收益率四连阴； *圣路易斯联储主席：股市波动是货币政策的副产品。；周一，美股冲高后跳水，金融板块加入了科技股的抛售。截至收盘，道琼斯工业平均指数下跌494.33点，跌幅1.01%，报48499.55点。纳斯达克综合指数下跌1.18%，报23308.75点，标普500指数下跌1.15%，报6984.58点。当天早些时候，纳斯达克指数一度上涨1.4%，而标普500指数和道指分别上涨了0.9%和0.3%。；【热门股表现】 甲骨文盘后公布第二财季财报，显示调整后营收超出分析师平均预期。营收220.9亿美元，同比增长38%，预期213.1亿美元。经营利润93.4亿美元，同比增长39%，预期85.8亿美元。调整后每股收益2.04美元，去年同期2.26美元，预期1.89美元。公司股价盘后一度涨超3%，后收窄至约0.8%。
 
 ### 要点
-- Indian institutional and retail investors sold more than $10 billion in stocks last month, in striking contrast with record foreign capital flows that helped lift the beaten-down market.
-- Domestic institutional investors net sold equities worth 577 billion rupees ($6.2 billion) while individual investors cashed out 379 billion rupees ($4 billion) in November, according to data shared by Indian market intelligence provider Prime Database Group.
-- During the same period, foreign portfolio investors poured in more than $16.6 billion in direct Indian equities — its highest monthly investment ever, National Securities Depository data showed.
+- {{aisd}} AI生成 免责声明 *三大股指跌超1%； *中长期美债收益率四连阴； *圣路易斯联储主席：股市波动是货币政策的副产品。
+- 周一，美股冲高后跳水，金融板块加入了科技股的抛售。截至收盘，道琼斯工业平均指数下跌494.33点，跌幅1.01%，报48499.55点。纳斯达克综合指数下跌1.18%，报23308.75点，标普500指数下跌1.15%，报6984.58点。当天早些时候，纳斯达克指数一度上涨1.4%，而标普500指数和道指分别上涨了0.9%和0.3%。
+- 【热门股表现】 甲骨文盘后公布第二财季财报，显示调整后营收超出分析师平均预期。营收220.9亿美元，同比增长38%，预期213.1亿美元。经营利润93.4亿美元，同比增长39%，预期85.8亿美元。调整后每股收益2.04美元，去年同期2.26美元，预期1.89美元。公司股价盘后一度涨超3%，后收窄至约0.8%。
 
-## 50. 国家外汇管理局：进一步优化跨境投融资便利化政策
-- 分类: 外汇市场 / Forex
+## 47. 房地产“旧账”密集清算，资金违规问题接连浮出水面
+- 分类: 楼市与房地产 / Real Estate & Housing
 - 来源: 第一财经
-- 发布时间: Unknown
+- 发布时间: 2026-12-15
 - 风险等级: 低
-- 关键词: 外汇, 第一财经
-- 命中关注词: 外汇
-- 原文链接: https://www.yicai.com/news/103481845.html
+- 关键词: 房地产, 第一财经
+- 命中关注词: 房地产
+- 原文链接: https://www.yicai.com/news/103483456.html
 - 摘要来源: 回退逻辑
 
 ### 摘要
-未调用大模型，以下为原文关键信息摘录：此内容为第一财经原创，著作权归第一财经所有。未经第一财经书面授权，不得以任何方式加以使用，包括转载、摘编、复制或建立镜像。第一财经保留追究侵权者法律责任的权利。；如需获得授权请联系第一财经版权部： banquan@yicai.com
+未调用大模型，以下为原文关键信息摘录：{{aisd}} AI生成 免责声明 2026年，房企历史旧账进入密集“清算期”。；近日，新城悦服务（01755.HK）复牌，股价一度大幅下跌，而其此前停牌，涉及与关联方资金往来问题。在地产及相关行业，资金风险事件并不少见，日前中原建业（09982.HK）同样曝出“异常资金划转”。；违规资金往来只是房企旧账的一角，硬币的另一面，是上市房企对关联企业的应付账款。
 
 ### 要点
-- 此内容为第一财经原创，著作权归第一财经所有。未经第一财经书面授权，不得以任何方式加以使用，包括转载、摘编、复制或建立镜像。第一财经保留追究侵权者法律责任的权利。
-- 如需获得授权请联系第一财经版权部： banquan@yicai.com
+- {{aisd}} AI生成 免责声明 2026年，房企历史旧账进入密集“清算期”。
+- 近日，新城悦服务（01755.HK）复牌，股价一度大幅下跌，而其此前停牌，涉及与关联方资金往来问题。在地产及相关行业，资金风险事件并不少见，日前中原建业（09982.HK）同样曝出“异常资金划转”。
+- 违规资金往来只是房企旧账的一角，硬币的另一面，是上市房企对关联企业的应付账款。
+
+## 48. 全球央行黄金操作分化，谁还买，谁在卖？
+- 分类: 大宗商品 / Commodities
+- 来源: 第一财经
+- 发布时间: 2026-12-15
+- 风险等级: 中
+- 关键词: 黄金, 央行, 美联储, 加息, 人民币
+- 命中关注词: 黄金, 央行, 美联储, 加息, 人民币, 外汇
+- 原文链接: https://www.yicai.com/news/103483835.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：{{aisd}} AI生成 免责声明 金价上蹿下跳，全球央行购金操作也出现分化。；当地时间12月15日，澳大利亚央行披露已出售约36吨黄金、变现72亿澳元，接近其持仓总量的一半；当地时间12月14日，韩国央行宣布购入350公斤本土黄金，为13年来首次出手。；近期，美联储年内第二次加息落地后，美元指数突破105点、升至近21个月高位，金价承压震荡，目前在3709美元/盎司处徘徊，暂时守住了每盎司3700美元/盎司支撑位。
+
+### 要点
+- {{aisd}} AI生成 免责声明 金价上蹿下跳，全球央行购金操作也出现分化。
+- 当地时间12月15日，澳大利亚央行披露已出售约36吨黄金、变现72亿澳元，接近其持仓总量的一半；当地时间12月14日，韩国央行宣布购入350公斤本土黄金，为13年来首次出手。
+- 近期，美联储年内第二次加息落地后，美元指数突破105点、升至近21个月高位，金价承压震荡，目前在3709美元/盎司处徘徊，暂时守住了每盎司3700美元/盎司支撑位。
+
+## 49. 14天逆回购时隔3个月重启，央行跨年流动性“一放一收”如何理解？
+- 分类: 央行与货币政策 / Central Bank & Monetary Policy
+- 来源: 第一财经
+- 发布时间: 2026-12-15
+- 风险等级: 中
+- 关键词: 央行, 第一财经
+- 命中关注词: 央行
+- 原文链接: https://www.yicai.com/news/103483480.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：{{aisd}} AI生成 免责声明 跨年资金窗口迎来关键操作。12月15日，为保持银行体系流动性充裕，中国人民银行将以固定数量、利率招标、多重价位中标方式开展4000亿元14天期逆回购操作。；当天，央行以固定数量、利率招标、多重价位中标方式开展5000亿元买断式逆回购操作，期限为6个月（182天），到期日为2027年6月15日（遇节假日顺延）。由于当日有6000亿元6个月期买断式逆回购到期。这意味着，本月6个月期买断式逆回购为缩量续作，缩量规模1000亿元。；本次央行时隔3个月重启14天工具，并放量至4000亿元，与中长端买断式逆回购缩量相对应，应如何正确理解？
+
+### 要点
+- {{aisd}} AI生成 免责声明 跨年资金窗口迎来关键操作。12月15日，为保持银行体系流动性充裕，中国人民银行将以固定数量、利率招标、多重价位中标方式开展4000亿元14天期逆回购操作。
+- 当天，央行以固定数量、利率招标、多重价位中标方式开展5000亿元买断式逆回购操作，期限为6个月（182天），到期日为2027年6月15日（遇节假日顺延）。由于当日有6000亿元6个月期买断式逆回购到期。这意味着，本月6个月期买断式逆回购为缩量续作，缩量规模1000亿元。
+- 本次央行时隔3个月重启14天工具，并放量至4000亿元，与中长端买断式逆回购缩量相对应，应如何正确理解？
+
+## 50. St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation
+- 分类: 宏观经济 / Macroeconomics
+- 来源: CNBC Finance
+- 发布时间: 2026-12-14T14:00:44+0000
+- 风险等级: 低
+- 关键词: fed, inflation, federal reserve, interest rate, central bank
+- 命中关注词: fed, inflation, federal reserve, interest rate, central bank, monetary policy
+- 原文链接: https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html
+- 摘要来源: 回退逻辑
+
+### 摘要
+未调用大模型，以下为原文关键信息摘录：St.；Louis Fed President Alberto Musalem said Monday he expects additional interest rate hikes will be necessary to get inflation back down to the central bank's goal.；"I believe we need to do more work, and I believe we need to do more work through the spring of this year," the policymaker said during an interview on CNBC's "Squawk Box." "So I see a few more rate increases." The comments come less than a week after the Federal Open Market Committee approved a quarter percentage point increase for its key interest rate.
+
+### 要点
+- St.
+- Louis Fed President Alberto Musalem said Monday he expects additional interest rate hikes will be necessary to get inflation back down to the central bank's goal.
+- "I believe we need to do more work, and I believe we need to do more work through the spring of this year," the policymaker said during an interview on CNBC's "Squawk Box." "So I see a few more rate increases." The comments come less than a week after the Federal Open Market Committee approved a quarter percentage point increase for its key interest rate.
